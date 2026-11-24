@@ -1,0 +1,7 @@
+# Test pack: just the starter set, to check it builds and boots.
+name = "Starter Test fabric"
+version = "0.3.0"
+summary = "Starter mods only (1.21.1 fabric)"
+minecraft = "1.21.1"
+loader = "fabric"
+starter = "1.21.1"

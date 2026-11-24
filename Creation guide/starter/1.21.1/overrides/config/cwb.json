@@ -1,0 +1,6 @@
+{
+  "fullscreenMode": "BORDERLESS",
+  "preferredFullscreenMode": "BORDERLESS",
+  "useDelayedFullscreen": true,
+  "useScaledFramebuffer": true
+}

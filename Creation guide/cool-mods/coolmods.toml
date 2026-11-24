@@ -1,0 +1,970 @@
+# Cool mods Vlad found. One [[mod]] block per mod. Then run:
+#   python -I "R:\modpack projects\Creation guide\tools\coolmods.py" "R:\modpack projects\Creation guide\cool-mods"
+#
+# slug     = Modrinth slug (auto-downloaded for NeoForge + Fabric 1.21.1)
+# url      = instead of slug, for GitHub (auto-downloads latest release jars), CurseForge or Patreon (download into manual/ yourself)
+# title    = display name (needed for url entries)
+# found_in = links where Vlad saw it (YouTube etc.)
+# notes    = anything worth remembering (alternatives, compat, which pack it suits)
+
+# Resource packs seen (not handled by the tool yet): Silly Moves, Joyful Motions, Detailed Animations,
+# FA Player Extension (need EMF/ETF). Shaders: AstraLex, Visual Vibrance, BSL, ARTShade.
+
+[[mod]]
+slug = "tortoises"
+title = "Tortoises"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Tameable tortoises as walking chests"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/maze-escape"
+title = "Maze Escape"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Maze dimension with moving walls"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/soulscraft-tarnished-legacy"
+title = "Soulscraft: Tarnished Legacy"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Elden Ring weapons/armor"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/crabbot"
+title = "CrabBot"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Terrain-aware mechanical crab boss"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/hp-end-expansion"
+title = "HP End Expansion"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "End creatures, bosses, gear"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/starfall-bow"
+title = "Starfall Bow"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/better-bastions"
+title = "Better Bastions"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Procedural piglin fortresses"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/withered-dragon"
+title = "Ice and Fire: Withered Dragon"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Needs Ice and Fire"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/perhaps-chests"
+title = "Perhaps Chests"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Biome loot chests, some are mimics"
+
+[[mod]]
+slug = "3d-maps"
+title = "3D Maps"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "1.21.1 file is on CurseForge only"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/legendary-shrines"
+title = "Legendary Shrines"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU", "https://www.youtube.com/watch?v=yHUhocYfayo"]
+notes = "Shrines usable as respawn points"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/epic-fight-bks-invaders"
+title = "Epic Fight: BK's Invaders"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Needs Epic Fight"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/aether-spellbooks"
+title = "Aether Spellbooks"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Needs Iron's Spells + The Aether"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/tarsendgamearmor"
+title = "TarsEndgameArmor"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "33 endgame armor sets"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/asterion"
+title = "Asterion"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Labyrinth dimension + bosses"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/kings-monsters"
+title = "Kings & Monsters"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo", "https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "Ogre tribes, relic progression"
+
+[[mod]]
+slug = "olympus"
+title = "Olympus!"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo", "https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "Greek myth artifacts/structures"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/better-item-despawn"
+title = "Better Item Despawn"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+
+[[mod]]
+slug = "lost-relics"
+title = "Lost Relics"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+
+[[mod]]
+slug = "epic-power-bracelets"
+title = "Epic Power Bracelets"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+
+[[mod]]
+slug = "xaeros-drawing"
+title = "Xaero's Drawing"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+notes = "Needs Xaero's Minimap + World Map"
+
+[[mod]]
+slug = "decorative-food"
+title = "TW's Decorative Food"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/gears-of-valor"
+title = "Gears of Valor"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/primal-plushies-paleo-pals"
+title = "Primal Plushies: Paleo Pals"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+
+[[mod]]
+slug = "embers-ancient-remnants"
+title = "Ember's Ancient Remnants"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+notes = "1.21.1 on CurseForge only"
+
+[[mod]]
+slug = "axess-keycards"
+title = "aXess: Keycards"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+
+[[mod]]
+slug = "etherology"
+title = "Etherology"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+
+[[mod]]
+slug = "protomanlys-weather"
+title = "protomanly's weather"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Raymarched clouds/tornadoes: check DH + shaders"
+
+[[mod]]
+slug = "clockwork_mod"
+title = "Clockwork"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM", "https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "Not the Create/Valkyrien Skies Clockwork"
+
+[[mod]]
+slug = "unusual-prehistory-2"
+title = "Unusual Prehistory 2"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+
+[[mod]]
+slug = "improved-village-placement"
+title = "Improved Village Placement"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+
+[[mod]]
+slug = "overgeared"
+title = "Overgeared"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Addon: overgeared-x-epic-knights"
+
+[[mod]]
+slug = "the-day-of-the-beast"
+title = "The Day of the Beast"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+
+[[mod]]
+slug = "better-combat-particle"
+title = "Better Combat Particle"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Needs Better Combat"
+
+[[mod]]
+slug = "wayfinder_rbn"
+title = "Wayfinder"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+
+[[mod]]
+slug = "fancy-toasts"
+title = "Fancy Toasts"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+
+[[mod]]
+slug = "etheria"
+title = "Etheria"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+
+[[mod]]
+slug = "kilt"
+title = "Kilt"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Runs NeoForge mods on Fabric: high risk, like Connector"
+
+[[mod]]
+slug = "adorable-hamster-pets"
+title = "Adorable Hamster Pets"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+
+[[mod]]
+slug = "wathe"
+title = "Wathe (Harpy Express)"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Train murder-mystery minigame; addons jester-role etc."
+
+[[mod]]
+slug = "kaleidoscope-cookery"
+title = "Kaleidoscope Cookery"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Addons: kaleidoscopechinesefood, kaleidoscope-world-liquor"
+
+[[mod]]
+slug = "touhou-little-maid"
+title = "Touhou Little Maid"
+found_in = ["https://www.youtube.com/shorts/jeMsZcjI4CQ"]
+notes = "Addons: touhou-little-maid-spell, spice-of-life-maid; Fabric port touhoulittlemaid-orihime"
+
+[[mod]]
+url = "https://github.com/YuvDwi/Steve"
+title = "Steve (AI agents)"
+found_in = ["https://www.youtube.com/shorts/Ct4XWBh_1oc"]
+notes = "LOW confidence match; Forge 1.20.1; alternative player2npc"
+
+[[mod]]
+slug = "faewufs-diversity"
+title = "Diversity"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+
+[[mod]]
+slug = "hit-the-dummy"
+title = "Hit The Dummy"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+
+[[mod]]
+slug = "frostbytes-improved-inventory"
+title = "Frostbyte's Improved Inventory"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+
+[[mod]]
+slug = "spawn-mod"
+title = "Spawn"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Wilderness overhaul"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/fallen-logs"
+title = "Fallen Logs"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Medium confidence match"
+
+[[mod]]
+slug = "durability-digits"
+title = "Durability Digits"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+
+[[mod]]
+slug = "pneumono_gravestones"
+title = "Gravestones"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Needs pneumono_core"
+
+[[mod]]
+slug = "xp-tome"
+title = "XP Tome"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+
+[[mod]]
+slug = "better-flight"
+title = "Better Flight"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+
+[[mod]]
+slug = "cakes-cosmetics"
+title = "Cake's Cosmetics"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Marked legacy"
+
+[[mod]]
+slug = "transmog"
+title = "Transmog"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+
+[[mod]]
+slug = "custom-nether-portal"
+title = "Custom Nether Portals"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+
+[[mod]]
+slug = "supplementaries-squared"
+title = "Supplementaries Squared"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Needs Supplementaries"
+
+[[mod]]
+slug = "building-wands"
+title = "Building Wands"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+
+[[mod]]
+title = "The Rus Against the Lizards"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU", "https://www.youtube.com/watch?v=yHUhocYfayo"]
+notes = "26.1.x NeoForge only (CurseForge)"
+
+[[mod]]
+title = "Scarabe"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "26.1.x NeoForge only (CurseForge)"
+
+[[mod]]
+title = "Echoes of Avalon"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "26.1.x NeoForge only (CurseForge)"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/the-lost-ones"
+title = "Dragon Seekers: The Lost Ones"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Forge 1.20.1; addon for Saint's Dragons"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/swine-time-worm"
+title = "Swine Time"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Forge up to 1.20.6; NeoForge 1.21.1 announced"
+
+[[mod]]
+title = "Giacomo's Enhanced Camera"
+found_in = ["https://www.youtube.com/watch?v=JWFDcxVm1fU"]
+notes = "Forge/NeoForge up to 1.20.4 (CurseForge)"
+
+[[mod]]
+slug = "primal-frontier"
+title = "Primal Frontier"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo", "https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "Forge 1.20.1"
+
+[[mod]]
+title = "Death Engine"
+found_in = ["https://www.youtube.com/watch?v=yHUhocYfayo"]
+notes = "Forge 1.12.2/1.20.1 (CurseForge)"
+
+[[mod]]
+title = "Oceanic Realms"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Forge 1.20.1 (CurseForge)"
+
+[[mod]]
+title = "Fang's Textiles and Trinkets"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Forge 1.20.1 (CurseForge)"
+
+[[mod]]
+slug = "orbital-railgun"
+title = "Orbital Railgun"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Fabric 1.20.1; Forge port CF:orbital-railgun-reforged"
+
+[[mod]]
+title = "Warium"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Forge 1.20.1"
+
+[[mod]]
+slug = "weapon-class"
+title = "Crow's Weapon Classes"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Forge 1.20.1"
+
+[[mod]]
+title = "More Critters"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Forge 1.20.1"
+
+[[mod]]
+slug = "wonderoussea"
+title = "Wonderous Sea"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Forge 1.20.1"
+
+[[mod]]
+slug = "saints-dragons"
+title = "Saint's Dragons"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM", "https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "Fabric/Forge 1.20.1"
+
+[[mod]]
+url = "https://www.patreon.com/c/alexandersfunandgames"
+title = "Enderling Invaders"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Patreon only: download into manual/"
+
+[[mod]]
+title = "Valley & Sky"
+found_in = ["https://www.youtube.com/watch?v=JF6FITETMLM"]
+notes = "Discord only (discord.gg/TGaWVAHCjT), Forge 1.20.1"
+
+[[mod]]
+title = "Arrow Entity Loot Drop"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Fabric 1.21 / 1.21.11, not 1.21.1"
+
+[[mod]]
+title = "Bio Critters"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Forge 1.20.1"
+
+[[mod]]
+title = "Plenty of Golems"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Forge 1.19.2/1.20.1 (CurseForge)"
+
+[[mod]]
+title = "Call Your Happy Ghast"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Datapack, 1.21.6+"
+
+[[mod]]
+title = "Enchantment Extraction Table"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Up to 1.21"
+
+[[mod]]
+title = "Enchantment Transfer"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Up to 1.21"
+
+[[mod]]
+slug = "advancedbook"
+title = "Advanced Book"
+found_in = ["https://www.youtube.com/watch?v=46X5Jk2wbk4"]
+notes = "Forge up to 1.20.6"
+
+[[mod]]
+slug = "dannys-aot"
+title = "Dannys Aot"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "cult-of-azazel"
+title = "Cult Of Azazel"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "mythika"
+title = "Mythika"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "viltrumite"
+title = "Viltrumite"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "aquamirae"
+title = "Aquamirae"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "confluence"
+title = "Confluence"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "jurassic-reborn"
+title = "Jurassic Reborn"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "tensura-reincarnated"
+title = "Tensura Reincarnated"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "opposing-force"
+title = "Opposing Force"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "treasures-of-the-dead"
+title = "Treasures Of The Dead"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "witcher-rpg-class"
+title = "Witcher Rpg Class"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "myths-and-legends"
+title = "Myths And Legends"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "nomen-dubium"
+title = "Nomen Dubium"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "cannibal-villages"
+title = "Cannibal Villages"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "bossesrise"
+title = "Bossesrise"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "the-awakening"
+title = "The Awakening"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "animalia-exotica"
+title = "Animalia Exotica"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "wavify"
+title = "Wavify"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "legacy-of-iberia"
+title = "Legacy Of Iberia"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "legendary-monsters"
+title = "Legendary Monsters"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "fangs-n-claws"
+title = "Fangs N Claws"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "one-kick"
+title = "One Kick"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "hybrid-aquatic"
+title = "Hybrid Aquatic"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "chinese-weapons"
+title = "Chinese Weapons"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "zanders-reinforced-armors"
+title = "Zanders Reinforced Armors"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "fish-n-ships"
+title = "Fish N Ships"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "armageddon"
+title = "Armageddon"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "middle-earth"
+title = "Middle Earth"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "ad-astra"
+title = "Ad Astra"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "antarchy"
+title = "Antarchy"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "immersive-pillagers"
+title = "Immersive Pillagers"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "thenukacraft"
+title = "Thenukacraft"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "icarus-rewinged"
+title = "Icarus Rewinged"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "qliphoth-awakening"
+title = "Qliphoth Awakening"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "threateningly-mobs"
+title = "Threateningly Mobs"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "celestisynth-reborn"
+title = "Celestisynth Reborn"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "thunderhead"
+title = "Thunderhead"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "spellcraft-magic-world"
+title = "Spellcraft Magic World"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "mebahels-creatures-draugr"
+title = "Mebahels Creatures Draugr"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "book-of-dragons"
+title = "Book Of Dragons"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "knights-and-heraldry"
+title = "Knights And Heraldry"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "hedges-bestiary"
+title = "Hedges Bestiary"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "the-stalwart"
+title = "The Stalwart"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "create-tnt"
+title = "Create Tnt"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "grassier-grass"
+title = "Grassier Grass"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "fancyflares"
+title = "Fancyflares"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "nera_jadis"
+title = "Nera Jadis"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "launchers_and_arrows"
+title = "Launchers And Arrows"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "myths-of-the-sea"
+title = "Myths Of The Sea"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "solo-craft-reawakening"
+title = "Solo Craft Reawakening"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "starwars-bb"
+title = "Starwars Bb"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "black-gold-alliance"
+title = "Black Gold Alliance"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "ember-and-icicle"
+title = "Ember And Icicle"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "necro-animalict"
+title = "Necro Animalict"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "mofus-subnauticraft"
+title = "Mofus Subnauticraft"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "project-rebirth"
+title = "Project Rebirth"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "gritshell"
+title = "Gritshell"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "cursed-fate"
+title = "Cursed Fate"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "inhabitants"
+title = "Inhabitants"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "monster-expansion"
+title = "Monster Expansion"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "thalasophobia"
+title = "Thalasophobia"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "parasitic-rex"
+title = "Parasitic Rex"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+slug = "survival-instinct"
+title = "Survival Instinct"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/animania-reborn"
+title = "Animania Reborn"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/dragons-of-berk"
+title = "Dragons Of Berk"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/yujian-craft"
+title = "Yujian Craft"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/lightsaber-reforge"
+title = "Lightsaber Reforge"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/jcs-dungeons-adversaries"
+title = "Jcs Dungeons Adversaries"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/enhanced-equipment-display"
+title = "Enhanced Equipment Display"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/medieval-armory-armor-classes"
+title = "Medieval Armory Armor Classes"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/armor-series-angler"
+title = "Armor Series Angler"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/radiation-zone-reborn"
+title = "Radiation Zone Reborn"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/ricks-stuff"
+title = "Ricks Stuff"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/nocubes-sea-dwellers"
+title = "Nocubes Sea Dwellers"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/sengoku-jidai-japanese-overhaul"
+title = "Sengoku Jidai Japanese Overhaul"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/fossils-arisen"
+title = "Fossils Arisen"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/paleo-bugs"
+title = "Paleo Bugs"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/bosses-oddities"
+title = "Bosses Oddities"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/courier-owls"
+title = "Courier Owls"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/primal-era"
+title = "Primal Era"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/thunders-tactical-arsenal-tta"
+title = "Thunders Tactical Arsenal Tta"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/conquest-of-westeros"
+title = "Conquest Of Westeros"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/project-regenesis"
+title = "Project Regenesis"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/the-forest-horror-experience"
+title = "The Forest Horror Experience"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/cryptids-n-cocktails"
+title = "Cryptids N Cocktails"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/yazzs-dungeons-the-sequel"
+title = "Yazzs Dungeons The Sequel"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/epicfight-nightfall"
+title = "Epicfight Nightfall"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/metus-oblita"
+title = "Metus Oblita"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/fossils-and-archeology-refreshed"
+title = "Fossils And Archeology Refreshed"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/ecological-replenishment-station-unofficial-fabric"
+title = "Ecological Replenishment Station Unofficial Fabric"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs"
+title = "Eeeabs Mobs"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/mob-expansion"
+title = "Mob Expansion"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/macrorealms"
+title = "Macrorealms"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/way-better-leaves"
+title = "Way Better Leaves"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+
+[[mod]]
+url = "https://www.curseforge.com/minecraft/mc-mods/survivors-arsenal"
+title = "Survivors Arsenal"
+found_in = ["https://www.youtube.com/watch?v=iJtsCn6H6FE"]
+notes = "CurseForge: download into manual/ when needed"
+

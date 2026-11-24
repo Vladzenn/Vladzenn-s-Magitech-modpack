@@ -1,0 +1,15 @@
+/Creation guide/reference-packs/*
+!/Creation guide/reference-packs/catalog.json
+!/Creation guide/reference-packs/overview.md
+!/Creation guide/reference-packs/packs.txt
+/Creation guide/cool-mods/jars/
+/Creation guide/cool-mods/manual/
+**/exports/
+**/curseforge/
+**/overrides/mods/*.jar
+**/sync-backup/
+*.jar
+*.mrpack
+*.log
+*.pyc
+__pycache__/

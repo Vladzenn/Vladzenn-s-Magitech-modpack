@@ -1,0 +1,7 @@
+{
+  "selector": "#magitech:optional_physics/copycat_wall",
+  "priority": 1000,
+  "properties": {
+    "sable:mass": 0.75
+  }
+}

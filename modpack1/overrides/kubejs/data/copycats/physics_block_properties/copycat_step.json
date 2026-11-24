@@ -1,0 +1,7 @@
+{
+  "selector": "#magitech:optional_physics/copycat_step",
+  "priority": 1000,
+  "properties": {
+    "sable:mass": 0.5
+  }
+}

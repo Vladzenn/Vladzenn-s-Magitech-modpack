@@ -1,0 +1,457 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Vladzenn's Magitech Early-Game Field Guide</title><style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; color: #2a2a2a; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; height: 297mm; padding: 14mm 14mm 12mm; page-break-after: always; overflow: hidden; position: relative;
+  background: linear-gradient(180deg, #fbf7ee 0%, #f5eedf 100%); }
+.cover { background: radial-gradient(circle at 80% 0%, #e8dcc0 0%, #f7f1e3 45%, #efe6d2 100%); }
+.kicker { text-transform: uppercase; letter-spacing: .18em; font-size: 11px; color: #8a7a55; font-weight: 700; }
+h1 { font-family: Georgia, serif; font-size: 46px; margin: 6px 0 2px; color: #2c3a2f; }
+.sub { font-size: 16px; color: #5b5446; margin-bottom: 10px; }
+h3 { font-family: Georgia, serif; color: #2c3a2f; margin: 8px 0 6px; font-size: 17px; }
+p { font-size: 12.5px; line-height: 1.45; margin: 4px 0 8px; }
+.small { font-size: 11px; color: #5b5446; }
+.roadmap { width: 100%; height: auto; margin: 6px 0 4px; }
+.loop { width: 100%; height: auto; }
+.two { display: grid; grid-template-columns: 1.1fr 1fr; gap: 14px; }
+.keys { font-size: 12.5px; padding-left: 18px; line-height: 1.6; }
+.stagehead { display: flex; align-items: center; gap: 12px; font-family: Georgia, serif; font-size: 27px; color: #2c3a2f;
+  border-bottom: 3px solid var(--c); padding-bottom: 6px; margin-bottom: 10px; }
+.stagehead span { display: inline-flex; width: 42px; height: 42px; border-radius: 50%; background: var(--c); color: #fff;
+  align-items: center; justify-content: center; font-family: 'Segoe UI', sans-serif; font-weight: 800; font-size: 20px; }
+.check { list-style: none; padding: 0; margin: 4px 0 8px; }
+.check li { display: flex; gap: 8px; align-items: flex-start; font-size: 12.6px; line-height: 1.4; margin: 5px 0; }
+.box { flex: 0 0 13px; width: 13px; height: 13px; border: 2px solid #8a7a55; border-radius: 3px; margin-top: 2px; display: inline-block; background: #fffdf7; }
+.recipes { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0; }
+.recipes.col { flex-direction: column; }
+.recipe { background: #2a2f3a; border-radius: 10px; padding: 8px 10px; color: #f3efe6; box-shadow: 0 2px 0 rgba(0,0,0,.15); }
+.rtitle { font-weight: 700; font-size: 13px; margin-bottom: 6px; display: flex; gap: 6px; align-items: center; }
+.badge { font-size: 9px; background: #8e57b8; padding: 1px 6px; border-radius: 8px; font-weight: 600; }
+.mod { font-size: 9px; color: #c8b98f; font-weight: 600; margin-left: auto; padding-left: 8px; }
+.rbody { display: flex; align-items: center; gap: 8px; }
+.grid { display: grid; gap: 3px; background: #1a1e27; padding: 4px; border-radius: 6px; }
+.tile { width: 42px; height: 42px; border-radius: 4px; font-size: 8.4px; line-height: 1.05; font-weight: 700; display: flex;
+  align-items: center; justify-content: center; text-align: center; padding: 2px; border: 1px solid rgba(255,255,255,.18); }
+.tile.empty { border: 1px dashed rgba(255,255,255,.08); }
+.tile.big { width: 58px; height: 58px; font-size: 10px; border: 2px solid #c8b98f; }
+.arrow { font-size: 20px; color: #c8b98f; }
+.outwrap { position: relative; }
+.count { position: absolute; right: -4px; bottom: -6px; background: #c99a2e; color: #1a1e27; font-weight: 800; font-size: 11px; border-radius: 8px; padding: 0 5px; }
+.rnote { font-size: 10px; color: #d8d1c2; margin-top: 6px; max-width: 250px; line-height: 1.3; }
+.callout { border-radius: 10px; padding: 9px 12px; margin: 8px 0; font-size: 12.3px; line-height: 1.42; }
+.callout .ctitle { font-weight: 800; margin-bottom: 3px; }
+.callout.info { background: #e3eef5; border-left: 5px solid #3f8fb8; }
+.callout.warn { background: #f7e3d8; border-left: 5px solid #c0662f; }
+.callout.tip { background: #e7f0df; border-left: 5px solid #5f7f6a; }
+.chain { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; margin: 8px 0; color: #8a7a55; font-weight: 700; }
+.chain span { background: #5f7f6a; color: #fff; padding: 4px 8px; border-radius: 6px; }
+table.eyes { width: 100%; border-collapse: collapse; font-size: 11.6px; }
+table.eyes th { text-align: left; background: #2f5f8f; color: #fff; padding: 4px 6px; }
+table.eyes td { padding: 3px 6px; border-bottom: 1px solid #e0d6c0; }
+table.eyes tr:nth-child(even) td { background: #f1e9d7; }
+.threat { width: 100%; height: auto; margin-bottom: 6px; }
+.tt { font-size: 12px; line-height: 1.25; color: #2a2a2a; padding: 4px 6px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 10px; }
+.card { background: #fffdf7; border: 1px solid #e0d6c0; border-radius: 10px; padding: 8px 12px; font-size: 12.3px; line-height: 1.45; }
+.card ol, .card ul { padding-left: 18px; margin: 4px 0; }
+.foot { position: absolute; bottom: 9mm; left: 14mm; right: 14mm; font-size: 9.5px; color: #8a7a55; line-height: 1.35; }
+code { font-family: Consolas, monospace; font-size: 9.5px; }
+</style></head><body>
+<section class="page cover">
+  <div class="kicker">Vladzenn's Magitech 0.1.8 · NeoForge 1.21.1 · Hard</div>
+  <h1>Early-Game Field Guide</h1>
+  <div class="sub">Colony · Magitech · Exploration: from your first night to your first airship</div>
+  <svg viewBox="0 0 760 150" class="roadmap" xmlns="http://www.w3.org/2000/svg"><line x1="40" y1="60" x2="720" y2="60" stroke="#c8b98f" stroke-width="6" stroke-linecap="round"/><circle cx="40.0" cy="60" r="24" fill="#c0662f" stroke="#fffaf0" stroke-width="4"/><text x="40.0" y="67" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">1</text><text x="40.0" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#2a2a2a">Survive</text><text x="40.0" y="128" text-anchor="middle" font-size="12" fill="#6b6150">Days 1–2</text><circle cx="176.0" cy="60" r="24" fill="#c99a2e" stroke="#fffaf0" stroke-width="4"/><text x="176.0" y="67" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text><text x="176.0" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#2a2a2a">Settle</text><text x="176.0" y="128" text-anchor="middle" font-size="12" fill="#6b6150">Days 2–5</text><circle cx="312.0" cy="60" r="24" fill="#8e57b8" stroke="#fffaf0" stroke-width="4"/><text x="312.0" y="67" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">3</text><text x="312.0" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#2a2a2a">Magic</text><text x="312.0" y="128" text-anchor="middle" font-size="12" fill="#6b6150">Week 1</text><circle cx="448.0" cy="60" r="24" fill="#5f7f6a" stroke="#fffaf0" stroke-width="4"/><text x="448.0" y="67" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">4</text><text x="448.0" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#2a2a2a">Machines</text><text x="448.0" y="128" text-anchor="middle" font-size="12" fill="#6b6150">Weeks 1–2</text><circle cx="584.0" cy="60" r="24" fill="#3f8fb8" stroke="#fffaf0" stroke-width="4"/><text x="584.0" y="67" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">5</text><text x="584.0" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#2a2a2a">First flight</text><text x="584.0" y="128" text-anchor="middle" font-size="12" fill="#6b6150">Week 2</text><circle cx="720.0" cy="60" r="24" fill="#2f5f8f" stroke="#fffaf0" stroke-width="4"/><text x="720.0" y="67" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">6</text><text x="720.0" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#2a2a2a">Midgame</text><text x="720.0" y="128" text-anchor="middle" font-size="12" fill="#6b6150">Week 3+</text></svg>
+  <div class="two">
+    <div>
+      <h3>How to use this guide</h3>
+      <p>Each stage is a short checklist in the order you'll want things, with the crafting recipes drawn out. Tick the boxes as you go. Recipes in this guide were read from the mods' own code for this exact version; for everything else, the game itself is your wiki:</p>
+      <ul class="keys">
+        <li><b>R</b> on any item: how it's made (EMI). <b>U</b>: what it's used in.</li>
+        <li><b>Hold W</b> over a Create or Aeronautics item: Ponder, an animated how-to.</li>
+        <li><b>Worn Notebook</b> (Ars Nouveau) and the MineColonies guide explain their mods in-game.</li>
+        <li>Look at a block: <b>Jade</b> shows what it is and what it's doing.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>The loop</h3>
+      <svg viewBox="0 0 560 300" class="loop" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6150"/></marker></defs>
+<circle cx="280" cy="70" r="62" fill="#c99a2e"/><text x="280" y="64" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">COLONY</text>
+<text x="280" y="84" text-anchor="middle" font-size="11" fill="#fff">MineColonies · MCA</text>
+<circle cx="110" cy="220" r="62" fill="#5f7f6a"/><text x="110" y="214" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">MAGITECH</text>
+<text x="110" y="234" text-anchor="middle" font-size="11" fill="#fff">Create · Airships · Ars</text>
+<circle cx="450" cy="220" r="62" fill="#3f8fb8"/><text x="450" y="214" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">EXPLORATION</text>
+<text x="450" y="234" text-anchor="middle" font-size="11" fill="#fff">Dimensions · Bosses · Loot</text>
+<path d="M225,105 Q160,130 150,160" stroke="#6b6150" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="150" y="122" font-size="11" fill="#4a4438">workers, food, ore</text>
+<path d="M175,235 Q280,275 385,235" stroke="#6b6150" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="232" y="282" font-size="11" fill="#4a4438">airships, gear, spells</text>
+<path d="M410,165 Q390,120 335,105" stroke="#6b6150" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="378" y="122" font-size="11" fill="#4a4438">rare loot, materials</text>
+</svg>
+    </div>
+  </div>
+  <div class="foot">Recipe diagrams are based on the 1.21.1 mod sources. The in-game EMI recipe viewer shows the recipes in your installed build.</div>
+</section>
+<section class="page">
+  <div class="stagehead" style="--c:#555"><span>0</span>Before you press Play</div>
+  <div class="two">
+    <div>
+      <h3>Creating the world</h3>
+      <ul class='check'><li><span class='box'></span><span class='txt'>Difficulty: <b>Hard</b> (the pack is balanced around it).</span></li><li><span class='box'></span><span class='txt'>Press <b>GENESIS</b> on the Create New World screen: a live biome and structure map of your seed.</span></li><li><span class='box'></span><span class='txt'>Pick a spawn near a <b>river or lake</b> (water wheels), a <b>forest</b> and, ideally, a <b>village</b> (MCA humans to trade with and recruit).</span></li><li><span class='box'></span><span class='txt'>Genesis pre-generation is optional. You can enter directly and generate terrain as you travel.</span></li><li><span class='box'></span><span class='txt'>Enter the world. Let Distant Horizons finish building distant terrain before you record, or switch its distant generation off while recording.</span></li></ul>
+    </div>
+    <div>
+      <h3>Know your controls</h3>
+      <ul class='check'><li><span class='box'></span><span class='txt'><b>Shift</b> sprints, <b>Ctrl</b> sneaks (your usual setup).</span></li><li><span class='box'></span><span class='txt'><b>M</b> opens Xaero's world map; the minimap has a hide key for recording <i>(planned)</i>.</span></li><li><span class='box'></span><span class='txt'><b>F1</b> hides the HUD cleanly (Better F1); Freecam for cinematic shots.</span></li><li><span class='box'></span><span class='txt'>Lost a keybind? Controls → search bar (Controlling) also shows conflicts.</span></li></ul>
+      <div class="callout info"><div class="ctitle">Seasonal daylight</div><div>Ecliptic Seasons adjusts day length over the year. Check the seasonal calendar and stock food before winter.</div></div>
+    </div>
+  </div>
+  <div class="callout warn"><div class="ctitle">Death isn't free</div><div>When you die, your items stay in a <b>grave</b> where you fell (GraveStone, also works on airships). Go back for them, and don't die twice on the way.</div></div>
+</section>
+<section class="page">
+  <div class="stagehead" style="--c:#c0662f"><span>1</span>Survive · days 1–2</div>
+  <ul class='check'><li><span class='box'></span><span class='txt'>Wood → crafting table → wooden then stone tools. Keep some cobblestone for the Build Tool.</span></li><li><span class='box'></span><span class='txt'>Food first: berries, animals, fish (Autofish helps). Farmer's Delight adds cooking for better meals.</span></li><li><span class='box'></span><span class='txt'>Build a lit shelter before the first night. Later, <b>Improved Mobs</b> can break wooden doors and fence gates while chasing you.</span></li><li><span class='box'></span><span class='txt'><b>Straw beds</b> skip the night without moving your spawn: carry a few when exploring.</span></li><li><span class='box'></span><span class='txt'><b>Backpack</b> as soon as you have leather: extra inventory, upgradeable later.</span></li><li><span class='box'></span><span class='txt'><b>Paraglider</b>: glide off cliffs (Lithosphere has big ones). It runs on a stamina wheel.</span></li></ul>
+  <div class="recipes">
+    
+<div class="recipe">
+  <div class="rtitle">Straw Bed <span class="mod">Straw Bed Backport</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(1,42px)"><div class="tile" style="background:#d9b648;color:#3a2c05">Hay Bale</div><div class="tile" style="background:#d9b648;color:#3a2c05">Hay Bale</div><div class="tile" style="background:#d9b648;color:#3a2c05">Hay Bale</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#d9b648;color:#3a2c05">Straw Bed</div><div class="count">×4</div></div>
+  </div>
+  <div class="rnote">Consumed when you wake up; doesn't set your spawn; breaks safely in the Nether/End.</div>
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Backpack <span class="mod">Sophisticated Backpacks</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#ece7dc;color:#333">String</div><div class="tile" style="background:#8b5a2b;color:#fff">Leather</div><div class="tile" style="background:#ece7dc;color:#333">String</div><div class="tile" style="background:#ece7dc;color:#333">String</div><div class="tile" style="background:#a8722f;color:#fff">Chest</div><div class="tile" style="background:#ece7dc;color:#333">String</div><div class="tile" style="background:#8b5a2b;color:#fff">Leather</div><div class="tile" style="background:#8b5a2b;color:#fff">Leather</div><div class="tile" style="background:#8b5a2b;color:#fff">Leather</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#8b5a2b;color:#fff">Backpack</div></div>
+  </div>
+  <div class="rnote">Upgrade later through the metal tiers (EMI shows each step).</div>
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Paraglider <span class="mod">Paragliders</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#a7794a;color:#fff">Stick</div><div class="tile" style="background:#8b5a2b;color:#fff">Leather</div><div class="tile" style="background:#a7794a;color:#fff">Stick</div><div class="tile" style="background:#8b5a2b;color:#fff">Leather</div><div class="tile" style="background:#a7794a;color:#fff">Stick</div><div class="tile" style="background:#8b5a2b;color:#fff">Leather</div><div class="tile" style="background:#a7794a;color:#fff">Stick</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#a7794a;color:#fff">Stick</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#6aa3c8;color:#fff">Paraglider</div></div>
+  </div>
+  <div class="rnote">Use it in mid-air. Fires and campfires below you make <b>updrafts</b>.</div>
+</div>
+  </div>
+  <div class="callout tip"><div class="ctitle">Grow your stamina and hearts</div><div><b>Spirit Orbs</b> hide in ruins, temples and treasure. Bring <b>4 orbs</b> to a <b>Goddess Statue</b> (found around villages) for a <b>Heart Container</b> or a <b>Stamina Vessel</b>.</div></div>
+</section>
+<section class="page">
+  <div class="stagehead" style="--c:#c99a2e"><span>2</span>Settle · days 2–5</div>
+  <div class="two">
+    <div>
+      <ul class='check'><li><span class='box'></span><span class='txt'>Find a village: MCA turns villagers into people. Talk, trade, make friends; marriage and families come later.</span></li><li><span class='box'></span><span class='txt'>Craft a <b>Build Tool</b> (MineColonies' building wand).</span></li><li><span class='box'></span><span class='txt'>Craft a <b>Supply Camp</b> (on land) or a <b>Supply Ship</b> (on water) and place it on flat ground near your chosen colony site.</span></li><li><span class='box'></span><span class='txt'>Craft and place the <b>Town Hall</b>: this founds the colony and your first citizens arrive.</span></li><li><span class='box'></span><span class='txt'>Place the <b>Builder's Hut</b> and give the builder materials: <b>every other building goes through the builder</b>.</span></li><li><span class='box'></span><span class='txt'>Next huts, roughly: housing → farmer / fisher (food) → forester → miner → <b>guard tower</b> before raids start.</span></li></ul>
+      <div class="callout info"><div class="ctitle">Your colonists are human</div><div>With <b>MCA x MineColonies Integration</b> (manual jar) colonists use MCA's human models and genetics, you can talk to them, and their children go to school.</div></div>
+    </div>
+    <div class="recipes col">
+      
+<div class="recipe">
+  <div class="rtitle">Build Tool <span class="mod">Structurize</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#8a8f98;color:#fff">Cobble-stone</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#a7794a;color:#fff">Stick</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#a7794a;color:#fff">Stick</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#e0a526;color:#2b1d0e">Build Tool</div></div>
+  </div>
+  <div class="rnote">Any stone-crafting material works (cobblestone, blackstone …).</div>
+</div>
+      
+<div class="recipe">
+  <div class="rtitle">Supply Camp <span class="mod">MineColonies</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#a8722f;color:#fff">Chest</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#a8722f;color:#fff">Chest</div><div class="tile" style="background:#a8722f;color:#fff">Chest</div><div class="tile" style="background:#a8722f;color:#fff">Chest</div><div class="tile" style="background:#a8722f;color:#fff">Chest</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#a8722f;color:#fff">Supply Camp</div></div>
+  </div>
+  <div class="rnote">Same shape with 5 <b>boats</b> makes a <b>Supply Ship</b> for coastal starts.</div>
+</div>
+    </div>
+  </div>
+  <div class="recipes">
+    
+<div class="recipe">
+  <div class="rtitle">Town Hall <span class="mod">MineColonies</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#e0a526;color:#2b1d0e">Build Tool</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#e0a526;color:#2b1d0e">Build Tool</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#c99a2e;color:#2b1d0e">Town Hall</div></div>
+  </div>
+  <div class="rnote">Two Build Tools + 7 planks.</div>
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Builder&#x27;s Hut <span class="mod">MineColonies</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#e0a526;color:#2b1d0e">Build Tool</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#9a6a3a;color:#fff">Wooden Door</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#b98a3a;color:#fff">Builder&#x27;s Hut</div></div>
+  </div>
+  <div class="rnote">Other huts follow the same idea: check EMI (R).</div>
+</div>
+  </div>
+</section>
+<section class="page">
+  <div class="stagehead" style="--c:#8e57b8"><span>3</span>Magic · week 1</div>
+  <div class="two">
+    <div>
+      <ul class='check'><li><span class='box'></span><span class='txt'>Craft the <b>Worn Notebook</b>: Ars Nouveau's in-game guide. Read it.</span></li><li><span class='box'></span><span class='txt'>Find <b>Archwood</b>: magic trees with coloured leaves (red, blue, green, purple). Nature's Compass helps if there's an archwood biome in its list.</span></li><li><span class='box'></span><span class='txt'>Build a <b>Scribe's Table</b> (learn glyphs) and an <b>Imbuement Chamber</b>.</span></li><li><span class='box'></span><span class='txt'>Put <b>lapis or amethyst</b> in the Imbuement Chamber with Source nearby → <b>Source Gems</b>.</span></li><li><span class='box'></span><span class='txt'>Make Source: a <b>Source Jar</b> plus a <b>Sourcelink</b> (the Agronomic one feeds on growing crops: put it by your farm).</span></li><li><span class='box'></span><span class='txt'>Craft the <b>Novice Spell Book</b> and start with simple utility spells (light, break, harvest).</span></li><li><span class='box'></span><span class='txt'><b>Ars Elemental</b> (manual jar) adds elemental schools, foci and armor for flashier magic later.</span></li></ul>
+    </div>
+    <div class="recipes col">
+      
+<div class="recipe">
+  <div class="rtitle">Worn Notebook <span class="badge">shapeless</span><span class="mod">Ars Nouveau</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(2,42px);grid-template-rows:repeat(1,42px)"><div class="tile" style="background:#7a4a2c;color:#fff">Book</div><div class="tile" style="background:#2f5fb3;color:#fff">Lapis</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#5d4a8a;color:#fff">Worn Notebook</div></div>
+  </div>
+  
+</div>
+      
+<div class="recipe">
+  <div class="rtitle">Novice Spell Book <span class="badge">shapeless</span><span class="mod">Ars Nouveau</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(2,42px)"><div class="tile" style="background:#7a4a2c;color:#fff">Book</div><div class="tile" style="background:#c9ced6;color:#222">Iron Shovel</div><div class="tile" style="background:#c9ced6;color:#222">Iron Pickaxe</div><div class="tile" style="background:#c9ced6;color:#222">Iron Axe</div><div class="tile" style="background:#c9ced6;color:#222">Iron Sword</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#4a6fb3;color:#fff">Novice Spell Book</div></div>
+  </div>
+  <div class="rnote">Book + one iron shovel, pickaxe, axe and sword.</div>
+</div>
+    </div>
+  </div>
+  <div class="recipes">
+    
+<div class="recipe">
+  <div class="rtitle">Scribe&#x27;s Table <span class="mod">Ars Nouveau</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#7d4fa0;color:#fff">Archwood Slab</div><div class="tile" style="background:#7d4fa0;color:#fff">Archwood Slab</div><div class="tile" style="background:#7d4fa0;color:#fff">Archwood Slab</div><div class="tile" style="background:#f0cf6b;color:#3a2c05">Gold Nugget</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#f0cf6b;color:#3a2c05">Gold Nugget</div><div class="tile" style="background:#5e3a7a;color:#fff">Archwood Log</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#5e3a7a;color:#fff">Archwood Log</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#7d4fa0;color:#fff">Scribe&#x27;s Table</div></div>
+  </div>
+  
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Imbuement Chamber <span class="mod">Ars Nouveau</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#9467b8;color:#fff">Archwood Planks</div><div class="tile" style="background:#e2b33c;color:#3a2c05">Gold Ingot</div><div class="tile" style="background:#9467b8;color:#fff">Archwood Planks</div><div class="tile" style="background:#9467b8;color:#fff">Archwood Planks</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#9467b8;color:#fff">Archwood Planks</div><div class="tile" style="background:#9467b8;color:#fff">Archwood Planks</div><div class="tile" style="background:#e2b33c;color:#3a2c05">Gold Ingot</div><div class="tile" style="background:#9467b8;color:#fff">Archwood Planks</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#9467b8;color:#fff">Imbuement Chamber</div></div>
+  </div>
+  
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Source Jar <span class="mod">Ars Nouveau</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#7d4fa0;color:#fff">Archwood Slab</div><div class="tile" style="background:#7d4fa0;color:#fff">Archwood Slab</div><div class="tile" style="background:#7d4fa0;color:#fff">Archwood Slab</div><div class="tile" style="background:#bfe3ee;color:#20424d">Glass</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#bfe3ee;color:#20424d">Glass</div><div class="tile" style="background:#7d4fa0;color:#fff">Archwood Slab</div><div class="tile" style="background:#7d4fa0;color:#fff">Archwood Slab</div><div class="tile" style="background:#7d4fa0;color:#fff">Archwood Slab</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#bfe3ee;color:#20424d">Source Jar</div></div>
+  </div>
+  
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Agronomic Sourcelink <span class="mod">Ars Nouveau</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#c86fd8;color:#fff">Source Gem</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#e2b33c;color:#3a2c05">Gold Ingot</div><div class="tile" style="background:#d8c35a;color:#3a2c05">Wheat</div><div class="tile" style="background:#e2b33c;color:#3a2c05">Gold Ingot</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#c86fd8;color:#fff">Source Gem</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#8bb35a;color:#fff">Agronomic Sourcelink</div></div>
+  </div>
+  <div class="rnote">Other sourcelinks feed on mobs, food or fire.</div>
+</div>
+  </div>
+</section>
+<section class="page">
+  <div class="stagehead" style="--c:#5f7f6a"><span>4</span>Machines · weeks 1–2</div>
+  <div class="two">
+    <div>
+      <ul class='check'><li><span class='box'></span><span class='txt'>Mine <b>andesite</b> and get <b>iron nuggets</b> (or zinc nuggets: zinc ore is Create's own).</span></li><li><span class='box'></span><span class='txt'>Craft <b>Andesite Alloy</b>: the backbone of early Create.</span></li><li><span class='box'></span><span class='txt'>Make <b>shafts</b> and <b>cogwheels</b>, then a <b>water wheel</b> on a river for free power.</span></li><li><span class='box'></span><span class='txt'>Right-click a <b>stripped log</b> with andesite alloy → <b>Andesite Casing</b>.</span></li><li><span class='box'></span><span class='txt'>Build a <b>Mechanical Press</b> under a Depot or belt: it turns ingots into <b>sheets</b>, which airships need.</span></li><li><span class='box'></span><span class='txt'>Craft a <b>Wrench</b> to rotate and pick up machines.</span></li></ul>
+      <div class="chain"><span>Water Wheel</span>➜<span>Shaft</span>➜<span>Cogwheel</span>➜<span>Mechanical Press</span>➜<span>Iron Sheets</span></div>
+      <div class="callout tip"><div class="ctitle">Ponder everything</div><div>Hover any Create item and <b>hold W</b>: an animated scene shows how to place and power it.</div></div>
+    </div>
+    <div class="recipes col">
+      
+<div class="recipe">
+  <div class="rtitle">Andesite Alloy <span class="mod">Create</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(2,42px);grid-template-rows:repeat(2,42px)"><div class="tile" style="background:#dfe3e8;color:#222">Iron Nugget</div><div class="tile" style="background:#9da39a;color:#222">Andesite</div><div class="tile" style="background:#9da39a;color:#222">Andesite</div><div class="tile" style="background:#dfe3e8;color:#222">Iron Nugget</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#8f9a82;color:#fff">Andesite Alloy</div></div>
+  </div>
+  <div class="rnote">Zinc nuggets work too.</div>
+</div>
+      
+<div class="recipe">
+  <div class="rtitle">Shaft <span class="mod">Create</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(1,42px);grid-template-rows:repeat(2,42px)"><div class="tile" style="background:#8f9a82;color:#fff">Andesite Alloy</div><div class="tile" style="background:#8f9a82;color:#fff">Andesite Alloy</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#7c8a74;color:#fff">Shaft</div><div class="count">×8</div></div>
+  </div>
+  
+</div>
+    </div>
+  </div>
+  <div class="recipes">
+    
+<div class="recipe">
+  <div class="rtitle">Cogwheel <span class="badge">shapeless</span><span class="mod">Create</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(2,42px);grid-template-rows:repeat(1,42px)"><div class="tile" style="background:#7c8a74;color:#fff">Shaft</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#8a6d45;color:#fff">Cogwheel</div></div>
+  </div>
+  
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Water Wheel <span class="mod">Create</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#7c8a74;color:#fff">Shaft</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div><div class="tile" style="background:#c4995e;color:#2b1d0e">Planks</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#a7794a;color:#fff">Water Wheel</div></div>
+  </div>
+  
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Mechanical Press <span class="mod">Create</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(1,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#7c8a74;color:#fff">Shaft</div><div class="tile" style="background:#6f7d66;color:#fff">Andesite Casing</div><div class="tile" style="background:#b9bec6;color:#222">Iron Block</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#6f7d66;color:#fff">Mechanical Press</div></div>
+  </div>
+  <div class="rnote">Casing = andesite alloy applied to a stripped log.</div>
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Wrench <span class="mod">Create</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(2,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#e8c24f;color:#3a2c05">Gold Sheet</div><div class="tile" style="background:#e8c24f;color:#3a2c05">Gold Sheet</div><div class="tile" style="background:#e8c24f;color:#3a2c05">Gold Sheet</div><div class="tile" style="background:#8a6d45;color:#fff">Cogwheel</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#a7794a;color:#fff">Stick</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#e2b33c;color:#3a2c05">Wrench</div></div>
+  </div>
+  <div class="rnote">Gold sheets come from the press.</div>
+</div>
+  </div>
+</section>
+<section class="page">
+  <div class="stagehead" style="--c:#3f8fb8"><span>5</span>First flight · week 2</div>
+  <div class="two">
+    <div>
+      <ul class='check'><li><span class='box'></span><span class='txt'>Your first craft is a <b>hot-air balloon</b>: no brass needed.</span></li><li><span class='box'></span><span class='txt'>Make <b>Hot Air Envelopes</b> (wool + sticks) for the balloon.</span></li><li><span class='box'></span><span class='txt'>Make a <b>Hot Air Burner</b> (iron sheets, a block of coal, andesite alloy, redstone) to heat it.</span></li><li><span class='box'></span><span class='txt'>Build a small gondola, add a <b>Steering Wheel</b>, then place the <b>Physics Assembler</b> and assemble.</span></li><li><span class='box'></span><span class='txt'>Ponder (W) on each part shows how to place it. Start small: one burner under a compact envelope.</span></li><li><span class='box'></span><span class='txt'>Waystones let you hop home, and Waystones: Sable supports a destination <b>on the airship</b>.</span></li></ul>
+      <div class="callout info"><div class="ctitle">Two propeller sizes</div><div>Small andesite propellers are available before brass. The large <b>Propeller Bearing</b> needs <b>brass casing</b> and a heated mixer.</div></div>
+    </div>
+    <div class="recipes col">
+      
+<div class="recipe">
+  <div class="rtitle">Hot Air Envelope <span class="mod">Aeronautics</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(2,42px);grid-template-rows:repeat(2,42px)"><div class="tile" style="background:#f4f4f4;color:#333">Wool</div><div class="tile" style="background:#a7794a;color:#fff">Stick</div><div class="tile" style="background:#a7794a;color:#fff">Stick</div><div class="tile" style="background:#f4f4f4;color:#333">Wool</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#f4f4f4;color:#333">Hot Air Envelope</div><div class="count">×4</div></div>
+  </div>
+  <div class="rnote">Dye the wool for coloured envelopes.</div>
+</div>
+      
+<div class="recipe">
+  <div class="rtitle">Hot Air Burner <span class="mod">Aeronautics</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#d3d8de;color:#222">Iron Sheet</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#d3d8de;color:#222">Iron Sheet</div><div class="tile" style="background:#d3d8de;color:#222">Iron Sheet</div><div class="tile" style="background:#2b2b2b;color:#fff">Block of Coal</div><div class="tile" style="background:#d3d8de;color:#222">Iron Sheet</div><div class="tile" style="background:#8f9a82;color:#fff">Andesite Alloy</div><div class="tile" style="background:#c0392b;color:#fff">Red-stone</div><div class="tile" style="background:#8f9a82;color:#fff">Andesite Alloy</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#d35400;color:#fff">Hot Air Burner</div></div>
+  </div>
+  
+</div>
+    </div>
+  </div>
+  <div class="recipes">
+    
+<div class="recipe">
+  <div class="rtitle">Physics Assembler <span class="mod">Simulated</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)"><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#8d8d8d;color:#fff">Lever</div><div class="tile empty" style="background:#1f2430;color:#1f2430"></div><div class="tile" style="background:#8f9a82;color:#fff">Andesite Alloy</div><div class="tile" style="background:#6f7d66;color:#fff">Andesite Casing</div><div class="tile" style="background:#8f9a82;color:#fff">Andesite Alloy</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#5f7f6a;color:#fff">Physics Assembler</div></div>
+  </div>
+  <div class="rnote">Turns your build into a flying physics object.</div>
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Steering Wheel <span class="mod">Simulated</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(1,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#7a5d38;color:#fff">Large Cogwheel</div><div class="tile" style="background:#6f7d66;color:#fff">Andesite Casing</div><div class="tile" style="background:#7c8a74;color:#fff">Shaft</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#7a5d38;color:#fff">Steering Wheel</div></div>
+  </div>
+  
+</div>
+    
+<div class="recipe">
+  <div class="rtitle">Propeller Bearing <span class="mod">Aeronautics</span></div>
+  <div class="rbody">
+    <div class="grid" style="grid-template-columns:repeat(1,42px);grid-template-rows:repeat(3,42px)"><div class="tile" style="background:#c4995e;color:#2b1d0e">Wooden Slab</div><div class="tile" style="background:#d3d8de;color:#222">Iron Sheet</div><div class="tile" style="background:#c9a227;color:#3a2c05">Brass Casing</div></div>
+    <div class="arrow">➜</div>
+    <div class="outwrap"><div class="tile big" style="background:#c9a227;color:#3a2c05">Propeller Bearing</div></div>
+  </div>
+  <div class="rnote">Midgame: brass casing.</div>
+</div>
+  </div>
+</section>
+<section class="page">
+  <div class="stagehead" style="--c:#2f5f8f"><span>6</span>Midgame goals</div>
+  <div class="two">
+    <div>
+      <ul class='check'><li><span class='box'></span><span class='txt'><b>Nether</b>. Use an Empty Blaze Burner on a blaze or its spawner. The filled burner heats the mixer for brass.</span></li><li><span class='box'></span><span class='txt'><b>Aether</b>: a glowstone frame lit with a water bucket. Sky islands, good for airships. Bring the glowstone back from the Nether.</span></li><li><span class='box'></span><span class='txt'><b>Colony growth</b>: warehouse and couriers, more housing, guard towers. Raids scale with your colony.</span></li><li><span class='box'></span><span class='txt'><b>Trains</b> (Steam 'n' Rails) and airship routes (Automated Logistics) between colony and outposts.</span></li><li><span class='box'></span><span class='txt'><b>Hostile Skies</b> adds pillager airship patrols. Keep simulation distance at <b>10 chunks</b> for encounters.</span></li><li><span class='box'></span><span class='txt'><b>Alex's Caves</b>: six huge, rare cave biomes (magnetic, toxic, primordial with dinosaurs …). Go prepared.</span></li><li><span class='box'></span><span class='txt'>Start the <b>End Remastered</b> eye hunt (right).</span></li></ul>
+      <div class="callout info"><div class="ctitle">Later chapters</div><div>The Sift (an Ancient City portal opened with a melody), the End (Nullscape) and space (Cosmonautics) come after the midgame.</div></div>
+    </div>
+    <div>
+      <h3>The 16 End eyes: you need any 12</h3>
+      <table class="eyes"><tr><th></th><th>Eye</th><th>Where</th></tr><tr><td><span class='box'></span></td><td><b>Old Eye</b></td><td>Desert pyramids</td></tr><tr><td><span class='box'></span></td><td><b>Nether Eye</b></td><td>Nether fortresses</td></tr><tr><td><span class='box'></span></td><td><b>Cold Eye</b></td><td>Igloos</td></tr><tr><td><span class='box'></span></td><td><b>Rogue Eye</b></td><td>Jungle pyramids</td></tr><tr><td><span class='box'></span></td><td><b>Black Eye</b></td><td>Buried treasure chests</td></tr><tr><td><span class='box'></span></td><td><b>Magical Eye</b></td><td>Dropped by Evokers</td></tr><tr><td><span class='box'></span></td><td><b>Lost Eye</b></td><td>Mineshafts</td></tr><tr><td><span class='box'></span></td><td><b>Corrupted Eye</b></td><td>Pillager outposts</td></tr><tr><td><span class='box'></span></td><td><b>Wither Eye</b></td><td>Dropped by the Wither</td></tr><tr><td><span class='box'></span></td><td><b>Guardian Eye</b></td><td>Elder Guardians</td></tr><tr><td><span class='box'></span></td><td><b>Witch Eye</b></td><td>Crafted from a witch pupil</td></tr><tr><td><span class='box'></span></td><td><b>Cursed Eye</b></td><td>Bastion treasure chests</td></tr><tr><td><span class='box'></span></td><td><b>Exotic Eye</b></td><td>Crafted from aquatic items</td></tr><tr><td><span class='box'></span></td><td><b>Evil Eye</b></td><td>Bought from a master cleric</td></tr><tr><td><span class='box'></span></td><td><b>Undead Eye</b></td><td>Crafted from an Undead Soul</td></tr><tr><td><span class='box'></span></td><td><b>Cryptic Eye</b></td><td>Rare, while enchanting</td></tr></table>
+      <p class="small">With 12 eyes, throw them to find the Stronghold and place all 12 in the portal frame.</p>
+    </div>
+  </div>
+</section>
+<section class="page">
+  <div class="stagehead" style="--c:#a33b3b"><span>!</span>Threats and things to watch out for</div>
+  <svg viewBox="0 0 760 300" class="threat" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="10" width="160" height="46" rx="8" fill="#7aa35b"/><text x="24" y="39" font-size="16" font-weight="700" fill="#fff">Early</text><foreignObject x="184" y="12" width="560" height="46"><div xmlns="http://www.w3.org/1999/xhtml" class="tt">Biome-specific undead and spiders, creeper variants, Alex&#x27;s Mobs predators, Fangs &#x27;n Claws, nights</div></foreignObject><rect x="10" y="66" width="200" height="46" rx="8" fill="#c99a2e"/><text x="24" y="95" font-size="16" font-weight="700" fill="#fff">Early–mid</text><foreignObject x="224" y="68" width="520" height="46"><div xmlns="http://www.w3.org/1999/xhtml" class="tt">Alex&#x27;s Caves biomes, Ribbit Croaks raids, colony raids as the town grows, Hedge&#x27;s Bestiary, Myths &amp; Legends</div></foreignObject><rect x="10" y="122" width="240" height="46" rx="8" fill="#c0662f"/><text x="24" y="151" font-size="16" font-weight="700" fill="#fff">Mid</text><foreignObject x="264" y="124" width="480" height="46"><div xmlns="http://www.w3.org/1999/xhtml" class="tt">Hostile Skies patrols, Mowzie&#x27;s Mobs bosses, Legendary Monsters, Aquamirae ice maze, Nether, Aether bosses</div></foreignObject><rect x="10" y="178" width="280" height="46" rx="8" fill="#a33b3b"/><text x="24" y="207" font-size="16" font-weight="700" fill="#fff">Late</text><foreignObject x="304" y="180" width="440" height="46"><div xmlns="http://www.w3.org/1999/xhtml" class="tt">L_Ender&#x27;s Cataclysm, Qliphoth Awakening, the Sift&#x27;s Monarch, Wither, Ender Dragon</div></foreignObject><rect x="10" y="234" width="320" height="46" rx="8" fill="#5b2d6e"/><text x="24" y="263" font-size="16" font-weight="700" fill="#fff">Finale</text><foreignObject x="344" y="236" width="400" height="46"><div xmlns="http://www.w3.org/1999/xhtml" class="tt">The Day of the Beast (candidate) or a scripted finale</div></foreignObject></svg>
+  <div class="two">
+    <div>
+      <ul class='check'><li><span class='box'></span><span class='txt'><b>Smarter mobs</b> (Improved Mobs) grow stronger over time. Walls, lighting, and guards help protect your colony.</span></li><li><span class='box'></span><span class='txt'><b>Creepers</b> come in biome variants (Creeper Overhaul) with different blasts. Learn the colours.</span></li><li><span class='box'></span><span class='txt'><b>Endermen</b> have 20+ biome variants; some are aggressive.</span></li><li><span class='box'></span><span class='txt'><b>Wildlife bites back</b>: Alex's Mobs predators, Fangs 'n Claws enemies, Hedge's Bestiary and Myths & Legends creatures.</span></li><li><span class='box'></span><span class='txt'><b>Boss structures</b> (Cataclysm, Mowzie's, Legendary Monsters, Qliphoth, Aquamirae): scout them, don't fight them early.</span></li></ul>
+    </div>
+    <div>
+      <ul class='check'><li><span class='box'></span><span class='txt'><b>Winter</b>: crops slow or stop, snow piles up. Stock food and plan colony farms before it arrives.</span></li><li><span class='box'></span><span class='txt'><b>Ribbit Croaks</b> raid swamp Ribbit villages; <b>colony raids</b> grow with your town.</span></li><li><span class='box'></span><span class='txt'><b>Alex's Caves</b>: radiation in Toxic Caves, darkness in the Abyssal Chasm, big dinosaurs in Primordial Caves.</span></li><li><span class='box'></span><span class='txt'><b>Airships</b>: a fall from the sky is still a fall. Keep the paraglider on you.</span></li><li><span class='box'></span><span class='txt'><b>Graves</b> hold your items after death: go back, and don't get greedy on the run.</span></li></ul>
+    </div>
+  </div>
+</section>
+<section class="page">
+  <div class="stagehead" style="--c:#555"><span>i</span>Cheat sheet</div>
+  <div class="grid3">
+    <div class="card"><h3>Getting around</h3><ol>
+      <li>Walking + <b>paraglider</b></li><li><b>Horses</b> (Icy's Better Horses)</li><li><b>Hot-air balloon</b></li>
+      <li><b>Propeller airship</b></li><li><b>Ornithopter glider</b> (Create, later)</li><li><b>Waystones</b> (fast travel)</li><li>Space (Cosmonautics, late)</li></ol></div>
+    <div class="card"><h3>Where things go</h3><ul>
+      <li><b>You</b>: backpack + Sophisticated chests</li><li><b>Colony</b>: MineColonies warehouse</li>
+      <li><b>Factory</b>: Create logistics</li><li><b>Magic items</b>: Ars storage</li></ul></div>
+    <div class="card"><h3>Look it up</h3><ul>
+      <li><b>R / U</b>: recipe / uses (EMI)</li><li><b>Hold W</b>: Ponder (Create, Aeronautics)</li>
+      <li><b>Worn Notebook</b>: Ars</li><li><b>Jade</b>: look at a block</li><li><b>Explorer's / Nature's Compass</b>: find structures / biomes</li></ul></div>
+  </div>
+  <div class="grid3">
+    <div class="card"><h3>Food</h3><p>Farmer's Delight meals beat raw food; Hands-On Delight lets you cook in-world. Colony cooks and farmers take over later.</p></div>
+    <div class="card"><h3>Fishing</h3><p>Autofish recasts for you. Unusual Fish and Hybrid Aquatic fill rivers and seas with new catches.</p></div>
+    <div class="card"><h3>Looks</h3><p>Better Clouds uses the Minecraft Clouds setting. Complementary shaders are installed and off by default. VanitySlots and Simple Hats handle cosmetics.</p></div>
+  </div>
+  <div class="callout tip"><div class="ctitle">Schematics from createmod.com</div><div>Those are Create <b>.nbt</b> schematics. Drop them in the instance's <b>schematics</b> folder, load one at a <b>Schematic Table</b> onto an Empty Schematic, place it, and a <b>Schematicannon</b> builds it from your materials. <b>Forgematica</b> (Litematica for NeoForge) also loads them as a see-through guide for building by hand.</div></div>
+  <div class="foot">Generated from <code>modpack1/docs/guide/make_guide.py</code>. Pack: <code>modpack1/pack.toml</code>. Audit: <code>modpack1/audit.md</code>.</div>
+</section></body></html>

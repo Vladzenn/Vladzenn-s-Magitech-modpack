@@ -1,0 +1,306 @@
+name = "Modpack 1"
+version = "0.1.9"
+summary = "A colony builder with magitech and a lot of exploration"
+minecraft = "1.21.1"
+loader = "neoforge"              # Phase 1: Create, Aeronautics and Ars are NeoForge-only on 1.21.1; MineColonies is NeoForge/Forge (brief.md)
+starter = "1.21.1"               # pulls in Creation guide/starter/1.21.1 (perf, visual, QoL mods, resource packs, configs, options)
+exclude = ["fresh-animations"]   # re-added in [resourcepacks] below so its add-on packs can sit above it
+fabric_via_connector = ["flashback"]  # owner opted into Connector for this pack's recording tools
+# (TooManyRecipeViewers -> JEI, and Sodium Dynamic Lights -> LambDynamicLights with RSO back, are fixed in the starter, 2026-11-25)
+
+[pins]                           # boot test 2026-11-25
+geckolib = "4.9.4"               # The Sift's listing points at 4.6.6 (its jar accepts [4.5.8,5)); 12 mods need 4.7-4.9.1
+malfu-combat-animation = "6kKftwaA"  # 3.0. The 3.1 jar's mod version "3.1-1.21.1+" isn't a valid Java module version, so
+                                     # NeoForge dies before the main menu. 3.1 only added a Simply Swords halberd fix (boot test 2, 2026-11-25)
+flashback = "88TH0buq"          # 0.39.7 for 1.21.1, the version targeted by Flashback NeoForge Fixed
+
+[ignore_deps.neoforge]
+flashback = ["fabric-api"]      # Connector pulls in Forgified Fabric API, which supplies the same mod ID
+
+# DRAFT for Checkpoint B (2026-11-24). Research: research-worldgen.md, research-core.md.
+# CurseForge-only jars go in overrides/mods/ by hand (the builder can't fetch or check them):
+#   MineColonies, Structurize, BlockUI, Domum Ornamentum, MultiPiston, StyleColonies,
+#   MCA x MineColonies Integration (colonists get MCA's human models, genetics and dialogue; needs MCA 7.7.36+),
+#   Ars Elemental 0.7.9.2 (the main Ars addon: four elemental schools, elemental foci and armor; CurseForge only),
+#   (optional) MineColonies Tweaks, MineColonies Compatibility, Create: MineColonies Link,
+#   (last, experimental) Immersive Portals CE, (optional) Create: AeroPortals
+
+[boot_fixes]                     # first boot test 2026-11-25 (JEI now comes from the starter)
+fdlib = "Library Qliphoth Awakening needs but doesn't declare on Modrinth"
+
+[core]                           # key = Modrinth slug, value = why it's here
+minecraft-comes-alive-reborn = "Villagers with personalities, relationships and families: the social side of the colony fantasy"
+create = "The tech half of magitech: machines, automation, logistics"
+create-aeronautics = "Airships for exploring the big world and linking colonies"
+ars-nouveau = "Spell crafting and magical automation (the magic half of magitech)"
+
+[worldgen]
+lithosphere = "Terrain shaper: continents, cinematic mountains, karst, river valleys, rain shadow"
+natures-spirit = "Biome layer: real-world-inspired biomes, new woods and plants"
+vb-compat = "Puts Vanilla Backport's leaf litter, wildflowers and fallen trees into Nature's Spirit biomes"
+improved-village-placement = "Villages only on flat ground (Lithosphere's mountains); villages matter for MCA"
+genesis-world-previewer-pregenerator = "Biome/structure map on Create New World, pick spawn, pre-generate chunks before entering the world"
+
+[seasons_time]
+ecliptic-seasons = "Seasons: 24 solar terms, gradual snow, seasonal weather; handles NS biomes and DH by itself. Turn off DynamicDaylightDuration"
+betterdays = "Day 20 min, night 10 min (config: speedMethod MINUTES, daySpeedMinutes 20, nightSpeedMinutes 10)"
+straw-bed-backport = "Straw bed from the released 26.3 drop: one-use bed for camping on expeditions (vanilla-accurate recipe)"
+
+[magic_compat]                   # Iron's Spells dropped 2026-11-24 (owner: simplicity); Ars is the one magic system
+ars-creo = "Create <-> Ars Nouveau integration"
+ars-sable = "Ars Nouveau works on airships (Sable sublevels)"
+ars-controle = "More Ars control: spell warping across dimensions, carry a ritual's effect with you, logic filters"
+ars-unification = "Ars machines can process other mods' recipes (Farmer's Delight, Create ...)"
+
+[aeronautics_compat]
+sablecompat = "Physics tags (mass etc.) for modded blocks on airships (Create Plus uses it)"
+create-aeronautics-compatability = "Fixes mods that don't work with Aeronautics"
+jade-sable-compat = "Jade (starter) shows blocks on airships"
+contraption-lights = "Lights on airships and contraptions shine on the world and back, through LambDynamicLights (starter); optional coloured light"
+ssrd = "Airships render at long range, with Distant Horizons support"
+
+[aeronautics_addons]             # owner asked for a lot of them; trim at Checkpoint B
+create-propulsion-simulated = "Thrusters and propulsion for airships"
+create-aeroworks = "Gyroscope, joystick and other flight-control blocks"
+create-aeronautics-transmission-linkage = "Parts for designing vehicles"
+create-aeronautics-gadgets-and-gizmos = "New ways to control and interact with airships"
+create-aeronautics-automated-logistics = "Airship station networks, automatic docking and routes (colony logistics)"
+create-aeronautics-encased-fluid-pipes = "Encase fluid pipes in the hot-air envelope (Create Plus uses it)"
+create-aeronautics-climbable-rope = "Climb ropes with an empty hand"
+create-aeronautics-throwable-rope-connector = "Throw rope connectors to dock airships"
+create-hangars = "Worldgen hangars to find while exploring"
+create-deep-seas = "Submarines and boats (beta)"
+create-aeronautics-physics-gantry = "Physics gantry"
+linear-bearing = "Working linear bearing"
+aeronautics-dyeable-components = "Dyeable airship components"
+aeronautics-propeller-blur = "Propeller blur at high RPM (visual)"
+
+[storage]
+sophisticated-backpacks = "Backpacks (owner's pick; Create Plus uses it)"
+sophisticated-storage = "Upgradeable chests and barrels (owner's pick)"
+sophisticated-backpacks-create-integration = "Backpacks on Create contraptions (official)"
+sophisticated-storage-create-integration = "Sophisticated Storage on Create contraptions (official)"
+
+[exploration]
+paragliders = "Early game: Breath of the Wild paraglider, stamina, updrafts, heart/stamina upgrades from statues"
+create-ornithopter-glider = "Later game: Da Vinci wing glider built with Create's Mechanical Crafter"
+explorers-compass = "Find structures"
+natures-compass = "Find biomes"
+waystones = "Fast travel; balanced in config (no village waystones, rarer wild ones, real costs)"
+waystones-sable = "Waystones on airships: teleport back to a far-away airship (beta)"
+
+[dimensions]
+aether = "The Aether dimension (native Immersive Portals support). Stale: last update 2025-09"
+deep-aether = "More Aether content"
+mielons-the-sift = "The Sift (fan-made dimension; owner's exception to the no-unreleased rule, 2026-11-24)"
+
+[nether]                         # owner approved the Nether plan; biome mod is a provisional pick
+amplified-nether = "Taller, more dramatic Nether terrain (Stardust Labs)"
+nether-descent = "Five Nether biomes with blocks, mobs and structures (Potion Studios). Provisional pick over Luminous: Nether"
+yungs-better-nether-fortresses = "Redesigned Nether fortresses (Create Plus uses it)"
+
+[end]                            # owner's pick 2026-11-24
+nullscape = "Vast, bleak End terrain up to 384 blocks tall: an airship frontier (Stardust Labs)"
+yungs-better-end-island = "Redesigned main End island and dragon arena"
+mes-moogs-end-structures = "Vanilla-style structures across the outer End"
+
+[structures]
+yungs-better-dungeons = "Redesigned dungeons"
+yungs-better-mineshafts = "Redesigned mineshafts"
+yungs-better-strongholds = "Redesigned strongholds"
+yungs-better-desert-temples = "Redesigned desert temples"
+yungs-better-jungle-temples = "Redesigned jungle temples"
+yungs-better-ocean-monuments = "Redesigned ocean monuments"
+yungs-better-witch-huts = "Redesigned witch huts"
+yungs-extras = "Small extra structures and features"
+yungs-bridges = "Bridges over rivers (Lithosphere has river valleys)"
+
+[weather]                        # owner approved: Particle Rain (starter) + these; no storm overhaul
+better-clouds = "Better-looking clouds"
+atmospherics = "Per-biome fog, sky, haze and stars"
+sound-physics-remastered = "Reverb and occlusion (3 reference packs)"
+ambientsounds = "Biome ambience (2 reference packs)"
+cool-rain-reforged = "Rain sounds on different blocks"
+
+[combat]
+better-combat = "Weapon swing animations and combos"
+emf-compat-better-combat = "Better Combat works with EMF player models (Fresh Moves in the starter)"
+combat-roll = "Dodge roll"
+malfu-combat-animation = "New default Better Combat animations"
+
+[animations]
+# Fresh Food left out: it pulls in Sinytra Connector (2026-11-24 check)
+not-enough-animations-emf-compat = "Not Enough Animations works with EMF player models (Fresh & Smooth uses it)"
+create-emf-compat-skyhook = "Create/Aeronautics player poses work with EMF player models (Fresh Moves)"
+3dskinlayers = "3D skin layers (2 reference packs)"
+wavey-capes = "Capes move with physics (2 reference packs)"
+cameraoverhaul = "Camera roll and tilt while moving (2 reference packs). Only camera-tilt mod: no Aeronautics Camera Sync"
+fwa = "Fancy World Animations: doors, chests and other world animations (Fresh & Smooth)"
+swinging-lanterns = "Lanterns swing (Fresh & Smooth)"
+golem-spawn-animation = "Golem build animation (Fresh & Smooth)"
+elytra-physics = "Elytra physics (Chocolate)"
+smooth-swapping = "Items slide between slots instead of jumping (the mod Fresh & Smooth's BIA repackages; BIA's NeoForge jar crashes, 2026-11-25)"
+
+# ---------------------------------------------------------------- round 1 additions (owner: "kitchen sink", 2026-11-24)
+
+[maps_qol]
+xaeros-minimap = "Minimap for a big exploration world (Cobbleverse, Chocolate)"
+xaeros-world-map = "World map; needed by Xaero's Drawing (Cobbleverse, Chocolate)"
+xaeros-drawing = "Draw on the map: mark colonies, routes, airship docks (owner's cool-mods list; beta)"
+fancy-toasts = "Nicer advancement pop-ups (owner's cool-mods list; Fresh & Smooth)"
+trashslot = "Trash slot in the inventory (Create Plus)"
+smooth-gui = "Smooth GUI open animations (Fresh & Smooth, Chocolate)"
+xp-tome = "Store XP in a book: pairs with Waystones' XP costs (owner's cool-mods list)"
+building-wands = "Building wands for big builds (owner's cool-mods list; beta)"
+
+[stability]
+structure-layout-optimizer = "Faster jigsaw structure generation: YUNG's, villages, MES (Create Plus)"
+neruina = "Stops a ticking-entity crash from killing the world (Create Plus)"
+packet-fixer = "Raises packet limits for big modpacks (Create Plus)"
+crash-assistant = "Readable crash screen (Fresh & Smooth, Fabulously Optimized)"
+create-smart-bounds = "Tighter Create block hitboxes (Create Plus)"
+
+[recording]                      # the owner records gameplay
+freecam = "Detached camera for shots (Fresh & Smooth, Vanilla Perfected)"
+better-f1-reborn = "Cleaner F1 hidden-HUD mode for screenshots and recording"
+flashback = "Record gameplay and reframe it afterwards for B-roll and cinematic shots"
+connector = "Loads the Fabric build of Flashback on NeoForge"
+flashback-neoforge-fixed = "Preserves Create contraptions and Aeronautics airships in Flashback replays"
+
+[building]
+supplementaries = "Vanilla+ blocks and items: jars, signposts, weather vanes (colony decor)"
+amendments = "Vanilla block tweaks by the Supplementaries author (Create Plus)"
+supplementaries-squared = "Extra Supplementaries content (owner's cool-mods list)"
+emf-compat-supplementaries = "Supplementaries poses with EMF player models"
+handcrafted = "Furniture for colony and MCA homes"
+forgematica = "Litematica's NeoForge port (owner's request): schematic previews, placement guides, area tools. createmod.com .nbt files also work with Create's own Schematicannon"
+
+[create_addons]
+"create-steam-n-rails-1.21.1" ="More trains and track types for colony logistics (Create Plus)"
+bellsandwhistles = "Train decoration (pairs with Steam 'n' Rails)"
+create-bits-n-bobs = "Extra Create decoration and tech blocks (Create Plus)"
+create-enchantment-industry = "Liquid XP and automated enchanting (Create Plus); feeds Waystones costs and XP Tome"
+copycats = "Copycat blocks for detailed Create builds"
+copycats-plus-aeronautics-weight = "Sensible airship mass for copycat blocks"
+create-pattern-schematics = "Repeat-pattern schematics: helps big colony builds (Create Plus)"
+create-big-cannons = "Cannons for airships and colony defence (Create Plus)"
+create-big-cannons-equally-opposite = "Cannon recoil and impacts move airships (Sable)"
+
+[food]                           # owner: optional; added for the colony kitchen
+farmers-delight = "Cooking and new crops"
+arsdelight = "Ars Nouveau x Farmer's Delight food"
+slice-and-dice = "Create automates Farmer's Delight cooking (Create Plus)"
+farmers-cutting-natures-spirit = "Cutting-board recipes for Nature's Spirit woods"
+alexs-mobs-continued-delight = "Alex's Mobs food works with Farmer's Delight"
+
+[magic_addons]
+ars-additions = "Ars Nouveau quality-of-life additions"
+artifacts = "Rare artifacts found while exploring (Curios)"
+
+[wildlife_and_seas]
+explorify = "Vanilla-friendly extra structures (instead of When Dungeons Arise)"
+aquamirae = "Frozen-sea ship graveyard, deep-sea creatures and a boss (owner's cool-mods list)"
+hybrid-aquatic = "Underwater life for ocean exploration (owner's cool-mods list)"
+unusual-fish = "Fictional fish and sea creatures (owner's request); different style from Hybrid Aquatic's real-world sea life"
+
+[vanity]
+vanity = "VanitySlots: vanity armor slots (owner's request). Needs Accessories (beta) beside Curios; 1.21.1 build is from 2024: boot-test"
+
+[visuals_extra]
+euphoria-patches = "Complementary shader add-on: better rain, wet surfaces, more effects (Fresh & Smooth)"
+wavify = "Ambient waves on beaches, oceans and rivers (owner's cool-mods list)"
+thunderhead = "Cinematic lightning and thunder (owner's cool-mods list; brand new, 1 build)"
+
+[tuning]
+kubejs = "Recipe and progression tweaks in Phase 6"
+
+[options_txt]                    # first-launch defaults on top of the starter's
+darkMojangStudiosBackground = true   # black instead of red Mojang loading screen, to match the branded loading art
+simulationDistance = 10            # Create: Hostile Skies requires 10 chunks
+renderClouds = '"true"'             # Fancy clouds, used by Better Clouds
+
+[branding]                       # owner asked for a proper menu, 2026-11-25. Art: branding/CODEX_PROMPT.md -> branding/art/
+fancymenu = "Custom title screen, window title and icon for Vladzenn's Magitech (Cobbleverse uses it)"
+drippy-loading-screen = "Custom loading screens, including NeoForge's early loading window (FancyMenu's sister mod)"
+
+# ---------------------------------------------------------------- round 2: compats for the round 1 mods
+
+[compat_round2]
+jade-addons-forge = "Jade shows more for Create, Farmer's Delight and other mods"
+vb-mob-variants-compat = "Vanilla Backport's mob variants spawn in Nature's Spirit biomes"
+xaeros-minimap-and-waystones-compatibility = "Activated waystones become Xaero's waypoints"
+polymorph = "Choose between conflicting recipes (many mods share inputs)"
+ars-polymorphia = "Polymorph support for Ars Nouveau's storage lecterns"
+clumps = "Merges XP orbs (Enchantment Industry, mob farms)"
+numismatics = "Create coin economy: colony trade and paid airship deliveries"
+
+# ---------------------------------------------------------------- round 3 (owner requests, 2026-11-24)
+
+[danger]                         # magic makes the player strong: more and smarter threats
+l_enders-cataclysm = "Big dungeon bosses (Ignis, Ender Guardian ...) with their own structures"
+cataclysm-x-bettercombat-compat = "Cataclysm weapons work with Better Combat"
+mowzies-mobs = "Boss and mini-boss mobs with strong animations (Frostmaw, Ferrous Wroughtnaut ...)"
+alexs-mobs-continued = "Alex's Mobs on 1.21.1 (maintained continuation): animals plus dangerous creatures. Replaces Naturalist"
+alexs-caves-continued = "Alex's Caves on 1.21.1 (maintained continuation): six huge, dangerous cave biomes"
+creeper-overhaul = "Biome-specific creeper variants (owner asked for Not Enough Creepers, which has no official 1.21.1 build)"
+legendary-monsters = "Early, mid and late game bosses (owner's cool-mods list)"
+qliphoth-awakening = "Bosses with unique attacks and mechanics (owner's cool-mods list)"
+fangs-n-claws = "New enemies with unique behaviours (owner's cool-mods list)"
+hedges-bestiary = "Fantastical creatures (owner's cool-mods list)"
+myths-and-legends = "Dark-fantasy folklore creatures, structures and relics (owner's cool-mods list)"
+the-day-of-the-beast = "The Devil boss: series-finale candidate (owner's cool-mods list)"
+
+[enemy_variety]
+variants-and-ventures = "Biome-specific zombies and skeletons give expeditions different threats"
+spider-overhaul = "Biome-specific spiders make caves, swamps and forests play differently"
+create-hostile-skies = "Beta: piloted pillager airships give Aeronautics expeditions airborne encounters"
+
+[mob_overhauls]                  # owner's picks 2026-11-24 (Creeper Overhaul is in [danger])
+enderman-overhaul = "20+ biome-specific enderman variants with their own models and sounds"
+golem-overhaul = "9 new golem types with their own mechanics: colony helpers and defenders"
+critters-and-companions = "Small ambient animals (otters, ferrets, dragonflies, red pandas ...) to liven up Nature's Spirit biomes"
+ribbits = "Frog villages in swamps (YUNG's); spawns in any swamp biome, Nature's Spirit's included"
+ribbits-croaks = "Evil Ribbit variants that raid Ribbit villages, plus Ribbot defenders: more danger"
+
+[space]                          # owner's pick 2026-11-24: Cosmonautics over Ad Astra / Northstar. Post-End chapter
+create-cosmonatics = "Space with Aeronautics ships: rocket engines, space dimension, the Moon, asteroids, orbits (beta). Custom overworld sky can be turned off in its config if it fights Atmospherics"
+create-cosmonautics-expansion = "More planets, oxygen system, space stations, shader support"
+cosmonautics-warp-drive = "Warp Sable ships and stations to recorded locations in any dimension"
+cosmonautics-deep-air = "Cosmonautics breathing works with Create Deep Seas' submarines"
+
+[difficulty]                     # owner approved the recommended combo 2026-11-24: Hard (set at world creation) + these + Ars power tuning (config)
+improved-mobs = "Smarter mobs: break and place blocks, use items, get stronger over time"
+gravestone-mod = "Death penalty with a safety net: your items stay in a grave where you died"
+gravestone-and-sable-compatibility-patch = "Graves place correctly when you die on an airship"
+
+
+[owner_picks]
+icys-better-horses = "Horses as long-term companions: better traversal and progression"
+pulse-trims = "Armor trims glow and pulse"
+handson-delight = "Farmer's Delight cooking happens in-world with your hands"
+endrem = "End Remastered: 16 custom eyes found across the world open the End portal"
+tree-physics = "Cut trees fall with Sable physics (we already run Sable for Aeronautics)"
+simple-hats = "Cosmetic hats (pairs with VanitySlots)"
+
+[qol_round3]
+x-plus-autofish = "Auto-reel and recast while fishing"
+elytra-swapper = "Swap elytra and chestplate with a key"
+crafting-tweaks = "Rotate, balance and clear the crafting grid"
+enchantment-descriptions = "Explains enchantments: Ars, Vanilla Backport, Alex's Caves and others add many"
+item-borders = "Rarity-coloured item borders"
+
+[resourcepacks]                  # appended after the starter's totem + Fresh Moves, highest priority first
+# visual-effects-plus left out: it redoes fog, sky, clouds and weather particles (Atmospherics, Better Clouds, Particle Rain already do)
+fresh-animations-details = "Fresh Animations add-on: extra details (Fresh & Smooth)"
+fresh-animations-objects = "Fresh Animations add-on: animated objects (Fresh & Smooth, Create Plus)"
+fresh-animations-emissive = "Fresh Animations add-on: glowing eyes and parts"
+fresh-animations-quivers = "Fresh Animations add-on: quivers on skeletons"
+fresh-animations-extensions = "Base needed by most Fresh Animations extensions"
+fresh-flower-pots = "Nicer flower pots (2 reference packs)"
+trabens-3d-armor-models = "3D armor via EMF (Fresh & Smooth, Chocolate)"
+better-lanterns = "3D lanterns (Fresh & Smooth, Chocolate)"
+fancy-crops = "Nicer crops: colony farms (Fresh & Smooth, Vanilla Perfected)"
+better-leaves = "Bushier leaves (Create Plus)"
+low-fire-pack = "Lower fire overlay (Create Plus)"
+sweety-items-alex-mobs = "Nicer Alex's Mobs item textures (supports Alex's Mobs Continued)"
+fresh-animations = "Mob animations (starter's pack, moved here so the add-ons above can override it)"

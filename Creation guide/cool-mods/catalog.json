@@ -1,0 +1,5397 @@
+[
+ {
+  "slug": "tortoises",
+  "title": "Tortoises",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Tameable tortoises as walking chests",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.1.0"
+  },
+  "jars": [
+   {
+    "file": "tortoises-1.1.0.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.17.2",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "tortoises.mixins.json",
+     "tortoises.client.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "This mod adds tortoises to Minecraft as the ultimate solution to storage on the go!",
+  "icon": "https://cdn.modrinth.com/data/lUDvqFoe/9ea573855c64be1ffe09e77196fe9d66a80f5b10_96.webp",
+  "image": "https://cdn.modrinth.com/data/lUDvqFoe/images/fe2153b5b1d898d4bed1e818f6f0a793f6914c9e_350.webp",
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-24",
+  "followers": 11,
+  "downloads": 40,
+  "link": "https://modrinth.com/mod/tortoises"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/maze-escape",
+  "title": "Maze Escape",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Maze dimension with moving walls",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/maze-escape",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/soulscraft-tarnished-legacy",
+  "title": "Soulscraft: Tarnished Legacy",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Elden Ring weapons/armor",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/soulscraft-tarnished-legacy",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/crabbot",
+  "title": "CrabBot",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Terrain-aware mechanical crab boss",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/crabbot",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/hp-end-expansion",
+  "title": "HP End Expansion",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "End creatures, bosses, gear",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/hp-end-expansion",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/starfall-bow",
+  "title": "Starfall Bow",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/starfall-bow",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/better-bastions",
+  "title": "Better Bastions",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Procedural piglin fortresses",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/better-bastions",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/withered-dragon",
+  "title": "Ice and Fire: Withered Dragon",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Needs Ice and Fire",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/withered-dragon",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/perhaps-chests",
+  "title": "Perhaps Chests",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Biome loot chests, some are mimics",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/perhaps-chests",
+  "what": ""
+ },
+ {
+  "slug": "3d-maps",
+  "title": "3D Maps",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "1.21.1 file is on CurseForge only",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Makes Minecrafts maps three-dimensional and customizable inside item frames.",
+  "icon": "https://cdn.modrinth.com/data/s4WQHerM/717fa7475bc862f3cd589a4332f508d9f347d145_96.webp",
+  "image": null,
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-09-23",
+  "followers": 286,
+  "downloads": 68744,
+  "link": "https://modrinth.com/mod/3d-maps"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/legendary-shrines",
+  "title": "Legendary Shrines",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU",
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "notes": "Shrines usable as respawn points",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/legendary-shrines",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-bks-invaders",
+  "title": "Epic Fight: BK's Invaders",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Needs Epic Fight",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-bks-invaders",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/aether-spellbooks",
+  "title": "Aether Spellbooks",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Needs Iron's Spells + The Aether",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/aether-spellbooks",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/tarsendgamearmor",
+  "title": "TarsEndgameArmor",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "33 endgame armor sets",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/tarsendgamearmor",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/asterion",
+  "title": "Asterion",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Labyrinth dimension + bosses",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/asterion",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/kings-monsters",
+  "title": "Kings & Monsters",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo",
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "Ogre tribes, relic progression",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/kings-monsters",
+  "what": ""
+ },
+ {
+  "slug": "olympus",
+  "title": "Olympus!",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo",
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "Greek myth artifacts/structures",
+  "builds": {
+   "neoforge 1.21.1": "1.1.3",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "olympusmythology-neoforge-1.21.1-1.1.3.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.150,)",
+     "minecraft": "[1.21.1, 1.22)",
+     "knightlib": "[2.0.1,)",
+     "curios": "[9.5.1,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "olympusmythology.mixins.json",
+     "olympusmythology.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "A mod that adds artifacts, structures and mobs from the Greek mythology.",
+  "icon": "https://cdn.modrinth.com/data/27dey9Ta/da992ced12b380524040d387556470782839d0e1_96.webp",
+  "image": "https://cdn.modrinth.com/data/27dey9Ta/images/c731a214a3ab5c7956d1f61e4f8273c39f83efeb_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.1.2",
+  "updated": "2026-11-21",
+  "followers": 27,
+  "downloads": 2586,
+  "link": "https://modrinth.com/mod/olympus"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/better-item-despawn",
+  "title": "Better Item Despawn",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/better-item-despawn",
+  "what": ""
+ },
+ {
+  "slug": "lost-relics",
+  "title": "Lost Relics",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.21-r1"
+  },
+  "jars": [
+   {
+    "file": "lostrelics-1.21-r1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": "*",
+     "minecraft": "~1.21",
+     "java": ">=21",
+     "fabric-api": "*",
+     "trinkets": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "lostrelics.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Find unique and powerful artifacts in the ancient structures of the world!",
+  "icon": "https://cdn.modrinth.com/data/xF60FXqO/91868ba1cb2e690e937fca716fbab579597afae8.png",
+  "image": "https://cdn.modrinth.com/data/xF60FXqO/images/16caa27574e12aa57f98d0a34d00199365daae6f_350.webp",
+  "loaders": [
+   "fabric",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-10-19",
+  "followers": 87,
+  "downloads": 1653196,
+  "link": "https://modrinth.com/mod/lost-relics"
+ },
+ {
+  "slug": "epic-power-bracelets",
+  "title": "Epic Power Bracelets",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.1.1",
+   "fabric 1.21.1": "1.1.1"
+  },
+  "jars": [
+   {
+    "file": "epicpowerbracelets-neoforge-1.21-1.1.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.0,)",
+     "minecraft": "[1.21,)",
+     "architectury": "[9.0.0,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "epicpowerbracelets-fabric-1.21-1.1.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "java": ">=21",
+     "minecraft": ">=1.21",
+     "fabricloader": ">=0.14.0",
+     "fabric": "*",
+     "architectury": ">=9.0.0"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "You can use epic bracelets to get more powers!",
+  "icon": "https://cdn.modrinth.com/data/FaAx7QQX/d2d9372dc516e43df458239b155d9ab4f4c1ebaa_96.webp",
+  "image": "https://cdn.modrinth.com/data/FaAx7QQX/images/6b1020f92f7860a92925e83ea89f1249cc84be51_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.2",
+  "updated": "2026-04-24",
+  "followers": 20,
+  "downloads": 610052,
+  "link": "https://modrinth.com/mod/epic-power-bracelets"
+ },
+ {
+  "slug": "xaeros-drawing",
+  "title": "Xaero's Drawing",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "notes": "Needs Xaero's Minimap + World Map",
+  "builds": {
+   "neoforge 1.21.1": "0.4.0",
+   "fabric 1.21.1": "0.4.0"
+  },
+  "jars": [
+   {
+    "file": "xaeros-drawings-neoforge-0.4.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.0,)",
+     "minecraft": "[1.21.1]",
+     "xaeroworldmap": "[1.42,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "xaerosdrawings.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "xaeros-drawings-fabric-0.4.0.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.0",
+     "fabric-api": "*",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "xaeroworldmap": ">=1.42.0"
+    },
+    "conflicts": {},
+    "mixins": [
+     "xaerosdrawings.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Paint directly on Xaero's World Map & Minimap with brushes, shapes, and stamps.",
+  "icon": "https://cdn.modrinth.com/data/zB1PIlBy/206c982149a6ddc48b560f95ca52ac0f5080c5fc.png",
+  "image": "https://cdn.modrinth.com/data/zB1PIlBy/images/c7e6df0cce36722cddc01d4cbdebfa0c203c6528.png",
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "newest_mc": "26.2",
+  "updated": "2026-10-28",
+  "followers": 28,
+  "downloads": 4873,
+  "link": "https://modrinth.com/mod/xaeros-drawing"
+ },
+ {
+  "slug": "decorative-food",
+  "title": "TW\u2018s  Decorative Food",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.21.1-2.0.1-neoforge",
+   "fabric 1.21.1": "1.21.1-2.0.1"
+  },
+  "jars": [
+   {
+    "file": "tw-decorative-food-1.21.1-2.0.1-neoforge.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.231,)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [
+     "dfood.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "tw-decorative-food-1.21.1-2.0.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.15.19",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "3dfood.mixins.json",
+     "3dfood.client.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Make the food placeable.Decorate your world!",
+  "icon": "https://cdn.modrinth.com/data/656seq5J/d0bf98eb27722c1cef5f0a6a09fea8c6829b2fa5_96.webp",
+  "image": "https://cdn.modrinth.com/data/656seq5J/images/df6cd66580ef642f7fb5b7498e6272fd76015d4d_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.8",
+  "updated": "2026-11-01",
+  "followers": 79,
+  "downloads": 62530,
+  "link": "https://modrinth.com/mod/decorative-food"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/gears-of-valor",
+  "title": "Gears of Valor",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/gears-of-valor",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/primal-plushies-paleo-pals",
+  "title": "Primal Plushies: Paleo Pals",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/primal-plushies-paleo-pals",
+  "what": ""
+ },
+ {
+  "slug": "embers-ancient-remnants",
+  "title": "Ember's Ancient Remnants",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "notes": "1.21.1 on CurseForge only",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Find mysterious mega structures left behind by an ancient civilization!",
+  "icon": "https://cdn.modrinth.com/data/7vSmsI4o/f7f363ce9ed76c8e565ece92cd37a397534dfddc_96.webp",
+  "image": "https://cdn.modrinth.com/data/7vSmsI4o/images/05ffb2ad97d2277fb5ef41349da8b99f246ef556_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.6",
+  "updated": "2026-09-17",
+  "followers": 3,
+  "downloads": 1244,
+  "link": "https://modrinth.com/mod/embers-ancient-remnants"
+ },
+ {
+  "slug": "axess-keycards",
+  "title": "aXess: Keycards",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "0.4.1"
+  },
+  "jars": [],
+  "what": "Heavily customizable keycard networks, for roleplay and more!",
+  "icon": "https://cdn.modrinth.com/data/SuLtrhLa/0951b853bb9fb148bace5a29f072b959a1b2468c_96.webp",
+  "image": "https://cdn.modrinth.com/data/SuLtrhLa/images/efde0dce1c543f48aa9aaaed8f3c12d7a99ca88f_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.9",
+  "updated": "2026-11-14",
+  "followers": 14,
+  "downloads": 2545,
+  "link": "https://modrinth.com/mod/axess-keycards",
+  "error": "'list' object has no attribute 'items'"
+ },
+ {
+  "slug": "etherology",
+  "title": "Etherology",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.21-0.1.7 (beta)"
+  },
+  "jars": [
+   {
+    "file": "Etherology-1.21-0.1.7.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": "*",
+     "fabric-api": "*",
+     "minecraft": "1.21.x",
+     "biolith": "*",
+     "fabricshieldlib": "*",
+     "owo": "*",
+     "trinkets": "*",
+     "geckolib": "*",
+     "cardinal-components-base": "*",
+     "cardinal-components-entity": "*",
+     "cardinal-components-chunk": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "etherology.mixins.json",
+     "etherology.client.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Science is indistinguishable from magic!",
+  "icon": "https://cdn.modrinth.com/data/MGHiBUyJ/98155886f601a59bb82aea967870d7f47afd6ed2.png",
+  "image": "https://cdn.modrinth.com/data/MGHiBUyJ/images/f1f942d963c51221eeecefa851e7203ba58ca840_350.webp",
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2025-02-09",
+  "followers": 742,
+  "downloads": 24333,
+  "link": "https://modrinth.com/mod/etherology"
+ },
+ {
+  "slug": "protomanlys-weather",
+  "title": "ProtoManly's Weather",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Raymarched clouds/tornadoes: check DH + shaders",
+  "builds": {
+   "neoforge 1.21.1": "0.17.21-alpha (alpha)",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "pmweather-1.21.1-0.17.21-alpha.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.229,)",
+     "minecraft": "[1.21.1]",
+     "veil": "[4.2.1,)"
+    },
+    "conflicts": {
+     "sodium": "(,0.8.12-beta.1)",
+     "distanthorizons": "(,3.3.0)",
+     "immersive_portals": "*",
+     "sereneseasons": "*"
+    },
+    "mixins": [
+     "pmweather.mixins.json",
+     "pmweather.veil.mixins.json",
+     "pmweather.create.mixins.json",
+     "pmweather.sable.mixins.json",
+     "pmweather.sodium.mixins.json",
+     "pmweather.iris.mixins.json",
+     "pmweather.powergrid.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Raymarched weather, thunderstorms, tornadoes, etc!",
+  "icon": "https://cdn.modrinth.com/data/TfCsmTLI/13590f772463c324db2565731d9249e7222b7374_96.webp",
+  "image": "https://cdn.modrinth.com/data/TfCsmTLI/images/3dfed0539c898ffc54b6b9ad85dc70e37add5c33_350.webp",
+  "loaders": [
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-18",
+  "followers": 1423,
+  "downloads": 984802,
+  "link": "https://modrinth.com/mod/protomanlys-weather"
+ },
+ {
+  "slug": "clockwork_mod",
+  "title": "Clockwork",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM",
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "Not the Create/Valkyrien Skies Clockwork",
+  "builds": {
+   "neoforge 1.21.1": "1.1.7",
+   "fabric 1.21.1": "1.1.7"
+  },
+  "jars": [
+   {
+    "file": "clockwork-neoforge-1.21.1-1.1.7.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.150,)",
+     "minecraft": "[1.21.1, 1.22)",
+     "knightlib": "[2.0.0,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "clockwork.mixins.json",
+     "clockwork.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "clockwork-fabric-1.21.1-1.1.7.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.9",
+     "fabric-api": "*",
+     "minecraft": "1.21.1",
+     "java": ">=21",
+     "knightlib": ">=2.0.0"
+    },
+    "conflicts": {},
+    "mixins": [
+     "clockwork.mixins.json",
+     "clockwork.fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Clockwork adds a range of mechanical tools and utilities",
+  "icon": "https://cdn.modrinth.com/data/h3OPQqBm/966864c1c5028dd060c11363439a93f4510d9099_96.webp",
+  "image": "https://cdn.modrinth.com/data/h3OPQqBm/images/0a5cd328178aec44f7392f23d3cd939e889bb375.png",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-06",
+  "followers": 426,
+  "downloads": 107804,
+  "link": "https://modrinth.com/mod/clockwork_mod"
+ },
+ {
+  "slug": "unusual-prehistory-2",
+  "title": "Unusual Prehistory 2",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.0.0-beta3 (beta)",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "Unusual-Prehistory-2-1.21.1-2.0.0-beta3.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.235,)",
+     "minecraft": "[1.21.1]",
+     "sinew": "[1.2.11,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "unusual_prehistory.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Uncover fossils and revive prehistoric creatures!",
+  "icon": "https://cdn.modrinth.com/data/KwCqEdeN/322853465a34d9ffc153f3bbab462639a0d8bb3a_96.webp",
+  "image": "https://cdn.modrinth.com/data/KwCqEdeN/images/7aadfd22a63217a93adab495bf0d23759ab95ae4_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-25",
+  "followers": 332,
+  "downloads": 75144,
+  "link": "https://modrinth.com/mod/unusual-prehistory-2"
+ },
+ {
+  "slug": "improved-village-placement",
+  "title": "Improved Village Placement",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.2.0-neoforge-21.1",
+   "fabric 1.21.1": "1.2.0-fabric-21.1"
+  },
+  "jars": [
+   {
+    "file": "improved-village-placement-1.2.0-neoforge-21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "minecraft": "[1.21, 1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "improved-village-placement-1.2.0-fabric-21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.17",
+     "minecraft": ">=1.21 <=1.21.1"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Forces villages to spawn on flat terrain.",
+  "icon": "https://cdn.modrinth.com/data/KA0MllEw/48496aa5a06b5effb2d15481e8c101d63980a277_96.webp",
+  "image": null,
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.2",
+  "updated": "2026-07-10",
+  "followers": 491,
+  "downloads": 2903187,
+  "link": "https://modrinth.com/mod/improved-village-placement"
+ },
+ {
+  "slug": "overgeared",
+  "title": "Overgeared",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Addon: overgeared-x-epic-knights",
+  "builds": {
+   "neoforge 1.21.1": "1.21.1-1.7.1.1",
+   "fabric 1.21.1": "1.21.1-1.7.1.1"
+  },
+  "jars": [
+   {
+    "file": "overgeared-neoforge-1.21.1-1.7.1.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.227,)",
+     "minecraft": "[1.21.1,1.21.2)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "overgeared.mixins.json",
+     "overgeared.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "overgeared-fabric-1.21.1-1.7.1.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.17.2",
+     "fabric-api": "*",
+     "minecraft": "~1.21.1",
+     "java": ">=21"
+    },
+    "conflicts": {},
+    "mixins": [
+     "overgeared.mixins.json",
+     "overgeared.fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "An overhaul to minecraft's equipment crafting process.",
+  "icon": "https://cdn.modrinth.com/data/SQL3X2Ky/20c446ea6a90cbb8fcfd552bea7dbdc16388e31b_96.webp",
+  "image": "https://cdn.modrinth.com/data/SQL3X2Ky/images/d720c86e98859d916ec16aa5539ce23ffdfa4f29_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-11-19",
+  "followers": 318,
+  "downloads": 75022,
+  "link": "https://modrinth.com/mod/overgeared"
+ },
+ {
+  "slug": "the-day-of-the-beast",
+  "title": "The Day Of The Beast",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.1.1",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "TheDayoftheBeast-1.21.1-1.1.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.65,)",
+     "minecraft": "[1.20.1]"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Introduces The Devil, a new boss fight in the game.",
+  "icon": "https://cdn.modrinth.com/data/AG1mMSbb/bfe5f79a56c0e18b36297feb73af3236eb8e8f06_96.webp",
+  "image": "https://cdn.modrinth.com/data/AG1mMSbb/images/6fdab3caa3131226541ba6658dd150cb2e2307a2_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2025-09-02",
+  "followers": 48,
+  "downloads": 31617,
+  "link": "https://modrinth.com/mod/the-day-of-the-beast"
+ },
+ {
+  "slug": "better-combat-particle",
+  "title": "Better Combat Particle",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Needs Better Combat",
+  "builds": {
+   "neoforge 1.21.1": "0.0.2-1.21.1",
+   "fabric 1.21.1": "0.0.2-1.21.1"
+  },
+  "jars": [
+   {
+    "file": "bc_particle-0.0.2-1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.17.3",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "bc_particle.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "bc_particle-0.0.2-1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.17.3",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "bc_particle.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "just some particle addition to better combat.",
+  "icon": "https://cdn.modrinth.com/data/Nc3f2m7t/e8d12a250bf65ab1b3ce08fdf0ad3fc07b028bdf_96.webp",
+  "image": "https://cdn.modrinth.com/data/Nc3f2m7t/images/32a0bd2e81365282f1b65755e3fcab9ded8e37ab_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-04-01",
+  "followers": 144,
+  "downloads": 520710,
+  "link": "https://modrinth.com/mod/better-combat-particle"
+ },
+ {
+  "slug": "wayfinder_rbn",
+  "title": "Wayfinder",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "2.3-fabric.1.21.1"
+  },
+  "jars": [
+   {
+    "file": "wayfinder-2.3-fabric.1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.4",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "wayfinder.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Adds simple but diegetic changes to navigation.",
+  "icon": "https://cdn.modrinth.com/data/L6vc46Id/81fd8552a16b22bc939730c487be7714a5b3d3ee.png",
+  "image": "https://cdn.modrinth.com/data/L6vc46Id/images/13af1057025e2b30f5c456ae8ada957f2f849b8c_350.webp",
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "1.21.10",
+  "updated": "2025-12-07",
+  "followers": 229,
+  "downloads": 7351,
+  "link": "https://modrinth.com/mod/wayfinder_rbn"
+ },
+ {
+  "slug": "fancy-toasts",
+  "title": "Fancy Toasts | Better Advancements",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.5.1-neoforge-1.21.1",
+   "fabric 1.21.1": "1.5.1-fabric-1.21.1"
+  },
+  "jars": [
+   {
+    "file": "fancytoasts-1.5.1-neoforge-1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.228,)",
+     "minecraft": "[1.21.1, 1.22)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "fancytoasts.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "fancytoasts-1.5.1-fabric-1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.17.2",
+     "fabric-api": "*",
+     "minecraft": "~1.21.1",
+     "java": ">=21"
+    },
+    "conflicts": {},
+    "mixins": [
+     "fancytoasts.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Overhauls the old advancement toast system, focusing on the presentation of advancements",
+  "icon": "https://cdn.modrinth.com/data/eUziWqPC/845868e9551bd3b0c781dccbd0554da835589002_96.webp",
+  "image": "https://cdn.modrinth.com/data/eUziWqPC/images/0d1bc1308725135ac0a5f645d1ed6b0aa623c56e.gif",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-10-01",
+  "followers": 619,
+  "downloads": 1966237,
+  "link": "https://modrinth.com/mod/fancy-toasts"
+ },
+ {
+  "slug": "etheria",
+  "title": "Etheria",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.21.1-0.4.2",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "etheria-0.4.2.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21,)",
+     "minecraft": "[1.21.1,1.22)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "etheria.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Adds new magic system and dungeons",
+  "icon": "https://cdn.modrinth.com/data/JB7x5dm4/3dc660139b84e99bd07403e4e1c2ba55394aa81c.gif",
+  "image": "https://cdn.modrinth.com/data/JB7x5dm4/images/2badcb8292100e349e0e4ee8fd65ace1b552663f_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-07-22",
+  "followers": 110,
+  "downloads": 15120,
+  "link": "https://modrinth.com/mod/etheria"
+ },
+ {
+  "slug": "kilt",
+  "title": "Kilt",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Runs NeoForge mods on Fabric: high risk, like Connector",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "21.1.21"
+  },
+  "jars": [
+   {
+    "file": "Kilt-21.1.21.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.20.1",
+     "fabric-api": ">=0.116.14+1.21.1",
+     "minecraft": "1.21.1",
+     "fabric-language-kotlin": ">=1.13.12+kotlin.2.4.0",
+     "mm_kilt": ">=2.5.3"
+    },
+    "conflicts": {
+     "quilt_loader": "*",
+     "async": "*",
+     "creativecore": "<2.12.33",
+     "embeddium": "*",
+     "sporran": "*",
+     "c2me": "<0.4.0-",
+     "jei": "<19.52.0.424"
+    },
+    "mixins": [
+     "Kilt.mixins.json",
+     "kilt_neo_injects.mixins.json",
+     "kilt_neo_modifications.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Play your favourite NeoForge mods on Fabric!",
+  "icon": "https://cdn.modrinth.com/data/t87XZEqv/262d353d7bc7130b0bd68455553651aa02ce309c_96.webp",
+  "image": "https://cdn.modrinth.com/data/t87XZEqv/images/7fca513109aaad7fab787de9ef8ebd545d74b68c_350.webp",
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-19",
+  "followers": 787,
+  "downloads": 270594,
+  "link": "https://modrinth.com/mod/kilt"
+ },
+ {
+  "slug": "adorable-hamster-pets",
+  "title": "Adorable Hamster Pets",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "3.7.0-1.21.1+neoforge (beta)",
+   "fabric 1.21.1": "3.7.0-1.21.1+fabric (beta)"
+  },
+  "jars": [
+   {
+    "file": "adorablehamsterpets-3.7.0-1.21.1+neoforge.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.172,)",
+     "minecraft": "[1.21.1,)",
+     "architectury": "[13.0.8,)",
+     "geckolib": "[4.8.3,)",
+     "fzzy_config": "[0.7.6,)",
+     "patchouli": "[1.21.1-93-NEOFORGE,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "adorablehamsterpets.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "adorablehamsterpets-3.7.0-1.21.1+fabric.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.14",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*",
+     "architectury": ">=13.0.8",
+     "geckolib": ">=4.8.3",
+     "fzzy_config": ">=0.7.6",
+     "patchouli": ">=1.21.1-93-FABRIC"
+    },
+    "conflicts": {},
+    "mixins": [
+     "adorablehamsterpets.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "3,000+ Wild Variants, Procedural Genetics, Shoulder Launching, Diamond Sniffing, Cheek Inventories, Personalities, 50+ Animations, Wander Modes, and much more!",
+  "icon": "https://cdn.modrinth.com/data/LmrhZdK2/69910ac607ff5dbd4d7b059c09ee35deba017459_96.webp",
+  "image": "https://cdn.modrinth.com/data/LmrhZdK2/images/801f9cd64542adce6ea2daecc31fdb76ce73cf77_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-08",
+  "followers": 857,
+  "downloads": 5634869,
+  "link": "https://modrinth.com/mod/adorable-hamster-pets"
+ },
+ {
+  "slug": "wathe",
+  "title": "Wathe: Murder Mystery",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Train murder-mystery minigame; addons jester-role etc.",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.4.1-1.21.1"
+  },
+  "jars": [
+   {
+    "file": "wathe-1.4.1-1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": "*",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "wathe.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "A murder mystery social game (core mod for the Last Voyage of the Harpy Express experience)",
+  "icon": "https://cdn.modrinth.com/data/XoU7Lf7D/c0777ac41597cd21a58634954b649221363eb913_96.webp",
+  "image": null,
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-08",
+  "followers": 138,
+  "downloads": 527338,
+  "link": "https://modrinth.com/mod/wathe"
+ },
+ {
+  "slug": "kaleidoscope-cookery",
+  "title": "Kaleidoscope Cookery",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Addons: kaleidoscopechinesefood, kaleidoscope-world-liquor",
+  "builds": {
+   "neoforge 1.21.1": "1.6.0-neoforge+mc1.21.1",
+   "fabric 1.21.1": "1.0.1-fabric+mc1.21.1"
+  },
+  "jars": [
+   {
+    "file": "kaleidoscopecookery-1.6.0-neoforge+mc1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21,)",
+     "minecraft": "[1.21.1,1.21.2)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "kaleidoscope_cookery.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "kaleidoscopecookery-1.0.1-fabric+mc1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.14",
+     "fabric": "*",
+     "fabric-api": "*",
+     "minecraft": "1.21.1"
+    },
+    "conflicts": {},
+    "mixins": [
+     "kaleidoscope_cookery.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Cook all kinds of delicious food!",
+  "icon": "https://cdn.modrinth.com/data/v17FatAc/7cd3074a15fb2027083b79fb54f6563cd49958ab.png",
+  "image": "https://cdn.modrinth.com/data/v17FatAc/images/0d4c8bdb51059683adecab83ed426faa13deae5f_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-30",
+  "followers": 781,
+  "downloads": 6973002,
+  "link": "https://modrinth.com/mod/kaleidoscope-cookery"
+ },
+ {
+  "slug": "touhou-little-maid",
+  "title": "Touhou Little Maid",
+  "found_in": [
+   "https://www.youtube.com/shorts/jeMsZcjI4CQ"
+  ],
+  "notes": "Addons: touhou-little-maid-spell, spice-of-life-maid; Fabric port touhoulittlemaid-orihime",
+  "builds": {
+   "neoforge 1.21.1": "1.5.3-neoforge+mc1.21.1",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21,)",
+     "minecraft": "[1.21.1,1.21.2)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "touhou_little_maid.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "A mod featuring maids and Touhou Project, adding Touhou Project style maid models.",
+  "icon": "https://cdn.modrinth.com/data/R0bDWFAW/63bf98269f3a9f695a4d04328b42a8c2a117c3fc_96.webp",
+  "image": "https://cdn.modrinth.com/data/R0bDWFAW/images/4ddb34836457d9b4daf1f72bd0f7cdad0da0953d_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-05-09",
+  "followers": 822,
+  "downloads": 11925684,
+  "link": "https://modrinth.com/mod/touhou-little-maid"
+ },
+ {
+  "url": "https://github.com/YuvDwi/Steve",
+  "title": "Steve (AI agents)",
+  "found_in": [
+   "https://www.youtube.com/shorts/Ct4XWBh_1oc"
+  ],
+  "notes": "LOW confidence match; Forge 1.20.1; alternative player2npc",
+  "builds": {},
+  "jars": [],
+  "link": "https://github.com/YuvDwi/Steve",
+  "what": "",
+  "error": "github: HTTP Error 404: Not Found"
+ },
+ {
+  "slug": "faewufs-diversity",
+  "title": "Diversity",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.5.3",
+   "fabric 1.21.1": "2.5.3"
+  },
+  "jars": [
+   {
+    "file": "diversity-neoforge-1.21.1-2.5.3.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.80,)",
+     "minecraft": "[1.21, 1.21.1]",
+     "faewulf_lib": "[1.2.2,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "diversity.mixins.json",
+     "diversity.neoforge.mixins.json",
+     "diversity.compat.mixins.json",
+     "diversity.client.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "diversity-fabric-1.21.1-2.5.3.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.9",
+     "fabric-api": "*",
+     "faewulf_lib": ">=1.2.2",
+     "minecraft": ">=1.21.1 <=1.22",
+     "java": ">=21"
+    },
+    "conflicts": {},
+    "mixins": [
+     "diversity.compat.mixins.json",
+     "diversity.client.mixins.json",
+     "diversity.mixins.json",
+     "diversity.fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Introduces a wide range of features to enhance the gameplay experience. From quality of life improvements to new mob behaviors and random sh*t, this mod offers a little bit of everything. The mod is designed to work on server-side as well!",
+  "icon": "https://cdn.modrinth.com/data/31qnTHav/3fc7b2531f369b2c84149d3b68fb3cd4d1bbaf1a_96.webp",
+  "image": "https://cdn.modrinth.com/data/31qnTHav/images/bd3cacbda7a2ef7b570dfacc4d56992fc78cb68b_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "26.2",
+  "updated": "2026-11-10",
+  "followers": 361,
+  "downloads": 192557,
+  "link": "https://modrinth.com/mod/faewufs-diversity"
+ },
+ {
+  "slug": "hit-the-dummy",
+  "title": "Hit The Dummy",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.2.1+mod",
+   "fabric 1.21.1": "2.2.1+mod"
+  },
+  "jars": [
+   {
+    "file": "hit-the-dummy-2.2.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabric-resource-loader-v0": "*"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "hit-the-dummy-2.2.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabric-resource-loader-v0": "*"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "A craftable dummy for all your weapon testing needs!",
+  "icon": "https://cdn.modrinth.com/data/1iWHuzOM/8da4e26097aa103b51719a9d71de35f5d718a4c0_96.webp",
+  "image": "https://cdn.modrinth.com/data/1iWHuzOM/images/e1af91e3e1569c41cc418889ef473ef270a508e4_350.webp",
+  "loaders": [
+   "datapack",
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "1.21.6",
+  "updated": "2025-06-26",
+  "followers": 71,
+  "downloads": 15513,
+  "link": "https://modrinth.com/mod/hit-the-dummy"
+ },
+ {
+  "slug": "frostbytes-improved-inventory",
+  "title": "Frostbyte's Improved Inventory",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.9.10"
+  },
+  "jars": [
+   {
+    "file": "inventory-1.9.10.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.15.11",
+     "minecraft": ">=1.21",
+     "java": ">=21",
+     "fabric-api": "*",
+     "yet_another_config_lib_v3": ">=3.5.0+1.21-fabric"
+    },
+    "conflicts": {},
+    "mixins": [
+     "inventory.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Slot cycle, Durability display, Stack refill, Auto swap tools, Container sort & search, Zoom, Paperdoll, Gamma, Boat item view, Colored armor bar, Inventory tabs, Map & Shulker box preview, Expanded bundle tooltip, More HUD info, & Better locator bar",
+  "icon": "https://cdn.modrinth.com/data/tBjxZ7JW/3ca7ff7763ea5d6f04c2226b15eaddb69c6ec2a9.png",
+  "image": "https://cdn.modrinth.com/data/tBjxZ7JW/images/8df602a18286352c84908124263a2875736b65cf_350.webp",
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-10-11",
+  "followers": 341,
+  "downloads": 116263,
+  "link": "https://modrinth.com/mod/frostbytes-improved-inventory"
+ },
+ {
+  "slug": "spawn-mod",
+  "title": "Spawn",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Wilderness overhaul",
+  "builds": {
+   "neoforge 1.21.1": "4.0.8",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "spawn-4.0.8-1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.234,)",
+     "minecraft": "[1.21.1]",
+     "teallib": "[1.3.teal,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "spawn.mixins.json",
+     "spawn.naturescompass.mixins.json",
+     "spawn.structurify.mixins.json",
+     "spawn.create.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "An overworld wilderness overhaul that adds tons of animals, biomes, ambience and functionality",
+  "icon": "https://cdn.modrinth.com/data/rex9wwpz/845dbdbe493800e066610b99fea47372cdb25879_96.webp",
+  "image": "https://cdn.modrinth.com/data/rex9wwpz/images/0d74b72450dae2d599caff5301f8d51a60c70923_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-14",
+  "followers": 1428,
+  "downloads": 8482938,
+  "link": "https://modrinth.com/mod/spawn-mod"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/fallen-logs",
+  "title": "Fallen Logs",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Medium confidence match",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/fallen-logs",
+  "what": ""
+ },
+ {
+  "slug": "durability-digits",
+  "title": "Durability Digits",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.2.0+mc1.21.1"
+  },
+  "jars": [
+   {
+    "file": "durability-digits-1.2.0+fabric-mc1.21-1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.14",
+     "minecraft": [
+      "1.21",
+      "1.21.1"
+     ],
+     "java": ">=21",
+     "fabric-api": "*",
+     "yet_another_config_lib_v3": ">=3.6.1+1.21-fabric"
+    },
+    "conflicts": {},
+    "mixins": [
+     "durability-digits.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Shows the exact durability left on your tools, weapons and armor, as a number or a percentage, right on their slots.",
+  "icon": "https://cdn.modrinth.com/data/SlaMA5f5/e293a58643805d7a01a8c0bf313d40fb6ff111f5.png",
+  "image": "https://cdn.modrinth.com/data/SlaMA5f5/images/7cfe496ccbe83ce9ec80ed61c41359d954c4ed18_350.webp",
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-11-24",
+  "followers": 26,
+  "downloads": 9501,
+  "link": "https://modrinth.com/mod/durability-digits"
+ },
+ {
+  "slug": "pneumono_gravestones",
+  "title": "Gravestones",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Needs pneumono_core",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.4.3+1.21+A"
+  },
+  "jars": [
+   {
+    "file": "gravestones-1.4.3+1.21+A.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": "*",
+     "minecraft": ">=1.21 <=1.21.1",
+     "java": "*",
+     "fabric-api": "*",
+     "pneumonocore": ">=1.3.0"
+    },
+    "conflicts": {},
+    "mixins": [
+     "gravestones.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Adds highly configurable Graves that spawn on death to hold your items",
+  "icon": "https://cdn.modrinth.com/data/Heh3BbSv/e10b4d60fb1d7eb24044b8c40f0eec4346e5894a_96.webp",
+  "image": "https://cdn.modrinth.com/data/Heh3BbSv/images/bedec17033439dfd05a0d3e707301e8514755861_350.webp",
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-11-09",
+  "followers": 682,
+  "downloads": 1316282,
+  "link": "https://modrinth.com/mod/pneumono_gravestones"
+ },
+ {
+  "slug": "xp-tome",
+  "title": "XP Tome",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "v2.4",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "xptome-1.21.1-2.4.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.0.76-beta,)",
+     "minecraft": "[1.21,1.22)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "xptome.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Adds a book that can store a configurable amount of XP.",
+  "icon": "https://cdn.modrinth.com/data/AnpW69o3/03da4b754816b4491c26b5c7d52792e228c10503.png",
+  "image": null,
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-09-19",
+  "followers": 199,
+  "downloads": 2920701,
+  "link": "https://modrinth.com/mod/xp-tome"
+ },
+ {
+  "slug": "better-flight",
+  "title": "Better Flight",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.0.1 (beta)"
+  },
+  "jars": [
+   {
+    "file": "betterflight-1.0.1+mc1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.14.22",
+     "fabric": "*",
+     "minecraft": "~1.21.1",
+     "java": ">=17",
+     "trinkets": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "betterflight.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Flap your elytra wings to speed up without rockets!",
+  "icon": "https://cdn.modrinth.com/data/l3hWTlyy/7fae069d9622843117840a586856f5edab8403ec_96.webp",
+  "image": null,
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-10-13",
+  "followers": 21,
+  "downloads": 4857,
+  "link": "https://modrinth.com/mod/better-flight"
+ },
+ {
+  "slug": "cakes-cosmetics",
+  "title": "(Legacy) Cake's Cosmetics",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Marked legacy",
+  "builds": {
+   "neoforge 1.21.1": "1.21.1-0.3.0",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "cakescosmetics-1.21.1-0.3.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.194,)",
+     "minecraft": "[1.21.1]",
+     "geckolib": "[4.5,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "(Legacy mod, Check mod description) A Mod that adds a variety of vanity items for the player to wear!",
+  "icon": "https://cdn.modrinth.com/data/iviBLetS/b5c18545936d68a3f5639d8059c29611d461241a_96.webp",
+  "image": "https://cdn.modrinth.com/data/iviBLetS/images/05bc0c9c39cf9df3b3b2cb1e8a8f78edec133117_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2025-07-27",
+  "followers": 102,
+  "downloads": 472653,
+  "link": "https://modrinth.com/mod/cakes-cosmetics"
+ },
+ {
+  "slug": "transmog",
+  "title": "Transmog",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "neoforge-1.6.0+1.21.1",
+   "fabric 1.21.1": "fabric-1.6.0+1.21.1"
+  },
+  "jars": [
+   {
+    "file": "transmog-neoforge-1.6.0+1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.90,)",
+     "minecraft": "[1.21.1,1.21.2)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "mixins.transmog.common.json",
+     "mixins.transmog.neoforge.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "transmog-fabric-1.6.0+1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.9",
+     "fabric-api": "*",
+     "minecraft": "1.21.1",
+     "java": ">=21"
+    },
+    "conflicts": {},
+    "mixins": [
+     "mixins.transmog.common.json",
+     "mixins.transmog.fabric.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Change the appearance of your items without modifying their behavior/stats!",
+  "icon": "https://cdn.modrinth.com/data/Th33t82F/b8f808327ab556369ce2d6546529cce2ae4779c7.png",
+  "image": "https://cdn.modrinth.com/data/Th33t82F/images/17e4f05a3e4873aa6b29f75cf24f1b687d4bc291_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "26.2",
+  "updated": "2026-09-08",
+  "followers": 221,
+  "downloads": 1994760,
+  "link": "https://modrinth.com/mod/transmog"
+ },
+ {
+  "slug": "custom-nether-portal",
+  "title": "Custom Nether Portal",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.0.0",
+   "fabric 1.21.1": "2.0.0"
+  },
+  "jars": [
+   {
+    "file": "Custom Nether Portals - Neoforge - MC 1.21.1- 2.0.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21,)",
+     "minecraft": "[1.21.1,)",
+     "architectury": "[13.0.8,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "customnetherportals.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "Custom Nether Portals - Fabric - MC 1.21.1- 2.0.0.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.19.3",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "architectury": ">=13.0.8",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "customnetherportals.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Build Nether Portals of any size, form and in any direction: on the floor, on walls, on the ceiling or floating in the air.",
+  "icon": "https://cdn.modrinth.com/data/2OCozLqc/717173b1e9a5664eca837e80b1455d2b538b3e6c_96.webp",
+  "image": "https://cdn.modrinth.com/data/2OCozLqc/images/8d91ab020156befad2c458f49dfd5a8b9a5c9b5a_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.1.2",
+  "updated": "2026-08-05",
+  "followers": 120,
+  "downloads": 709967,
+  "link": "https://modrinth.com/mod/custom-nether-portal"
+ },
+ {
+  "slug": "supplementaries-squared",
+  "title": "Supplementaries Squared",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Needs Supplementaries",
+  "builds": {
+   "neoforge 1.21.1": "1.21-1.2.18",
+   "fabric 1.21.1": "1.21-1.2.18"
+  },
+  "jars": [
+   {
+    "file": "suppsquared-neoforge-1.21-1.2.18.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "*",
+     "minecraft": "[1.21.1]",
+     "moonlight": "[1.21-2.29.17,)",
+     "supplementaries": "[1.21-2.9.0,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "suppsquared-fabric-1.21-1.2.18.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabric": "*",
+     "minecraft": "=1.21.1",
+     "moonlight": ">=1.21-2.29.17",
+     "supplementaries": ">=1.21-2.9.0"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "The extra content of Supplementaries that doesn't necessarily fit in the base mod!",
+  "icon": "https://cdn.modrinth.com/data/dCCkNFwE/737ff011bd478489c8ddb61bc6e90df90296391d_96.webp",
+  "image": null,
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-06-17",
+  "followers": 782,
+  "downloads": 5276159,
+  "link": "https://modrinth.com/mod/supplementaries-squared"
+ },
+ {
+  "slug": "building-wands",
+  "title": "Building Wands",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.14_release_neoforge_1.21",
+   "fabric 1.21.1": "2.14_release_fabric_1.21"
+  },
+  "jars": [
+   {
+    "file": "BuildingWands-neoforge-MC1.21-2.14.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.0,)",
+     "minecraft": "[1.21,)",
+     "architectury": "[13.0.8 ,)",
+     "cloth_config": "[15.0.140,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "wands.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "BuildingWands-fabric-MC1.21-2.14.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.9",
+     "minecraft": "~1.21-",
+     "java": ">=21",
+     "architectury": ">=13.0.8",
+     "cloth-config": ">=15.0.140"
+    },
+    "conflicts": {},
+    "mixins": [
+     "wands.mixins.json",
+     "wands.fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Building wands with different modes",
+  "icon": "https://cdn.modrinth.com/data/XkisZUfp/3b2eff1cb9e23b6b9695f8e3f040bdd71557274b.png",
+  "image": null,
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "26.2",
+  "updated": "2026-08-09",
+  "followers": 338,
+  "downloads": 3860007,
+  "link": "https://modrinth.com/mod/building-wands"
+ },
+ {
+  "title": "The Rus Against the Lizards",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU",
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "notes": "26.1.x NeoForge only (CurseForge)",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Scarabe",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "26.1.x NeoForge only (CurseForge)",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Echoes of Avalon",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "26.1.x NeoForge only (CurseForge)",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/the-lost-ones",
+  "title": "Dragon Seekers: The Lost Ones",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Forge 1.20.1; addon for Saint's Dragons",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/the-lost-ones",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/swine-time-worm",
+  "title": "Swine Time",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Forge up to 1.20.6; NeoForge 1.21.1 announced",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/swine-time-worm",
+  "what": ""
+ },
+ {
+  "title": "Giacomo's Enhanced Camera",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JWFDcxVm1fU"
+  ],
+  "notes": "Forge/NeoForge up to 1.20.4 (CurseForge)",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "slug": "primal-frontier",
+  "title": "Primal Frontier Legacy [Dinosaurs]",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo",
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "Forge 1.20.1",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Adding dinosaurs to minecraft!",
+  "icon": "https://cdn.modrinth.com/data/xkWLBh5U/afd1554f30f9449b95812f13c8f6113aa8dd17d7_96.webp",
+  "image": "https://cdn.modrinth.com/data/xkWLBh5U/images/ef48516a9de60968f7464c84d710f0a72e1fd28c_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-03-24",
+  "followers": 87,
+  "downloads": 22026,
+  "link": "https://modrinth.com/mod/primal-frontier"
+ },
+ {
+  "title": "Death Engine",
+  "found_in": [
+   "https://www.youtube.com/watch?v=yHUhocYfayo"
+  ],
+  "notes": "Forge 1.12.2/1.20.1 (CurseForge)",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Oceanic Realms",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Forge 1.20.1 (CurseForge)",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Fang's Textiles and Trinkets",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Forge 1.20.1 (CurseForge)",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "slug": "orbital-railgun",
+  "title": "Orbital Railgun",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Fabric 1.20.1; Forge port CF:orbital-railgun-reforged",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Destroy your enemies with an orbital strike!",
+  "icon": "https://cdn.modrinth.com/data/biNmuvyg/077fd8c86723a21761078198a435b99d5ae70243.png",
+  "image": "https://cdn.modrinth.com/data/biNmuvyg/images/1fac4d6165b3745e2c19e62f57266eb715220df5_350.webp",
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2025-09-10",
+  "followers": 730,
+  "downloads": 402464,
+  "link": "https://modrinth.com/mod/orbital-railgun"
+ },
+ {
+  "title": "Warium",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Forge 1.20.1",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "slug": "weapon-class",
+  "title": "Weapon Class",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Forge 1.20.1",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "New classes of weapons that interact with each other in unique ways!",
+  "icon": "https://cdn.modrinth.com/data/9PrqH84w/f87bc9c5d2ee8367ce8cc71b137532ccb3d839c0.gif",
+  "image": "https://cdn.modrinth.com/data/9PrqH84w/images/3764ab6371e70e0802521a5cd51cb8436a2e73fb_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-02-13",
+  "followers": 95,
+  "downloads": 19709,
+  "link": "https://modrinth.com/mod/weapon-class"
+ },
+ {
+  "title": "More Critters",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Forge 1.20.1",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "slug": "wonderoussea",
+  "title": "Wonderous Sea - Endless Ocean",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Forge 1.20.1",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Wonderous Sea adds new under represented marine life to the world of Minecraft!",
+  "icon": "https://cdn.modrinth.com/data/ckvVtBP6/2910d3f442b97edaa18f72725e2552b3e5601277_96.webp",
+  "image": "https://cdn.modrinth.com/data/ckvVtBP6/images/a22fa4a0a7f505ba24cc5c852987419deccbe8e8_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-01-19",
+  "followers": 111,
+  "downloads": 35124,
+  "link": "https://modrinth.com/mod/wonderoussea"
+ },
+ {
+  "slug": "saints-dragons",
+  "title": "Saint's Dragons",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM",
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "Fabric/Forge 1.20.1",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Adds animated dragons that can do things",
+  "icon": "https://cdn.modrinth.com/data/rjcsjwEU/892161751d6ab8283a8bdf3aae1889a0570d1f27_96.webp",
+  "image": "https://cdn.modrinth.com/data/rjcsjwEU/images/e558eb4454271ed9830bbb17941e9643d1c531d9_350.webp",
+  "loaders": [
+   "fabric",
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-10-06",
+  "followers": 541,
+  "downloads": 652654,
+  "link": "https://modrinth.com/mod/saints-dragons"
+ },
+ {
+  "url": "https://www.patreon.com/c/alexandersfunandgames",
+  "title": "Enderling Invaders",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Patreon only: download into manual/",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.patreon.com/c/alexandersfunandgames",
+  "what": ""
+ },
+ {
+  "title": "Valley & Sky",
+  "found_in": [
+   "https://www.youtube.com/watch?v=JF6FITETMLM"
+  ],
+  "notes": "Discord only (discord.gg/TGaWVAHCjT), Forge 1.20.1",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Arrow Entity Loot Drop",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Fabric 1.21 / 1.21.11, not 1.21.1",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Bio Critters",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Forge 1.20.1",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Plenty of Golems",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Forge 1.19.2/1.20.1 (CurseForge)",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Call Your Happy Ghast",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Datapack, 1.21.6+",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Enchantment Extraction Table",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Up to 1.21",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "title": "Enchantment Transfer",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Up to 1.21",
+  "builds": {},
+  "jars": [],
+  "link": null,
+  "what": ""
+ },
+ {
+  "slug": "advancedbook",
+  "title": "Advanced Book",
+  "found_in": [
+   "https://www.youtube.com/watch?v=46X5Jk2wbk4"
+  ],
+  "notes": "Forge up to 1.20.6",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Book with graphics!",
+  "icon": "https://cdn.modrinth.com/data/aO4gqyXW/58d26c30aa20e807ef2529351a17cbe840ff6c1d.png",
+  "image": "https://cdn.modrinth.com/data/aO4gqyXW/images/692d382f5c1963d977843690844d2389990d17ba_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.6",
+  "updated": "2026-03-03",
+  "followers": 105,
+  "downloads": 14331,
+  "link": "https://modrinth.com/mod/advancedbook"
+ },
+ {
+  "slug": "dannys-aot",
+  "title": "Danny's AOT",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "2.5.4"
+  },
+  "jars": [
+   {
+    "file": "dannys-aot-2.5.4.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.9",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*",
+     "geckolib": ">=4.8.3",
+     "player_animation_library": "*"
+    },
+    "conflicts": {
+     "talentcards": "*",
+     "titankilltrack": "*"
+    },
+    "mixins": [
+     "dannys-aot.mixins.json",
+     "dannys-aot.client.mixins.json",
+     "dannys-aot-xaero.client.mixins.json",
+     "dannys-aot-journeymap.client.mixins.json",
+     "dannys-aot-voxy.client.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Attack on Titan mod with titan shifting, advanced ODM mechanics and much more",
+  "icon": "https://cdn.modrinth.com/data/7x3oDLDY/c6e73341634c6f394722e9b1ec9a4bd72b6347ba.png",
+  "image": "https://cdn.modrinth.com/data/7x3oDLDY/images/d98e3cf7efe4c3343d8c8242fa8efdc733ae5b12_350.webp",
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-20",
+  "followers": 291,
+  "downloads": 386269,
+  "link": "https://modrinth.com/mod/dannys-aot"
+ },
+ {
+  "slug": "cult-of-azazel",
+  "title": "Cult of Azazel",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.1.4.12",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "cultofazazelneoforge-1.1.4.12.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[${neo_version},)",
+     "minecraft": "${minecraft_version_range}"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "A mod that adds a mansion-like structure to Nether",
+  "icon": "https://cdn.modrinth.com/data/tnd2BYam/596b52ad15aaa5e0ac2702529449e37811b18120.png",
+  "image": "https://cdn.modrinth.com/data/tnd2BYam/images/eafd12a58f6f306c1114da943ad8f8697e8b59ef_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-08-15",
+  "followers": 338,
+  "downloads": 150926,
+  "link": "https://modrinth.com/mod/cult-of-azazel"
+ },
+ {
+  "slug": "mythika",
+  "title": "Mythika: Creatures of Greek Myth",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.2.1",
+   "fabric 1.21.1": "1.2.1"
+  },
+  "jars": [
+   {
+    "file": "mythika-neoforge-1.21.1-1.2.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.244,)",
+     "minecraft": "[1.21.1, 1.22)",
+     "geckolib": "[4.9.2,)",
+     "cloth_config": "[15.0.140,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "mythika.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "mythika-fabric-1.21.1-1.2.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.19.3",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*",
+     "geckolib": ">=4.9.2",
+     "cloth-config": ">=15.0.140"
+    },
+    "conflicts": {},
+    "mixins": [
+     "mythika.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Creatures of Greek myth, brought to life.",
+  "icon": "https://cdn.modrinth.com/data/3qOpq5X8/cc99a2e2ee132bfc83b99ada7c8ac4d60f5fc75b_96.webp",
+  "image": "https://cdn.modrinth.com/data/3qOpq5X8/images/e4564f27cef6ef59bb29d5a0fa3e873de09af155.png",
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-08-13",
+  "followers": 17,
+  "downloads": 2996,
+  "link": "https://modrinth.com/mod/mythika"
+ },
+ {
+  "slug": "viltrumite",
+  "title": "Viltrumite",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.12.2",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "viltrumitecore-1.12.2-neoforge-1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.0,)",
+     "minecraft": "[1.21.1,1.21.2)",
+     "viltrumiteflight": "[1.6.9,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "viltrumitecore.mixins.json",
+     "viltrumitecore.client.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Become Omni-Man or any other Viltrumite from Invincible and never go into aura debt. This mod is updated as a part of my video series on Youtube where I code it into reality (in Turkish).",
+  "icon": "https://cdn.modrinth.com/data/qEZofcZM/da3f1fc59a9094e3f773dbd147bdec21d84b701c_96.webp",
+  "image": null,
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-22",
+  "followers": 218,
+  "downloads": 288096,
+  "link": "https://modrinth.com/mod/viltrumite"
+ },
+ {
+  "slug": "aquamirae",
+  "title": "Aquamirae",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "7.2.13",
+   "fabric 1.21.1": "7.2.13"
+  },
+  "jars": [
+   {
+    "file": "aquamirae-neoforge-1.21.1-7.2.13.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "minecraft": "[1.21.1, 1.22)",
+     "neoforge": "[21.1.150,)",
+     "fragmentum": "[5.3.0,)",
+     "geckolib": "[4.8.0,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "aquamirae.mixins.json",
+     "aquamirae.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "aquamirae-fabric-1.21.1-7.2.13.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "java": ">=21",
+     "minecraft": ">=1.21.1",
+     "fragmentum": ">=5.3.0",
+     "geckolib": ">=4.8.0",
+     "fabricloader": ">=0.14",
+     "fabric": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "aquamirae.mixins.json",
+     "aquamirae.fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Ship graveyard with terrible deep sea creatures!",
+  "icon": "https://cdn.modrinth.com/data/k23mNPhZ/e33ffb391c8c05f1ea99b09d00d5369e0ac44ae7_96.webp",
+  "image": "https://cdn.modrinth.com/data/k23mNPhZ/images/28676dc18ec5f5acaabcd64c3886a45d30b50607_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-10-17",
+  "followers": 2153,
+  "downloads": 11292161,
+  "link": "https://modrinth.com/mod/aquamirae"
+ },
+ {
+  "slug": "confluence",
+  "title": "Confluence: Otherworld",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.2.11",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "ConfluenceOtherworld-neoforge-1.2.11+1.21.1-261025.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.235,)",
+     "minecraft": "[1.21.1,1.22)",
+     "curios": "[9.5.1+1.21.1,)",
+     "geckolib": "[4.8.4,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "confluence.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "An expansion mod that combines Minecraft and Terraria",
+  "icon": "https://cdn.modrinth.com/data/9kp7blvl/bafe043b7bee37600887e96b0dc0dc4e15e60766_96.webp",
+  "image": "https://cdn.modrinth.com/data/9kp7blvl/images/fddfaadec9b6ecaf3fd795af788cf3abfca94566_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-10-26",
+  "followers": 557,
+  "downloads": 448102,
+  "link": "https://modrinth.com/mod/confluence"
+ },
+ {
+  "slug": "jurassic-reborn",
+  "title": "Jurassic Reborn",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.4.2",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "jurassicreborn-1.4.2.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.0,)",
+     "minecraft": "[1.21.1, 1.22)",
+     "citadel": "[2.7.0,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Jurassic Reborn (JR) is a mod based on prehistoric creatures from different games, movies, and fandoms relating to the Jurassic Park / World Universe. JR has added 112 different creatures such as dinosaurs, marine reptiles, prehistoric fish, animals!",
+  "icon": "https://cdn.modrinth.com/data/3cnkUCbj/36509ac086b9812270731a182aaaf2e83a4bd161_96.webp",
+  "image": "https://cdn.modrinth.com/data/3cnkUCbj/images/440e22faa088cfe7a198feb2ff12fb9132bd747e_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-11",
+  "followers": 106,
+  "downloads": 269905,
+  "link": "https://modrinth.com/mod/jurassic-reborn"
+ },
+ {
+  "slug": "tensura-reincarnated",
+  "title": "Tensura: Reincarnated",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.0.1.5",
+   "fabric 1.21.1": "2.0.1.5"
+  },
+  "jars": [
+   {
+    "file": "tensura-neoforge-2.0.1.5.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1,)",
+     "minecraft": "[1.21.1,)",
+     "manascore_storage": "[0.0.0.0,)",
+     "manascore_skill": "[0.0.0.0,)",
+     "manascore_race": "[0.0.0.0,)",
+     "architectury": "[13.0.8,)",
+     "geckolib": "[4.7.5,)",
+     "smartbrainlib": "[1.16.7,)",
+     "terrablender": "[4.1.0.0,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "tensura.mixins.json",
+     "tensura-forge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "tensura-fabric-2.0.1.5.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.10",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "architectury": ">=13.0.8",
+     "fabric-api": "*",
+     "geckolib": ">=4.7.5",
+     "smartbrainlib": ">=1.16.7",
+     "terrablender": ">=4.1.0.0"
+    },
+    "conflicts": {},
+    "mixins": [
+     "tensura.mixins.json",
+     "tensura-fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "You awaken as a newly reincarnated soul. Your journey begins with a single decision: choose your race, obtain your first skill, and carve your path forward.",
+  "icon": "https://cdn.modrinth.com/data/Br0kXPwc/5f852a40520eefb52a44c972bcaa3885b61b40b5_96.webp",
+  "image": "https://cdn.modrinth.com/data/Br0kXPwc/images/68a24dcf5ce7448654b7d03ffb62ae45ed7b21f9_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-06",
+  "followers": 408,
+  "downloads": 1762803,
+  "link": "https://modrinth.com/mod/tensura-reincarnated"
+ },
+ {
+  "slug": "opposing-force",
+  "title": "Opposing Force",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "3.0.0-beta9-hotfix (beta)",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "Opposing-Force-1.21.1-3.0.0-beta9-hotfix.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.251,)",
+     "minecraft": "[1.21.1]",
+     "sinew": "[1.5.0,)",
+     "curios": "[9.5.1+1.21.1,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "opposing_force.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "A mod that aims to introduce a wide variety of enemies to Minecraft!",
+  "icon": "https://cdn.modrinth.com/data/oqwxmBF3/2723131b3af7e9f7ee3522f812fc5b6188dff140_96.webp",
+  "image": "https://cdn.modrinth.com/data/oqwxmBF3/images/28cb013262081982cacef932e4d93fa680687772_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-10",
+  "followers": 319,
+  "downloads": 97083,
+  "link": "https://modrinth.com/mod/opposing-force"
+ },
+ {
+  "slug": "treasures-of-the-dead",
+  "title": "Treasures of the dead",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "0.9.0-1.21.1",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "treasures_of_the_dead-0.9.0-1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.0,)",
+     "minecraft": "[1.21.1, 1.22)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "treasures_of_the_dead.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "This is a mod that adds new pirate enemies,structures and many other features, inspired by Sea of thieves.",
+  "icon": "https://cdn.modrinth.com/data/95Rx81bQ/0c4ff607e21fe854c1ff453c22713d86665621ad.gif",
+  "image": "https://cdn.modrinth.com/data/95Rx81bQ/images/f98b098cacf0f3ff898aed194e04cf48a798092a_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-10",
+  "followers": 78,
+  "downloads": 33534,
+  "link": "https://modrinth.com/mod/treasures-of-the-dead"
+ },
+ {
+  "slug": "witcher-rpg-class",
+  "title": "Witcher (RPG Series Plus)",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "3.2.0+1.21.1-neoforge",
+   "fabric 1.21.1": "3.2.0+1.21.1-fabric"
+  },
+  "jars": [
+   {
+    "file": "witcher-class-mod-neoforge-3.2.0+1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1,)",
+     "minecraft": "[1.21.1,)",
+     "spell_engine": "[1.10.9,)",
+     "armor_model_api": "[1.1.0,)",
+     "mrpg_lib": "[2.8.0,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "witcher-class-mod.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "witcher-class-mod-fabric-3.2.0+1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.14.21",
+     "minecraft": ">=1.21.1",
+     "java": ">=17",
+     "fabric-api": "*",
+     "armor_model_api": ">=1.1.0+1.21.1",
+     "spell_engine": ">=1.10.9+1.21.1",
+     "spell_power": ">=1.6.0+1.21.1",
+     "mrpg_lib": ">=2.8.0+1.21.1"
+    },
+    "conflicts": {},
+    "mixins": [
+     "witcher-class-mod.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Slay monsters like a Witcher! Spell Engine Add-On",
+  "icon": "https://cdn.modrinth.com/data/4eW1c7Gj/ebf3e3df15df4da143269bfccdee55319cf25c6d_96.webp",
+  "image": "https://cdn.modrinth.com/data/4eW1c7Gj/images/892ee359b85b44e010d8242f33b40a2fddd0945b_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-10-11",
+  "followers": 171,
+  "downloads": 490897,
+  "link": "https://modrinth.com/mod/witcher-rpg-class"
+ },
+ {
+  "slug": "myths-and-legends",
+  "title": "Myths & Legends",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.1.0",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "mythsandlegends-1.1.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.150,)",
+     "minecraft": "[1.21.1]",
+     "geckolib": "[4.7,)",
+     "curios": "[9.5.1,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "mythsandlegends.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "A dark fantasy mod that introduces mythical creatures, structures, and relics, all inspired by global folklore.",
+  "icon": "https://cdn.modrinth.com/data/JzgNbcKE/9edf48c77c7a9258b45cec84c6fe8e83bc1f4c64_96.webp",
+  "image": "https://cdn.modrinth.com/data/JzgNbcKE/images/3b03bf7a96b0b4ef76d3208436a991b0a8122d49_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.4",
+  "updated": "2026-10-27",
+  "followers": 350,
+  "downloads": 484289,
+  "link": "https://modrinth.com/mod/myths-and-legends"
+ },
+ {
+  "slug": "nomen-dubium",
+  "title": "Nomen Dubium",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.0.3",
+   "fabric 1.21.1": "1.0.3"
+  },
+  "jars": [
+   {
+    "file": "nomendubium-neoforge-1.21.1-1.0.3.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.150,)",
+     "minecraft": "[1.21.1, 1.22)",
+     "knightlib": "[2.0.0,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "nomendubium.mixins.json",
+     "nomendubium.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "nomendubium-fabric-1.21.1-1.0.3.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.9",
+     "fabric-api": "*",
+     "knightlib": ">=2.0.0",
+     "minecraft": "~1.21.1",
+     "java": ">=21"
+    },
+    "conflicts": {},
+    "mixins": [
+     "nomendubium.mixins.json",
+     "nomendubium.fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "A mod that expands archaeology by adding new features, entities, structures and items",
+  "icon": "https://cdn.modrinth.com/data/nVzcfYFw/ac1d5db2212551ed9ed7b936cdbbdb4735cb25c3_96.webp",
+  "image": "https://cdn.modrinth.com/data/nVzcfYFw/images/786965754c8884e5ef00e437cb3a982529922bea_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.1.2",
+  "updated": "2026-09-23",
+  "followers": 33,
+  "downloads": 623,
+  "link": "https://modrinth.com/mod/nomen-dubium"
+ },
+ {
+  "slug": "cannibal-villages",
+  "title": "Cannibal Villages: Tropical Exploration",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.5.1",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "cannibalvillages-2.5.1-v1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.0,)",
+     "minecraft": "[1.21.1,1.22)",
+     "geckolib": "[4.8.4,)",
+     "terrablender": "[4.1.0.8,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Adds procedural cannibal villages, sharks, marine wildlife, tropical resources, mermaids, bosses and dangerous coastal adventures.",
+  "icon": "https://cdn.modrinth.com/data/O1b4iO4x/95fbe787c311276ecfb7dac9575d7fc9f48cf047.gif",
+  "image": "https://cdn.modrinth.com/data/O1b4iO4x/images/82102e33d8920c7b336561cac8f4c9b2eaa49dd8_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-12",
+  "followers": 16,
+  "downloads": 3047,
+  "link": "https://modrinth.com/mod/cannibal-villages"
+ },
+ {
+  "slug": "bossesrise",
+  "title": "Bosses'Rise",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.1.2",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "block_factorys_bosses-2.1.2-neo-1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.209,)",
+     "minecraft": "[1.21.1]",
+     "geckolib": "[4.8.2,5)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "block_factorys_bosses.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "\ud83d\udc09 Bring Souls-like Bosses into your world",
+  "icon": "https://cdn.modrinth.com/data/q2bV1Tm1/41d0f94487ef4a65de01026a13cc0932a7daf56f_96.webp",
+  "image": "https://cdn.modrinth.com/data/q2bV1Tm1/images/840954c088e9cd516339daf976afec3de8d69cf3_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.3",
+  "updated": "2026-05-21",
+  "followers": 826,
+  "downloads": 2718534,
+  "link": "https://modrinth.com/mod/bossesrise"
+ },
+ {
+  "slug": "the-awakening",
+  "title": "The Awakening",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.24.0",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "awakened-1.24.0+1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.219,)",
+     "minecraft": "[1.21,1.21.1]",
+     "player_animation_library": "[1.0,)",
+     "curios": "[9,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "awakened.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Get pushed to the brink and a power awakens.",
+  "icon": "https://cdn.modrinth.com/data/xcHINtEG/81ea3d76a913ae8f647de23bc3c6aa2228231f2c_96.webp",
+  "image": "https://cdn.modrinth.com/data/xcHINtEG/images/afe1193c1b3934cc8d890e0cec88df5f742500c3_350.webp",
+  "loaders": [
+   "neoforge"
+  ],
+  "newest_mc": "1.21.11",
+  "updated": "2026-11-22",
+  "followers": 86,
+  "downloads": 44545,
+  "link": "https://modrinth.com/mod/the-awakening"
+ },
+ {
+  "slug": "animalia-exotica",
+  "title": "Animalia Exotica",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.0.3",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "animalia-neoforge-1.21.1-1.0.3.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.249,)",
+     "minecraft": "[1.21.1]",
+     "geckolib": "[4.9.2,5.0)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "animalia.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Animalia - mod that adds animals to the world.",
+  "icon": "https://cdn.modrinth.com/data/y4635ED6/2825ef0c57f7dbac9043a71e27e572493edf835c_96.webp",
+  "image": "https://cdn.modrinth.com/data/y4635ED6/images/de1c8eda767249e7a491488e36d17e0a44371b36_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-07",
+  "followers": 52,
+  "downloads": 5420,
+  "link": "https://modrinth.com/mod/animalia-exotica"
+ },
+ {
+  "slug": "wavify",
+  "title": "Wavify",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.5.0",
+   "fabric 1.21.1": "1.5.0"
+  },
+  "jars": [
+   {
+    "file": "wavify-1.5.0-1.21.1-neo.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1,)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [
+     "wavify.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "wavify-1.5.0-1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.19.2",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*",
+     "cloth-config": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "wavify.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Adds ambient waves to beaches,oceans and rivers!",
+  "icon": "https://cdn.modrinth.com/data/yTjEgNSm/ba6e452f9a9bb6be00722a4b527b34c05f8566af_96.webp",
+  "image": "https://cdn.modrinth.com/data/yTjEgNSm/images/bdb18cc7d901a05c500ef4bc99038c08a4cdfade_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-11-15",
+  "followers": 300,
+  "downloads": 96383,
+  "link": "https://modrinth.com/mod/wavify"
+ },
+ {
+  "slug": "legacy-of-iberia",
+  "title": "Legacy Of Iberia",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.0.0",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "LegacyOfIberia-1.21.1-1.0.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.232,)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Experience Spain in Minecraft with historically inspired weapons, armor, structures, mobs, food, and more.",
+  "icon": "https://cdn.modrinth.com/data/QncCxi8d/ab7cdffd991d77c651733367b0366858c7607d68_96.webp",
+  "image": "https://cdn.modrinth.com/data/QncCxi8d/images/277c6e2dcfe1c0b7296f12c66ec05d54c583e463_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.1.2",
+  "updated": "2026-09-11",
+  "followers": 16,
+  "downloads": 312,
+  "link": "https://modrinth.com/mod/legacy-of-iberia"
+ },
+ {
+  "slug": "legendary-monsters",
+  "title": "Legendary Monsters",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.2.4",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "legendary_monsters-2.2.4 MC 1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "1.20.1,1.21.1",
+     "minecraft": "${minecraft_version_range}"
+    },
+    "conflicts": {},
+    "mixins": [
+     "legendary_monsters.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "New early, middle, late game bosses",
+  "icon": "https://cdn.modrinth.com/data/9d9Bkqva/4dfd4a6931d719569104c5d4cdafb7238e272cf2.png",
+  "image": "https://cdn.modrinth.com/data/9d9Bkqva/images/efe4cd4669f3e5891990fdb09d54262d7e580d5c_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-10-23",
+  "followers": 510,
+  "downloads": 8414359,
+  "link": "https://modrinth.com/mod/legendary-monsters"
+ },
+ {
+  "slug": "fangs-n-claws",
+  "title": "Fangs 'n Claws",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.2.6",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "fangs_n_claws-1.2.6.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.205,)",
+     "minecraft": "[1.21,1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [
+     "fangs_n_claws.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Bring new enemies with unique behaviors into your world",
+  "icon": "https://cdn.modrinth.com/data/gJRzG1va/a3d25b49a7d49ed005c194afd01fc07bfa34ecd0_96.webp",
+  "image": "https://cdn.modrinth.com/data/gJRzG1va/images/95fe931188d42b0f0e03b6ed7e043d9705372d9d_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-10",
+  "followers": 109,
+  "downloads": 17318,
+  "link": "https://modrinth.com/mod/fangs-n-claws"
+ },
+ {
+  "slug": "one-kick",
+  "title": "One Kick",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.21.1-1.1.0",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "onekick-1.21.1-1.1.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.235,21.2)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "One Kick - Kick anything flying,  anytime, anywhere.",
+  "icon": "https://cdn.modrinth.com/data/e0eDTtot/0023e8a3886d3de334f8ebdec0802540b0e4dfe5_96.webp",
+  "image": null,
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-10-24",
+  "followers": 15,
+  "downloads": 1030,
+  "link": "https://modrinth.com/mod/one-kick"
+ },
+ {
+  "slug": "hybrid-aquatic",
+  "title": "Hybrid Aquatic",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "mc1.21.1-1.7.4-neoforge",
+   "fabric 1.21.1": "mc1.21.1-1.7.4-fabric"
+  },
+  "jars": [
+   {
+    "file": "hybrid_aquatic-neoforge-1.21.1-1.7.4.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.150,)",
+     "minecraft": "[1.21.1, 1.22)",
+     "geckolib": "[4.8.3,)",
+     "lithostitched": "[1.8.0,)",
+     "hapi": "[1.1.3,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "hybrid_aquatic.forge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "hybrid_aquatic-fabric-1.21.1-1.7.4.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.19",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-language-kotlin": "*",
+     "fabric-api": ">=0.116",
+     "geckolib": ">=4.8.3",
+     "lithostitched": ">=1.8.0",
+     "hapi": ">=1.1.3"
+    },
+    "conflicts": {},
+    "mixins": [
+     "hybrid_aquatic.fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Hybrid Aquatic is a mod that enhances your underwater Minecraft experience! Explore improved rivers, swamps, oceans, and undersea caves containing a variety of new creatures and blocks to liven up your world!",
+  "icon": "https://cdn.modrinth.com/data/HH4FjUqN/fabc8a1246571bbf44d0cb097073eafcfda2706c_96.webp",
+  "image": "https://cdn.modrinth.com/data/HH4FjUqN/images/809059e8a4e53453786c76e93e1e58f80b30b9aa_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-10-04",
+  "followers": 1202,
+  "downloads": 5130834,
+  "link": "https://modrinth.com/mod/hybrid-aquatic"
+ },
+ {
+  "slug": "chinese-weapons",
+  "title": "\u4e2d\u5f0f\u7532\u5175 - Chinese Weapons",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.2.1.6",
+   "fabric 1.21.1": "1.2.1.4 (beta)"
+  },
+  "jars": [
+   {
+    "file": "chineseweapons-neoforge-1.21.1-1.2.1.6.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.200,)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "Chinese Weapons-fabric-1.21.1-1.2.1.4.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.14",
+     "fabric-api": ">=0.116.17+1.21.1",
+     "minecraft": "~1.21.1",
+     "java": ">=21"
+    },
+    "conflicts": {},
+    "mixins": [
+     "chineseweapons.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Chinese Weapons adds a variety of Chinese-style armors and weapons to the game, alongside an array of crafting materials and new ores.",
+  "icon": "https://cdn.modrinth.com/data/nweFmOF7/3a69afdae87f843d15b1d6d611d689f163d4c7c7_96.webp",
+  "image": "https://cdn.modrinth.com/data/nweFmOF7/images/fdc48cf101d30b503db5a6e7acb41267566a9bad_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.1.2",
+  "updated": "2026-11-22",
+  "followers": 7,
+  "downloads": 19616,
+  "link": "https://modrinth.com/mod/chinese-weapons"
+ },
+ {
+  "slug": "zanders-reinforced-armors",
+  "title": "Zander's Reinforced Armors",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.0.6",
+   "fabric 1.21.1": "1.0.0"
+  },
+  "jars": [
+   {
+    "file": "ZReinforcedArmors-NeoForge-1.21.1-1.0.6.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.220,)",
+     "minecraft": "[1.21.1,1.22)",
+     "zandercore": "[1.0.1,)",
+     "curios": "[9.5.1,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "ZReinforcedArmors-Fabric-1.21.1-1.0.0.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.19.3",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*",
+     "trinkets": ">=3.10.0",
+     "zandercore": ">=1.0.0"
+    },
+    "conflicts": {},
+    "mixins": [
+     "zreinforced_armors.mixins.json",
+     "zreinforced_armors.client.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Reinforced Armor V1 and V2 for every vanilla set, with Boosters and Blessings that add special effects and new upgrades",
+  "icon": "https://cdn.modrinth.com/data/JTYZOAHr/2bfc584ce3b1953eea778f7970d3b7ac99ca79d3.gif",
+  "image": "https://cdn.modrinth.com/data/JTYZOAHr/images/ba98ce550cd2763f1e21b2e568a855c7f0d51fba_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-08-23",
+  "followers": 21,
+  "downloads": 8902,
+  "link": "https://modrinth.com/mod/zanders-reinforced-armors"
+ },
+ {
+  "slug": "fish-n-ships",
+  "title": "Fish 'N' Ships",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "mc1.21.1-1.1.0-neoforge",
+   "fabric 1.21.1": "mc1.21.1-1.1.0-fabric"
+  },
+  "jars": [
+   {
+    "file": "fish_n_ships-neoforge-1.21.1-1.1.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.150,)",
+     "minecraft": "[1.21.1, 1.22)",
+     "geckolib": "[4.7.4,)",
+     "hapi": "[1.1.0,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "fish_n_ships.forge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "fish_n_ships-fabric-1.21.1-1.1.0.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-language-kotlin": "*",
+     "fabric-api": ">=0.92",
+     "geckolib": ">=4.4",
+     "hapi": ">=1.1.0"
+    },
+    "conflicts": {},
+    "mixins": [
+     "fish_n_ships.fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Fish N' Ships is a mod that adds new types of boats to Minecraft, including sailboats, canoes, rafts, and an all-new fishing ship",
+  "icon": "https://cdn.modrinth.com/data/dBB5hLnG/e673af6f686afcc1bdc92ce8f0eec1adfe1db56d_96.webp",
+  "image": "https://cdn.modrinth.com/data/dBB5hLnG/images/06f5a97e43c784cea9a3c1bc9eba63b7d9f1c114_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-13",
+  "followers": 83,
+  "downloads": 26690,
+  "link": "https://modrinth.com/mod/fish-n-ships"
+ },
+ {
+  "slug": "armageddon",
+  "title": "Armageddon",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "v3.3.0c",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "Armageddon for NeoForge 1.21.1 (v3.3.0c) - Polished.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.176,)",
+     "minecraft": "[1.21.1]",
+     "geckolib": "[0,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "mixins.armageddon_mod.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "An overhaul of Minecraft's way of progressing though the game : bosses, RPG-like, new mechanics, multiplayer compatibility, weapons, ores... !",
+  "icon": "https://cdn.modrinth.com/data/6EBQAueX/914d4a68b384c61c8aa26da761057fccd853e649_96.webp",
+  "image": "https://cdn.modrinth.com/data/6EBQAueX/images/ea50aa4c79fb400d0f74bab55662c7968e4178e0_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-10",
+  "followers": 91,
+  "downloads": 36402,
+  "link": "https://modrinth.com/mod/armageddon"
+ },
+ {
+  "slug": "middle-earth",
+  "title": "Middle-earth",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.5.3-1.21.1-alpha (alpha)"
+  },
+  "jars": [
+   {
+    "file": "Middle-earth-1.5.3-1.21.1-alpha.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.15.11",
+     "fabric-api": "*",
+     "minecraft": "~1.21.1",
+     "java": ">=21"
+    },
+    "conflicts": {},
+    "mixins": [
+     "me.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Join the legendary world of Tolkien's universe from The Lord of The Rings to the Hobbit and more!",
+  "icon": "https://cdn.modrinth.com/data/aT3Teaxa/e164de405371a39ab34cd26f8a798131ba6bf4c1.gif",
+  "image": "https://cdn.modrinth.com/data/aT3Teaxa/images/ace0c7d7d7b18b2525cacaa4629d4f568ee30a21_350.webp",
+  "loaders": [
+   "fabric"
+  ],
+  "newest_mc": "1.21.8",
+  "updated": "2026-08-11",
+  "followers": 746,
+  "downloads": 88281,
+  "link": "https://modrinth.com/mod/middle-earth"
+ },
+ {
+  "slug": "ad-astra",
+  "title": "Ad Astra",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.16.26",
+   "fabric 1.21.1": "1.16.26"
+  },
+  "jars": [
+   {
+    "file": "adastra-1.21.1-1.16.26-neoforge.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "resourcefullib": "[3.0.0,)",
+     "resourcefulconfig": "[3.0.0,)",
+     "common_storage_lib": "[0.0.10,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "adastra.mixins.json",
+     "adastra-common.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "adastra-1.21.1-1.16.26-fabric.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.19",
+     "resourcefullib": ">=3.0.0",
+     "resourcefulconfig": ">=3.0.0",
+     "common_storage_lib": ">=0.0.10",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "adastra.mixins.json",
+     "adastra-common.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Live long and prosper, Ad Astra!",
+  "icon": "https://cdn.modrinth.com/data/3ufwT9JF/2e903114b7d89b5e1adc7e15dcfd1ba7a1c59505_96.webp",
+  "image": "https://cdn.modrinth.com/data/3ufwT9JF/images/608c0354187296edf5d6008282302cf44568068a_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-13",
+  "followers": 2372,
+  "downloads": 6078641,
+  "link": "https://modrinth.com/mod/ad-astra"
+ },
+ {
+  "slug": "antarchy",
+  "title": "Antarchy",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.4.6+1.21.1-neoforge",
+   "fabric 1.21.1": "2.4.6+1.21.1-fabric"
+  },
+  "jars": [
+   {
+    "file": "antarchy-2.4.6+1.21.1-neoforge.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "minecraft": "[1.21.1,)",
+     "architectury": "[13.0.11,)",
+     "anthology": "[1.0.7,)",
+     "antos": "[1.6.5,)",
+     "integrated_api": "[1.9.2,)",
+     "geckolib": "*",
+     "sizeable_foliage": "*"
+    },
+    "conflicts": {
+     "infinity": "(,2.7.3)",
+     "apple_cows": "*",
+     "hoverboards": "*"
+    },
+    "mixins": [
+     "antarchy-common.mixins.json",
+     "antarchy-neoforge.mixins.json",
+     "antarchy-compat.mixins.json",
+     "antarchy-neoforge-compat.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "antarchy-2.4.6+1.21.1-fabric.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "antos": ">=1.6.5",
+     "anthology": ">=1.0.7",
+     "fabricloader": ">=0.15.11",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*",
+     "architectury": "13.0.11",
+     "integrated_api": ">=1.9.2",
+     "geckolib": "*",
+     "sizeable_foliage": "*"
+    },
+    "conflicts": {
+     "infinity": "<2.7.3",
+     "apple_cows": "*",
+     "hoverboards": "*"
+    },
+    "mixins": [
+     "antarchy-common.mixins.json",
+     "antarchy-fabric.mixins.json",
+     "antarchy-compat.mixins.json",
+     "antarchy-fabric-compat.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Adding 45+ mobs, 8+ bosses, 3 fleshed out dimensions, and more",
+  "icon": "https://cdn.modrinth.com/data/bnrJEOg5/18b546300bd5263acffeef659b75b9e9b6a4f18b_96.webp",
+  "image": "https://cdn.modrinth.com/data/bnrJEOg5/images/4d3fa071478fbc0bc9d4787a553552b9ba463540_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-11-24",
+  "followers": 394,
+  "downloads": 53389,
+  "link": "https://modrinth.com/mod/antarchy"
+ },
+ {
+  "slug": "immersive-pillagers",
+  "title": "Immersive Pillagers",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "0.1.5+1.21.1",
+   "fabric 1.21.1": "0.1.5+1.21.1"
+  },
+  "jars": [
+   {
+    "file": "immersive_pillagers-neoforge-0.1.5+1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "minecraft": "[1.21.1,1.22)",
+     "neoforge": "[4,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "immersive_pillagers.mixins.json",
+     "immersive_pillagers-common.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "immersive_pillagers-fabric-0.1.5+1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.10",
+     "fabric-api": "*",
+     "minecraft": "~1.21.1"
+    },
+    "conflicts": {},
+    "mixins": [
+     "immersive_pillagers.mixins.json",
+     "immersive_pillagers-common.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Face pillager hordes, explore hostile camps and lost labs, battle undead illagers, and uncover the secrets of the totem.",
+  "icon": "https://cdn.modrinth.com/data/oFiblXl3/47b16484770dbeec2b1ea0598cd03a2c55d223da_96.webp",
+  "image": "https://cdn.modrinth.com/data/oFiblXl3/images/656d3753c07158baad25f1e75a317384760ccc36_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.2",
+  "updated": "2026-09-27",
+  "followers": 77,
+  "downloads": 26537,
+  "link": "https://modrinth.com/mod/immersive-pillagers"
+ },
+ {
+  "slug": "thenukacraft",
+  "title": "NukaCraft: Fallout mod",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.19.10-alpha (alpha)",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "nukacraft-1.21.1-1.19.10-alpha.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.240,)",
+     "minecraft": "[1.21.1, 1.21.2)",
+     "geckolib": "[4.8.2,)",
+     "ntgl": "[1.21.1-3.1.2,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Mod based on Fallout universe",
+  "icon": "https://cdn.modrinth.com/data/wxnA5ydI/a840be8fe325c7b135e0c0e3258018a47e19bbee_96.webp",
+  "image": "https://cdn.modrinth.com/data/wxnA5ydI/images/9be2f112ebe254b126d30cde42b8e6586f3e2087_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-08-08",
+  "followers": 340,
+  "downloads": 76066,
+  "link": "https://modrinth.com/mod/thenukacraft"
+ },
+ {
+  "slug": "icarus-rewinged",
+  "title": "Icarus: Re-Winged",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.1.3",
+   "fabric 1.21.1": "1.1.3"
+  },
+  "jars": [
+   {
+    "file": "icarusrewinged-1.1.3-1.21.1-neoforge.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.234,)",
+     "minecraft": "[1.21.1]",
+     "icarus": "[0,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "icarusrewinged.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "icarusrewinged-1.1.3-1.21.1-fabric.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.19.3",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*",
+     "icarus": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "icarusrewinged.mixins.json",
+     "icarusrewinged.client.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Lots of new beautiful skins for wings!",
+  "icon": "https://cdn.modrinth.com/data/vIKddJF1/8539614807d7d76d0f6bc08aff3cb623d989df09_96.webp",
+  "image": "https://cdn.modrinth.com/data/vIKddJF1/images/637801cb06dc9afb3c9f51cc93a526d98a18f3c0.gif",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-08-10",
+  "followers": 23,
+  "downloads": 34183,
+  "link": "https://modrinth.com/mod/icarus-rewinged"
+ },
+ {
+  "slug": "qliphoth-awakening",
+  "title": "Qliphoth Awakening",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "3.2",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "fdbosses-3.2-1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1,)",
+     "minecraft": "[1.21.1,1.22)",
+     "fdlib": "[1.0.8,2.0.0)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "fdbosses.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Adds various bosses with unique attacks and mechanics.",
+  "icon": "https://cdn.modrinth.com/data/7fqQYwaC/50bb532ac81739f86898e1eb9891e21d6fca054a.gif",
+  "image": "https://cdn.modrinth.com/data/7fqQYwaC/images/5885f1cacbbe6992b8b6d6ebb4884680c97b40d8_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-10-24",
+  "followers": 568,
+  "downloads": 601179,
+  "link": "https://modrinth.com/mod/qliphoth-awakening"
+ },
+ {
+  "slug": "threateningly-mobs",
+  "title": "Threateningly mobs",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.1.2 (beta)",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "threateningly_mobs-1.1.2-neoforge-1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.232,)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Bring more obstacles to your survival.",
+  "icon": "https://cdn.modrinth.com/data/qEr8xutG/0f96147644d7343761c59279f2f69e8eff6bbb12_96.webp",
+  "image": "https://cdn.modrinth.com/data/qEr8xutG/images/692007048e9cc2ed9526c0f6d87e0316575da1f1_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-20",
+  "followers": 351,
+  "downloads": 1569700,
+  "link": "https://modrinth.com/mod/threateningly-mobs"
+ },
+ {
+  "slug": "celestisynth-reborn",
+  "title": "Celestisynth [Official Neoforge Port]",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.21.1-1.3.9",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "celestisynth-1.21.1-1.3.9.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.0,)",
+     "minecraft": "[1.21.1,1.22)",
+     "geckolib": "[4.9,)",
+     "playeranimator": "[2.0,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "celestisynth.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "An official port of the discontinued Celestisynth mod!",
+  "icon": "https://cdn.modrinth.com/data/7y3FXt8C/cfa810606324ade0e9a9f2983460c6e5d4a8a788_96.webp",
+  "image": "https://cdn.modrinth.com/data/7y3FXt8C/images/5bf6cb08386bd83036fee8d3e6b7d505bd7c006c_350.webp",
+  "loaders": [
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-12",
+  "followers": 1,
+  "downloads": 625,
+  "link": "https://modrinth.com/mod/celestisynth-reborn"
+ },
+ {
+  "slug": "thunderhead",
+  "title": "Thunderhead - Lightning & Thunder Overhaul",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.2.0",
+   "fabric 1.21.1": "1.2.0"
+  },
+  "jars": [
+   {
+    "file": "thunderhead-neoforge-1.2.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1,)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [
+     "tempestfx.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "thunderhead-fabric-1.2.0.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.14",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "tempestfx.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Cinematic lightning and thunder overhaul: procedural branching bolts, distant storm fronts, rolling thunder that lasts up to 15 seconds, shockwaves, ash scars and ball lightning.",
+  "icon": "https://cdn.modrinth.com/data/4vZu78yd/0e174b92154a8e0a0d4599b1cc490b8e02d7110b_96.webp",
+  "image": "https://cdn.modrinth.com/data/4vZu78yd/images/710f0fbd54171840dc71ac160c53a74c9cb83c0e.gif",
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.9",
+  "updated": "2026-08-22",
+  "followers": 0,
+  "downloads": 813,
+  "link": "https://modrinth.com/mod/thunderhead"
+ },
+ {
+  "slug": "spellcraft-magic-world",
+  "title": "SpellCraft - Magic World",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "0.0.6+fabric-1.21.1"
+  },
+  "jars": [
+   {
+    "file": "arcanum-fabric-1.21.1-0.0.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.10",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*",
+     "architectury": ">=13.0.0",
+     "geckolib": ">=4.7.0",
+     "terrablender": ">=4.1.0"
+    },
+    "conflicts": {},
+    "mixins": [
+     "arcanum.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "A Harry Potter-inspired magic mod adding wands, spells, wizard dueling, potions, a leveling system, magical creatures, a wizarding village with traders, and dungeons \u2014 including a boss lair and a dementor-guarded prison.",
+  "icon": "https://cdn.modrinth.com/data/o9KDY5Id/f7ea56371f81888b68288386b69097831c984694_96.webp",
+  "image": "https://cdn.modrinth.com/data/o9KDY5Id/images/5cc22acdb8a3b25abc20cd17a811f9f11892062a_350.webp",
+  "loaders": [
+   "fabric",
+   "forge"
+  ],
+  "newest_mc": "26.2",
+  "updated": "2026-09-27",
+  "followers": 13,
+  "downloads": 2081,
+  "link": "https://modrinth.com/mod/spellcraft-magic-world"
+ },
+ {
+  "slug": "mebahels-creatures-draugr",
+  "title": "Mebahel's Creatures - Draugr Invasion",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.2.1-fabric-1.21.1",
+   "fabric 1.21.1": "2.2.1-fabric-1.21.1"
+  },
+  "jars": [
+   {
+    "file": "mebahel-creatures-draugr-2.2.1-fabric-1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.3",
+     "minecraft": ">=1.21 <1.21.2",
+     "java": ">=17",
+     "fabric-api": "*",
+     "mebahels-api": ">=1.1.5-fabric-1.21.1",
+     "mebahel-elder-scrolls-core": ">=1.3.0-fabric-1.21.1"
+    },
+    "conflicts": {},
+    "mixins": [
+     "mebahelcreaturesdraugr.mixins.json",
+     "mebahelcreaturesdraugr.connector.mixins.json",
+     "mebahelcreaturesdraugr.client.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "mebahel-creatures-draugr-2.2.1-fabric-1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.3",
+     "minecraft": ">=1.21 <1.21.2",
+     "java": ">=17",
+     "fabric-api": "*",
+     "mebahels-api": ">=1.1.5-fabric-1.21.1",
+     "mebahel-elder-scrolls-core": ">=1.3.0-fabric-1.21.1"
+    },
+    "conflicts": {},
+    "mixins": [
+     "mebahelcreaturesdraugr.mixins.json",
+     "mebahelcreaturesdraugr.connector.mixins.json",
+     "mebahelcreaturesdraugr.client.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "A Skyrim-inspired Minecraft adventure mod featuring intelligent Draugr, massive Nordic dungeons filled with puzzles and hidden rooms, boss fights, magical traps, personal multiplayer loot, and a repeatable invasion that hunts the player.",
+  "icon": "https://cdn.modrinth.com/data/JGgAstX9/32db8aaff8fb57910b0c887ce3b38f90b1116c10_96.webp",
+  "image": "https://cdn.modrinth.com/data/JGgAstX9/images/5675aba0816eefde364bbcfd84a1f9f8645916af.gif",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-02",
+  "followers": 109,
+  "downloads": 87567,
+  "link": "https://modrinth.com/mod/mebahels-creatures-draugr"
+ },
+ {
+  "slug": "book-of-dragons",
+  "title": "Book of Dragons",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.4.2-1.21.1",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "bookofdragons-1.4.2-1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1,)",
+     "minecraft": "[1.21.1]",
+     "faunaengine": "[1.3,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Dragons and more from the Dreamworks Dragons universe!",
+  "icon": "https://cdn.modrinth.com/data/fJee0CPJ/a3941b5bfaf6cedabc4c8f16a923a71bd9fa353c.png",
+  "image": "https://cdn.modrinth.com/data/fJee0CPJ/images/d7c1fd552d149090bf4bb302d11e66eb0309fdc4_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-18",
+  "followers": 479,
+  "downloads": 458227,
+  "link": "https://modrinth.com/mod/book-of-dragons"
+ },
+ {
+  "slug": "knights-and-heraldry",
+  "title": "Knights & Heraldry",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.3.0 (beta)",
+   "fabric 1.21.1": "1.3.0 (beta)"
+  },
+  "jars": [
+   {
+    "file": "knightsheraldry-neoforge-1.21.1-1.3.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.235,)",
+     "minecraft": "[1.21.1, 1.21.2)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "knightsheraldry.mixins.json",
+     "knightsheraldry.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "knightsheraldry-fabric-1.21.1-1.3.0.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.14",
+     "fabric": "*",
+     "minecraft": "1.21.1",
+     "java": ">=17"
+    },
+    "conflicts": {},
+    "mixins": [
+     "knightsheraldry.mixins.json",
+     "knightsheraldry.fabric.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Historically authentic European weapons and armour mod",
+  "icon": "https://cdn.modrinth.com/data/wpvpnWUB/f5d65038798f3a0b1dbbb5d5d3aafee205527103_96.webp",
+  "image": "https://cdn.modrinth.com/data/wpvpnWUB/images/c7e0d51691a3bc1035315c5d483540a3ea42db5e_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-21",
+  "followers": 68,
+  "downloads": 8858,
+  "link": "https://modrinth.com/mod/knights-and-heraldry"
+ },
+ {
+  "slug": "hedges-bestiary",
+  "title": "Hedge's Bestiary",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.1.4",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "hedges_bestiary-1.1.4-neo.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.226,)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [
+     "hedges_bestiary.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Adds new and fantastical creatures to your world!",
+  "icon": "https://cdn.modrinth.com/data/CnMFlEHI/ffc8b2f6ad00272b7d3d23ba0ff4f19febb152d5_96.webp",
+  "image": "https://cdn.modrinth.com/data/CnMFlEHI/images/eb95169a2c95433c80a3e16e36135fd46173fffb_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-09",
+  "followers": 80,
+  "downloads": 10343,
+  "link": "https://modrinth.com/mod/hedges-bestiary"
+ },
+ {
+  "slug": "the-stalwart",
+  "title": "The Stalwart",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.0",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "the-stalwart-1.21.1-1.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "blueprint": "[8.0.0,)",
+     "minecraft": "[1.21.1,1.22)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "stalwart.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "A mod featuring your toughest enemy yet",
+  "icon": "https://cdn.modrinth.com/data/Hsc2bRGS/18d9c5752bb65d8621372488ce239a93b6610d61_96.webp",
+  "image": "https://cdn.modrinth.com/data/Hsc2bRGS/images/8e5b2f56962497ad5ed5ca24d794fe595d6543eb_350.webp",
+  "loaders": [
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-09",
+  "followers": 0,
+  "downloads": 42,
+  "link": "https://modrinth.com/mod/the-stalwart"
+ },
+ {
+  "slug": "create-tnt",
+  "title": "Create big cannons - Explosive TNT",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "2.2.0+neoforge-1.21.1",
+   "fabric 1.21.1": "2.2.0+fabric-1.21.1"
+  },
+  "jars": [
+   {
+    "file": "createtnt-1.21.1-neoforge-2.2.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1,)",
+     "minecraft": "[1.21.1,1.22)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "createtnt.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "createtnt-1.21.1-fabric-2.2.0.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.9",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "createtnt.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Makes TNT explode like the explosive shells from create big cannons mod. (made to work for 1.8.9 bedwars tnt and fireball clientside playable)",
+  "icon": "https://cdn.modrinth.com/data/E2Zbah9l/53d53c8d1cb5ebdbf94bd56a3667697371ec4861_96.webp",
+  "image": "https://cdn.modrinth.com/data/E2Zbah9l/images/70966b9fa937e3c55f2cb2fff9daefa7005f2628_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-11-09",
+  "followers": 6,
+  "downloads": 8680,
+  "link": "https://modrinth.com/mod/create-tnt"
+ },
+ {
+  "slug": "grassier-grass",
+  "title": "Grassier Grass",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.4.5",
+   "fabric 1.21.1": "1.4.5"
+  },
+  "jars": [
+   {
+    "file": "grassiergrass-neoforge-1.4.5+mc1.21.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "grassiergrass.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "grassiergrass-fabric-1.4.5+mc1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16",
+     "minecraft": "~1.21.1",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "grassiergrass.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Grassier Grass turns Minecraft's flat, static grass into a lush field that actually moves!",
+  "icon": "https://cdn.modrinth.com/data/3jCB9cn2/8a0b80c7fe66355ca81bc0b25ff262f7b756f1dd_96.webp",
+  "image": "https://cdn.modrinth.com/data/3jCB9cn2/images/6614ddee686b290afd94714e5b16f6ac832cb548_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-10-21",
+  "followers": 856,
+  "downloads": 464386,
+  "link": "https://modrinth.com/mod/grassier-grass"
+ },
+ {
+  "slug": "fancyflares",
+  "title": "FancyFlares - Signal Flare Gun Mod",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.21.1-V1",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "FaancyFlares-1.21.1-V1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "mts": "[22.17.0,)",
+     "snassets_particles": "[1.0.0,)",
+     "neoforge": "[21.1,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "Adds a flare gun with colourful flares to shoot into the sky!",
+  "icon": "https://cdn.modrinth.com/data/RCt7cLJj/010307a1d24e564a96722179186abd2da76eca3d.gif",
+  "image": "https://cdn.modrinth.com/data/RCt7cLJj/images/deb3dff2a3c7fc7bb1b4f807c38b962e7605de59_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-09-01",
+  "followers": 7,
+  "downloads": 877,
+  "link": "https://modrinth.com/mod/fancyflares"
+ },
+ {
+  "slug": "nera_jadis",
+  "title": "Nera Jadis: Arcane Arsenal",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "0.1.0-dev",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "nera_jadis-0.1.0-dev.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21,)",
+     "minecraft": "[1.21.1,1.22)",
+     "geckolib": "[4.9.2,5)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "nera_jadis.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "what": "A fantasy combat expansion featuring powerful weapons, active abilities, custom effects, player fusion, and multiplayer-focused gameplay.",
+  "icon": "https://cdn.modrinth.com/data/zOdu7UE2/d68336ead69e6f464fcae034137221eb1ae9e5fe_96.webp",
+  "image": "https://cdn.modrinth.com/data/zOdu7UE2/images/b5f90d65dd50fab7a06ac02aa8a27616a4400d48_350.webp",
+  "loaders": [
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-08-27",
+  "followers": 7,
+  "downloads": 355,
+  "link": "https://modrinth.com/mod/nera_jadis"
+ },
+ {
+  "slug": "launchers_and_arrows",
+  "title": "Launchers and Arrows",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.2.4",
+   "fabric 1.21.1": "1.2.1"
+  },
+  "jars": [
+   {
+    "file": "launchers_and_arrows-1.2.4.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.219,)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [
+     "launchers_and_arrows.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "launchers_and_arrows-1.2.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.15.11",
+     "minecraft": "~1.21",
+     "java": ">=21",
+     "fabric-api": "*"
+    },
+    "conflicts": {},
+    "mixins": [
+     "launchers_and_arrows.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Add some bows, launchers, and arrows",
+  "icon": "https://cdn.modrinth.com/data/Dkb5jBO1/8a273d7ce537d4c85b2bd89bce9dbbdd5e8845ce.png",
+  "image": "https://cdn.modrinth.com/data/Dkb5jBO1/images/8a1800aa54270423ea4b06e082dcaeb0e1acb24c_350.webp",
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-03-15",
+  "followers": 67,
+  "downloads": 10730,
+  "link": "https://modrinth.com/mod/launchers_and_arrows"
+ },
+ {
+  "slug": "myths-of-the-sea",
+  "title": "Myths of The Sea",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "1.3.0",
+   "fabric 1.21.1": "1.3.0"
+  },
+  "jars": [
+   {
+    "file": "MOTS-NeoForge-1.21.1-1.3.0.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "21.1.215",
+     "minecraft": "[1.21.1,1.21.5)",
+     "cerbons_api": "[1.1.0,)",
+     "geckolib": "4.7.4"
+    },
+    "conflicts": {},
+    "mixins": [
+     "myths_of_the_sea.mixins.json",
+     "myths_of_the_sea-common.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "MOTS-Fabric-1.21.1-1.3.0.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.15.3",
+     "minecraft": ">=1.20.1",
+     "cerbons_api": ">=1.1.0",
+     "geckolib": ">=4.7.4"
+    },
+    "conflicts": {},
+    "mixins": [
+     "myths_of_the_sea.mixins.json",
+     "myths_of_the_sea-common.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Discover new mythological aquatic creatures, such as the Leviathan, the Kraken, the Hippocampus, and many more!",
+  "icon": "https://cdn.modrinth.com/data/WaCchT6K/88dab6a18875c3736a8e6c4c611715fd09b0d57d_96.webp",
+  "image": "https://cdn.modrinth.com/data/WaCchT6K/images/6a830c9dc996eaf1d7e692edcb03a0aefa293970_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-07-13",
+  "followers": 160,
+  "downloads": 104873,
+  "link": "https://modrinth.com/mod/myths-of-the-sea"
+ },
+ {
+  "slug": "solo-craft-reawakening",
+  "title": "Solo Craft: Reawakening",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Unofficial Manwha/Anime Solo Leveling Mod for Minecraft with gates, dungeons, weapons, classes and etc.",
+  "icon": "https://cdn.modrinth.com/data/YdsLXFph/4985c7b77b49dbb28dcfe63ed5b085caa173c498_96.webp",
+  "image": "https://cdn.modrinth.com/data/YdsLXFph/images/290323b254ff701718d65d481b83bc72bdd27935.gif",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-08-02",
+  "followers": 121,
+  "downloads": 158397,
+  "link": "https://modrinth.com/mod/solo-craft-reawakening"
+ },
+ {
+  "slug": "starwars-bb",
+  "title": "Star Wars: Blood & Beskar",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": "0.9.9",
+   "fabric 1.21.1": "0.9.9"
+  },
+  "jars": [
+   {
+    "file": "swbb-neoforge-1.21.1-0.9.9.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "minecraft": "[1.21.1, 1.22)",
+     "neoforge": "[21.1.80,)",
+     "curios": "[9.5.1+1.21.1,10.0.0)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "swbb.neoforge.mixins.json",
+     "swbb.neoforge.common.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "swbb-fabric-1.21.1-0.9.9.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.9",
+     "minecraft": "~1.21.1",
+     "java": ">=21",
+     "fabric-api": "*",
+     "trinkets": ">=3.10.0"
+    },
+    "conflicts": {},
+    "mixins": [
+     "swbb.fabric.mixins.json",
+     "swbb.fabric.client.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Star Wars blasters, lightsabers and beskar for Fabric and NeoForge.",
+  "icon": "https://cdn.modrinth.com/data/QBIRprUu/449aff4fc6037727917f21f6b90ca27e29b3111f_96.webp",
+  "image": "https://cdn.modrinth.com/data/QBIRprUu/images/88b72b125209ac3fc90cbfdd1e28873c549bcd44_350.webp",
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-23",
+  "followers": 20,
+  "downloads": 9136,
+  "link": "https://modrinth.com/mod/starwars-bb"
+ },
+ {
+  "slug": "black-gold-alliance",
+  "title": "Black Gold Alliance",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Black Gold Alliance introduces the Nether Siphon, an ancient multiblock device that mines the Nether from the Overworld \u2014 but attracts the attention of the most disciplined piglin faction, the Black Gold Alliance.",
+  "icon": "https://cdn.modrinth.com/data/Z9MlUzpG/9354fcc4f4d9f14d8b88e0e9d4b5e84282c7d2cf.png",
+  "image": "https://cdn.modrinth.com/data/Z9MlUzpG/images/f4fd03a9429340884c5a4c9a2fef4172afe493eb_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.6",
+  "updated": "2026-11-15",
+  "followers": 6,
+  "downloads": 5019,
+  "link": "https://modrinth.com/mod/black-gold-alliance"
+ },
+ {
+  "slug": "ember-and-icicle",
+  "title": "Ember And Icicle",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "An Action-RPG mod featuring epic boss fights.",
+  "icon": "https://cdn.modrinth.com/data/vjmxlW5g/87a93bf11e3dacf9c402f24d5d5817cb9584ab04_96.webp",
+  "image": "https://cdn.modrinth.com/data/vjmxlW5g/images/c8024ed5073f73197227db0f04ae3dc42495a5be_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-11-22",
+  "followers": 13,
+  "downloads": 2164,
+  "link": "https://modrinth.com/mod/ember-and-icicle"
+ },
+ {
+  "slug": "necro-animalict",
+  "title": "Necro Animalict",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Turns Minecraft animals to have it's own zombie variant",
+  "icon": "https://cdn.modrinth.com/data/4g6JWffA/5639233a443ffcd706150c346b4aca5c5ede12e6_96.webp",
+  "image": null,
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-09-19",
+  "followers": 0,
+  "downloads": 11,
+  "link": "https://modrinth.com/mod/necro-animalict"
+ },
+ {
+  "slug": "mofus-subnauticraft",
+  "title": "Mofu's subnauticraft",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "This small project plans to add all of the subnautica's leviathan in minecraft, starting with the reaper leviathan",
+  "icon": "https://cdn.modrinth.com/data/Qi8dWtRK/6efa59acf266ced88f6885702f537f3244610184_96.webp",
+  "image": "https://cdn.modrinth.com/data/Qi8dWtRK/images/b46030e6f157fd34f0940e61594e1b71df066214.png",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-09-11",
+  "followers": 40,
+  "downloads": 9455,
+  "link": "https://modrinth.com/mod/mofus-subnauticraft"
+ },
+ {
+  "slug": "project-rebirth",
+  "title": "Project: Rebirth",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Welcome to the world full of chaos, survive the fauna taken straight from the past and discover the lost world",
+  "icon": "https://cdn.modrinth.com/data/YGcaJ5bN/ec399b7f7a810dfd1de7be3c76787ebeeb86c93a_96.webp",
+  "image": "https://cdn.modrinth.com/data/YGcaJ5bN/images/1fac819ac333a537073892f47b878727af0e58ce_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-08-19",
+  "followers": 8,
+  "downloads": 2116,
+  "link": "https://modrinth.com/mod/project-rebirth"
+ },
+ {
+  "slug": "gritshell",
+  "title": "Gritshell",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Gritshell is a new mini-boss that adds some variety to the world.",
+  "icon": "https://cdn.modrinth.com/data/VEyLK3Sv/92f0728590449b6e19795427c3d1f21d8d1c627a_96.webp",
+  "image": "https://cdn.modrinth.com/data/VEyLK3Sv/images/dd7e40805ad237fc9ae3b06d0713975ecf70dae0.jpeg",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-10-10",
+  "followers": 39,
+  "downloads": 1327,
+  "link": "https://modrinth.com/mod/gritshell"
+ },
+ {
+  "slug": "cursed-fate",
+  "title": "Jujutsu Kaisen: Cursed Fate",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "This is a Jujutsu Kaisen inspired mod.",
+  "icon": "https://cdn.modrinth.com/data/qlYgxL0E/81f026120b46e9eaebe7d0aae93c39095c6fc466_96.webp",
+  "image": null,
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-04-04",
+  "followers": 150,
+  "downloads": 287519,
+  "link": "https://modrinth.com/mod/cursed-fate"
+ },
+ {
+  "slug": "inhabitants",
+  "title": "Inhabitants",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "A mob-focused mod that adds new creatures each with distinct behaviors, abilities, and interactions. All designed to fit seamlessly into vanilla gameplay.",
+  "icon": "https://cdn.modrinth.com/data/obHNwTSh/14437be4bac23037723ce062883efa18023a744b_96.webp",
+  "image": "https://cdn.modrinth.com/data/obHNwTSh/images/a28bb9b76b6cd380490f2554cb6bb34f95c1db7a_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.6",
+  "updated": "2026-11-08",
+  "followers": 59,
+  "downloads": 9531,
+  "link": "https://modrinth.com/mod/inhabitants"
+ },
+ {
+  "slug": "monster-expansion",
+  "title": "Monster Expansion",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "This adds monsters. Large ones",
+  "icon": "https://cdn.modrinth.com/data/OSlNyqiW/b6dfdf544af1f6b336a194fcb00afdeb45dd7c4c_96.webp",
+  "image": "https://cdn.modrinth.com/data/OSlNyqiW/images/5079b78ea9471b90af81f4e43576baa38b81c6bd_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.6",
+  "updated": "2026-08-07",
+  "followers": 154,
+  "downloads": 834526,
+  "link": "https://modrinth.com/mod/monster-expansion"
+ },
+ {
+  "slug": "thalasophobia",
+  "title": "Thalassophobia",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Explore the depths\u2026 but beware of terrifying sea monsters lurking beneath!",
+  "icon": "https://cdn.modrinth.com/data/ZE3bRhb9/9eeabc011d1ae3ae67d83fb9a19da33cc9179a33_96.webp",
+  "image": null,
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-05-21",
+  "followers": 24,
+  "downloads": 26390,
+  "link": "https://modrinth.com/mod/thalasophobia"
+ },
+ {
+  "slug": "parasitic-rex",
+  "title": "Parasitic Rex",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "The Parasitic Rex isn't just a Tyrannosaurus it's a T. rex that has been completely overtaken by a parasitic organism. Instead of behaving like an ordinary predator, it feels more like a living infection wearing a dinosaur's body.",
+  "icon": "https://cdn.modrinth.com/data/QNaDOdLx/5a51b033bdb1bcc983b4ff42354ec0504733e1be_96.webp",
+  "image": "https://cdn.modrinth.com/data/QNaDOdLx/images/0a7edda6b84cd60a9b7cc8ab66bef981ca65c0b7_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2026-08-01",
+  "followers": 19,
+  "downloads": 2605,
+  "link": "https://modrinth.com/mod/parasitic-rex"
+ },
+ {
+  "slug": "survival-instinct",
+  "title": "Survival Instinct",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "The best addition to your apocalyptic modpack",
+  "icon": "https://cdn.modrinth.com/data/qs326NDd/2d3d2a1d81c1b8a1b62996f0a9b379bb85bf86aa.png",
+  "image": "https://cdn.modrinth.com/data/qs326NDd/images/b42997cf7511eefc312879a79c92bb88353f0afc_350.webp",
+  "loaders": [
+   "forge"
+  ],
+  "newest_mc": "1.20.1",
+  "updated": "2025-12-23",
+  "followers": 63,
+  "downloads": 233993,
+  "link": "https://modrinth.com/mod/survival-instinct"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/animania-reborn",
+  "title": "Animania Reborn",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/animania-reborn",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/dragons-of-berk",
+  "title": "Dragons Of Berk",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/dragons-of-berk",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/yujian-craft",
+  "title": "Yujian Craft",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/yujian-craft",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/lightsaber-reforge",
+  "title": "Lightsaber Reforge",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/lightsaber-reforge",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/jcs-dungeons-adversaries",
+  "title": "Jcs Dungeons Adversaries",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/jcs-dungeons-adversaries",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/enhanced-equipment-display",
+  "title": "Enhanced Equipment Display",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/enhanced-equipment-display",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/medieval-armory-armor-classes",
+  "title": "Medieval Armory Armor Classes",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/medieval-armory-armor-classes",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/armor-series-angler",
+  "title": "Armor Series Angler",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/armor-series-angler",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/radiation-zone-reborn",
+  "title": "Radiation Zone Reborn",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/radiation-zone-reborn",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/ricks-stuff",
+  "title": "Ricks Stuff",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/ricks-stuff",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/nocubes-sea-dwellers",
+  "title": "Nocubes Sea Dwellers",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/nocubes-sea-dwellers",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/sengoku-jidai-japanese-overhaul",
+  "title": "Sengoku Jidai Japanese Overhaul",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/sengoku-jidai-japanese-overhaul",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/fossils-arisen",
+  "title": "Fossils Arisen",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/fossils-arisen",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/paleo-bugs",
+  "title": "Paleo Bugs",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/paleo-bugs",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/bosses-oddities",
+  "title": "Bosses Oddities",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/bosses-oddities",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/courier-owls",
+  "title": "Courier Owls",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/courier-owls",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/primal-era",
+  "title": "Primal Era",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/primal-era",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/thunders-tactical-arsenal-tta",
+  "title": "Thunders Tactical Arsenal Tta",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/thunders-tactical-arsenal-tta",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/conquest-of-westeros",
+  "title": "Conquest Of Westeros",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/conquest-of-westeros",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/project-regenesis",
+  "title": "Project Regenesis",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/project-regenesis",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/the-forest-horror-experience",
+  "title": "The Forest Horror Experience",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/the-forest-horror-experience",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/cryptids-n-cocktails",
+  "title": "Cryptids N Cocktails",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/cryptids-n-cocktails",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/yazzs-dungeons-the-sequel",
+  "title": "Yazzs Dungeons The Sequel",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/yazzs-dungeons-the-sequel",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/epicfight-nightfall",
+  "title": "Epicfight Nightfall",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/epicfight-nightfall",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/metus-oblita",
+  "title": "Metus Oblita",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/metus-oblita",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/fossils-and-archeology-refreshed",
+  "title": "Fossils And Archeology Refreshed",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/fossils-and-archeology-refreshed",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/ecological-replenishment-station-unofficial-fabric",
+  "title": "Ecological Replenishment Station Unofficial Fabric",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/ecological-replenishment-station-unofficial-fabric",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs",
+  "title": "Eeeabs Mobs",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/mob-expansion",
+  "title": "Mob Expansion",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/mob-expansion",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/macrorealms",
+  "title": "Macrorealms",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/macrorealms",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/way-better-leaves",
+  "title": "Way Better Leaves",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/way-better-leaves",
+  "what": ""
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/survivors-arsenal",
+  "title": "Survivors Arsenal",
+  "found_in": [
+   "https://www.youtube.com/watch?v=iJtsCn6H6FE"
+  ],
+  "notes": "CurseForge: download into manual/ when needed",
+  "builds": {},
+  "jars": [],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/survivors-arsenal",
+  "what": ""
+ }
+]
