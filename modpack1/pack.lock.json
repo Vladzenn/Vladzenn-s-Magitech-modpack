@@ -1079,6 +1079,33 @@
    "size": 1068711,
    "deps": []
   },
+  "t1VgucWo": {
+   "slug": "chunk-loaders",
+   "title": "Chunk Loaders",
+   "type": "mod",
+   "group": "building",
+   "version_id": "lVVhQRyh",
+   "version_number": "1.2.9-neoforge-mc1.21",
+   "version_type": "release",
+   "date": "2025-07-31",
+   "file": "chunkloaders-1.2.9-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/t1VgucWo/versions/lVVhQRyh/chunkloaders-1.2.9-neoforge-mc1.21.jar",
+   "sha1": "2023e5176f180e56a6769c7f5518ff3dd2c6ade6",
+   "sha512": "3cd043e66f5b8fbbf81ae690d4d76fc9f11088e3b0e1c7a3693d3dee5d089ab10e787eab80132857d0c42b67f08f5566ebc0dd37b89e64063c7d9ba1592b7cee",
+   "size": 146058,
+   "deps": [
+    {
+     "project_id": "rOUBggPv",
+     "version_id": null,
+     "type": "required"
+    },
+    {
+     "project_id": "LN9BxssP",
+     "version_id": null,
+     "type": "required"
+    }
+   ]
+  },
   "9s6osm5g": {
    "slug": "cloth-config",
    "title": "Cloth Config API",
@@ -2199,6 +2226,43 @@
     }
    ]
   },
+  "z611fdf7": {
+   "slug": "createnuclear",
+   "title": "Create Nuclear",
+   "type": "mod",
+   "group": "create_addons",
+   "version_id": "uTHdAs6t",
+   "version_number": "2.0.2",
+   "version_type": "release",
+   "date": "2026-11-22",
+   "file": "createnuclear-2.0.2-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/z611fdf7/versions/uTHdAs6t/createnuclear-2.0.2-neoforge.jar",
+   "sha1": "931b325e98245b9efa1606e44d4c797d249fcf63",
+   "sha512": "7eaea91831575cc66a87877febe8dc2cd0192b938b3a35bba42cd7a93d6790764b35efbdf6512f8843fd811a63ecbb861b42dee954cd58d8e31071d59eb2d589",
+   "size": 8551251,
+   "deps": [
+    {
+     "project_id": "fRiHVvU7",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "LNytGWDc",
+     "version_id": null,
+     "type": "required"
+    },
+    {
+     "project_id": "u6dRKJwZ",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "nfn13YXA",
+     "version_id": null,
+     "type": "optional"
+    }
+   ]
+  },
   "OsZiaDHq": {
    "slug": "creativecore",
    "title": "CreativeCore",
@@ -2337,6 +2401,22 @@
    "size": 411707,
    "deps": []
   },
+  "KhALBWoN": {
+   "slug": "dark-coffe-gui",
+   "title": "Dark Coffee GUI",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "HpbIP3hm",
+   "version_number": "2.2.3",
+   "version_type": "release",
+   "date": "2026-10-26",
+   "file": "CoffeeGUI_1.20.2-26.3_release_v2.2.3.zip",
+   "url": "https://cdn.modrinth.com/data/KhALBWoN/versions/HpbIP3hm/CoffeeGUI_1.20.2-26.3_release_v2.2.3.zip",
+   "sha1": "e7bc06f4de69fdaf969c490a2c8b0b7935719d46",
+   "sha512": "743776a34864c7f112c54de5b52a4f3981d7352a27a31ca6a167838fb0dc60cc7bcccc2ac5261e75762c3b5dea11f31fa25f0c77c0e98b6667f8de067f5499cd",
+   "size": 404978,
+   "deps": []
+  },
   "gcHIih5B": {
    "slug": "deep-aether",
    "title": "Deep Aether",
@@ -2396,15 +2476,15 @@
    "title": "Diegesis",
    "type": "mod",
    "group": "libraries (auto)",
-   "version_id": "NtPfqNAL",
-   "version_number": "1.0.0-beta.19+1.21.1-neoforge",
+   "version_id": "qdHilqgt",
+   "version_number": "1.0.0-beta.19.3+1.21.1-neoforge",
    "version_type": "beta",
-   "date": "2026-11-24",
-   "file": "diegesis-neoforge-1.21.1-1.0.0-beta.19.jar",
-   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/NtPfqNAL/diegesis-neoforge-1.21.1-1.0.0-beta.19.jar",
-   "sha1": "0045e724d90ec7f0c144891af588735532c58618",
-   "sha512": "a3ef3cd6db2caf158a2cb3140a0aa38f3886cc7ead36065976c721832113077d4815494cbffec354a24f0a74185071dbc9ca625497a4330f34831893df480afe",
-   "size": 1240625,
+   "date": "2026-11-25",
+   "file": "diegesis-neoforge-1.21.1-1.0.0-beta.19.3.jar",
+   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/qdHilqgt/diegesis-neoforge-1.21.1-1.0.0-beta.19.3.jar",
+   "sha1": "9e54660fcfe0494f5747e6e5c35f83fff4787be8",
+   "sha512": "86e9aac0849199b7221095cfa743dd444f1bbe910216aeb2dcd4fdc90ee09f0b3d4ef8065226037d323fc9f5296bcb5e0e4673fdb637bfbb53978ac076f99523",
+   "size": 1267066,
    "deps": []
   },
   "uCdwusMi": {
@@ -2491,6 +2571,22 @@
    "sha1": "e8617446b332aff51b838478b654c42f7921a9cb",
    "sha512": "b9773b6c3152babcf46735f1fc7ceeb4efd4adfc2c15df348a3da57322d317765be4c44bdccb5bbb7430665496f3af87162a1e704d4eadbf61f580091aea0f30",
    "size": 10329975,
+   "deps": []
+  },
+  "HQsBdHGd": {
+   "slug": "edf-remastered",
+   "title": "Ender Dragon Fight Remastered",
+   "type": "mod",
+   "group": "end",
+   "version_id": "5OYoqItD",
+   "version_number": "5.0.2+mod",
+   "version_type": "release",
+   "date": "2026-07-16",
+   "file": "edf-remastered-5.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/HQsBdHGd/versions/5OYoqItD/edf-remastered-5.0.2.jar",
+   "sha1": "01badac01410bca4624fed803d9c777a43162c3d",
+   "sha512": "4bb2774e373e9a6c744f9226c48a29e10a602a06a48bc739f6e703176833c75b7e35f4c5a59cf16a3c3598fed7800d782c93a19ff1be1cf628336e2fcc0e3bf4",
+   "size": 6841557,
    "deps": []
   },
   "jfvCMH0K": {
@@ -3433,6 +3529,76 @@
     }
    ]
   },
+  "UiRHWODK": {
+   "slug": "handson-furniture",
+   "title": "Hands-On Furniture",
+   "type": "mod",
+   "group": "building",
+   "version_id": "iK8C5VFU",
+   "version_number": "1.2.1+1.21.1-neoforge",
+   "version_type": "release",
+   "date": "2026-11-21",
+   "file": "handson_furniture-neoforge-1.21.1-1.2.1.jar",
+   "url": "https://cdn.modrinth.com/data/UiRHWODK/versions/iK8C5VFU/handson_furniture-neoforge-1.21.1-1.2.1.jar",
+   "sha1": "f7d96c96528933e9b9eefb2d05715240c68c2fe4",
+   "sha512": "d37793f751194e9804abba73083054ece015cb0375f914d3c7b40153291c57faebbff6d461730157acd429bca7d7fa16f2023a05fff852d0654d2e213e718008",
+   "size": 438993,
+   "deps": [
+    {
+     "project_id": "pyljrXOa",
+     "version_id": null,
+     "type": "required"
+    }
+   ]
+  },
+  "vXV0SE04": {
+   "slug": "handson-vanilla",
+   "title": "Hands-On Vanilla",
+   "type": "mod",
+   "group": "building",
+   "version_id": "Jolqu5p6",
+   "version_number": "1.2.5+1.21.1-neoforge",
+   "version_type": "release",
+   "date": "2026-11-25",
+   "file": "handson_vanilla-neoforge-1.21.1-1.2.5.jar",
+   "url": "https://cdn.modrinth.com/data/vXV0SE04/versions/Jolqu5p6/handson_vanilla-neoforge-1.21.1-1.2.5.jar",
+   "sha1": "24618ceb2ca35e914d5cc82c08038eb5d3e8b16f",
+   "sha512": "52ec60d5bb175ee7f6ca07bf1b1d957dee48d5d459f0968d48c254fbcb0a3e1a28a3791e486eed0694315af4f1cb4234b4051e8f8d47081af917da52a4ddc16f",
+   "size": 671981,
+   "deps": [
+    {
+     "project_id": "u6dRKJwZ",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "pyljrXOa",
+     "version_id": null,
+     "type": "required"
+    },
+    {
+     "project_id": "fRiHVvU7",
+     "version_id": null,
+     "type": "optional"
+    }
+   ]
+  },
+  "z1fPEL6n": {
+   "slug": "hardcore-revive-plus",
+   "title": "Hardcore Revive+ Legacy",
+   "type": "mod",
+   "group": "combat",
+   "version_id": "21T9LJSx",
+   "version_number": "1.8.6+mod",
+   "version_type": "release",
+   "date": "2025-07-28",
+   "file": "hardcore-revive-plus-1.8.6.jar",
+   "url": "https://cdn.modrinth.com/data/z1fPEL6n/versions/21T9LJSx/hardcore-revive-plus-1.8.6.jar",
+   "sha1": "f6c2fe1de83a6be9e0bae9c6e5c311d6864ab6c3",
+   "sha512": "da8c55918aeea868de27473f7db627cb1281d65a673670efbbc784ac18b749b8bd9b924f0c8beb7d8b16447b48f5e7264fc328e66684d0f3ed919cfcd757a649",
+   "size": 142296,
+   "deps": []
+  },
   "CnMFlEHI": {
    "slug": "hedges-bestiary",
    "title": "Hedge's Bestiary",
@@ -4201,6 +4367,22 @@
    "sha1": "837241e4da732733c307b7385e14d9ec8e93182f",
    "sha512": "d001d10a3c0481cfe25fb22b89b11608bf3cf1290139edd119f3f9bf8d544c369a5a0ea57293eeac3e1390b97f8ece6d2c85f84b753f54db33c4218545356a01",
    "size": 12141510,
+   "deps": []
+  },
+  "k5mtpS2g": {
+   "slug": "modded-coffee-gui",
+   "title": "Modded Coffee GUI",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "U4oPqOuj",
+   "version_number": "1.16.0",
+   "version_type": "release",
+   "date": "2026-09-10",
+   "file": "ModdedCoffeeGUI_Release_v1.16.0.zip",
+   "url": "https://cdn.modrinth.com/data/k5mtpS2g/versions/U4oPqOuj/ModdedCoffeeGUI_Release_v1.16.0.zip",
+   "sha1": "7bffd073312568dbb70f39321100a937d0d5cc93",
+   "sha512": "6bb06deef62efa84d4617cc682f3974be5ad729d07b36bd5894f75d506350443a34e0107870b2abadb6d0a923c7084b84e76feacee49d4bb9be4f6e436556e8b",
+   "size": 1946327,
    "deps": []
   },
   "QdG47OkI": {
@@ -5563,6 +5745,38 @@
      "type": "required"
     }
    ]
+  },
+  "LN9BxssP": {
+   "slug": "supermartijn642s-config-lib",
+   "title": "SuperMartijn642's Config Lib",
+   "type": "mod",
+   "group": "libraries (auto)",
+   "version_id": "qKL9jM75",
+   "version_number": "1.1.8-neoforge-mc1.21",
+   "version_type": "release",
+   "date": "2024-07-19",
+   "file": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+   "sha1": "07452242e389975e8a88b97066f4bae6a4ebe574",
+   "sha512": "768d8ca178c5e653986f5131b7aeb7fa57ce7d32c16ed399ced01b273565a2b640130c55c7092747efeff40dbb0348876b18b415f59b0d16dd2c7f32f1798ce2",
+   "size": 207514,
+   "deps": []
+  },
+  "rOUBggPv": {
+   "slug": "supermartijn642s-core-lib",
+   "title": "SuperMartijn642's Core Lib",
+   "type": "mod",
+   "group": "libraries (auto)",
+   "version_id": "Bmsxj5pY",
+   "version_number": "1.1.26b-neoforge-mc1.21",
+   "version_type": "release",
+   "date": "2026-11-18",
+   "file": "supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/Bmsxj5pY/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+   "sha1": "ae2644cd4836e17b5ce8270d111b69e3c30c6035",
+   "sha512": "58b1e2becece6a41e49b62312a452bb4b8669ba802f0036c5f724ca75a17fd511a75646bf300fc787095402a30755cbd97f4d7d29e2265bc28420a88cfc65cc4",
+   "size": 593501,
+   "deps": []
   },
   "fFEIiSDQ": {
    "slug": "supplementaries",

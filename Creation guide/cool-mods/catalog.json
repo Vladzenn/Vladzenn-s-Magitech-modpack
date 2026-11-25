@@ -5393,5 +5393,561 @@
   "jars": [],
   "link": "https://www.curseforge.com/minecraft/mc-mods/survivors-arsenal",
   "what": ""
+ },
+ {
+  "slug": "chunk-loaders",
+  "title": "Chunk Loaders",
+  "found_in": [
+   "https://modrinth.com/mod/chunk-loaders"
+  ],
+  "notes": "Candidate for keeping fixed farms running during airship trips. Random ticks support crop growth in loaded chunks. Test MineColonies citizen work and moving Sable sub-levels separately.",
+  "builds": {
+   "neoforge 1.21.1": "1.2.9-neoforge-mc1.21",
+   "fabric 1.21.1": "1.2.9-fabric-mc1.21.1"
+  },
+  "jars": [
+   {
+    "file": "chunkloaders-1.2.9-neoforge-mc1.21.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.0.78-beta,)",
+     "minecraft": "[1.21,1.21.2)",
+     "supermartijn642corelib": "[1.1.17,1.2.0)",
+     "supermartijn642configlib": "[1.1.6,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "chunkloaders.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "chunkloaders-1.2.9-fabric-mc1.21.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.14.0",
+     "fabric": ">=0.100.7",
+     "minecraft": "[1.20.2,1.20.3)",
+     "java": ">=21",
+     "supermartijn642corelib": "[1.1.17,1.2.0)",
+     "supermartijn642configlib": "[1.1.6,)",
+     "forge": "[48,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "chunkloaders.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "what": "Chunk Loaders allows you keep chunks loaded with different tiers of chunk loaders!",
+  "icon": "https://cdn.modrinth.com/data/t1VgucWo/98c8980d1520fb86238f05e6964b18105221d56a_96.webp",
+  "image": "https://cdn.modrinth.com/data/t1VgucWo/images/d2f231bea82d9345679fb3f9b5f912be0401fdb0.png",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-09-15",
+  "followers": 722,
+  "downloads": 1750152,
+  "link": "https://modrinth.com/mod/chunk-loaders"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/pathfinding-edition-for-minecolonies",
+  "title": "Pathfinding Edition for MineColonies",
+  "found_in": [
+   "https://www.curseforge.com/minecraft/mc-mods/pathfinding-edition-for-minecolonies"
+  ],
+  "notes": "Build 1.0.5-fix-7.2 calls an obsolete pickup-request constructor in MineColonies 1.1.1424 and overlaps with MCA integration mixins. Excluded from Magitech 0.1.10.",
+  "builds": {},
+  "jars": [
+   {
+    "file": "colonypathingedition-1.21.1-1.0.5-fix-7.2.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.174,)",
+     "minecraft": "[1.21.1]",
+     "minecolonies": "[1.1.1285-1.21.1-snapshot,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "colonypathingedition.mixins.json"
+    ],
+    "target": "NeoForge 1.21.1 via Curse Maven"
+   }
+  ],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/pathfinding-edition-for-minecolonies",
+  "what": "MineColonies add-on"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/colonyrank-minecolonies-addon",
+  "title": "ColonyRank",
+  "found_in": [
+   "https://www.curseforge.com/minecraft/mc-mods/colonyrank-minecolonies-addon"
+  ],
+  "notes": "Colony progression scoreboard. NeoForge 1.21.1 build 2.0.1 passed static checks with Magitech's MineColonies and Fzzy Config versions and ships in 0.1.10.",
+  "builds": {},
+  "jars": [
+   {
+    "file": "ColonyRank-1.21.1-2.0.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.219,)",
+     "minecraft": "[1.21, 1.22)",
+     "minecolonies": "[1.0,)",
+     "fzzy_config": "[0.7.6,)"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "NeoForge 1.21.1 via Curse Maven"
+   }
+  ],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/colonyrank-minecolonies-addon",
+  "what": "MineColonies add-on"
+ },
+ {
+  "slug": "3rd-life-plus",
+  "title": "3rd Life+",
+  "found_in": [
+   "https://modrinth.com/mod/3rd-life-plus"
+  ],
+  "notes": "Limited lives reference. For 1.21.1, Hardcore Revive+ Legacy 1.8.6 supports a craftable Life Jam and spectator at zero lives.",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": null
+  },
+  "jars": [],
+  "what": "Extra lives until you dies... Minecraft with three lives, and a TWIST! Introducing the Jagged Dagger, Golden Lives, Temporary Lives, the Reviver and MORE!",
+  "icon": "https://cdn.modrinth.com/data/R7306jaV/1d2f5219b38325e2f27ba3e96491280434549340_96.webp",
+  "image": "https://cdn.modrinth.com/data/R7306jaV/images/0d217c489822e3414d3352791bc31ea8400d28f5_350.webp",
+  "loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.20.6",
+  "updated": "2024-07-19",
+  "followers": 27,
+  "downloads": 31843,
+  "link": "https://modrinth.com/mod/3rd-life-plus"
+ },
+ {
+  "slug": "hardcore-revive-plus",
+  "found_in": [
+   "https://modrinth.com/datapack/hardcore-revive-plus"
+  ],
+  "notes": "Craftable Life Jams replenish lives. Magitech 0.1.11 uses the 1.21.1 Legacy 1.8.6 build and starts at its supported maximum of five lives.",
+  "builds": {
+   "neoforge 1.21.1": "1.8.6+mod",
+   "fabric 1.21.1": "1.8.6+mod"
+  },
+  "jars": [
+   {
+    "file": "hardcore-revive-plus-1.8.6.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabric-resource-loader-v0": "*"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "hardcore-revive-plus-1.8.6.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabric-resource-loader-v0": "*"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "title": "Hardcore Revive+ Legacy",
+  "what": "A highly configurable data pack that lets you revive your friends in Hardcore mode.",
+  "icon": "https://cdn.modrinth.com/data/z1fPEL6n/5ed8f24c1f5d326a7b81784146692f27de3f0e50_96.webp",
+  "image": "https://cdn.modrinth.com/data/z1fPEL6n/images/8a35eab05eb6d3511d2355d980c573bac2e9ff67.png",
+  "loaders": [
+   "datapack",
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "26.1.2",
+  "updated": "2026-04-14",
+  "followers": 72,
+  "downloads": 27328,
+  "link": "https://modrinth.com/mod/hardcore-revive-plus"
+ },
+ {
+  "slug": "createnuclear",
+  "found_in": [
+   "https://modrinth.com/mod/createnuclear/gallery"
+  ],
+  "notes": "Late-game Create power plants with fuel processing, cooling, radiation, and meltdowns.",
+  "builds": {
+   "neoforge 1.21.1": "2.0.2",
+   "fabric 1.21.1": null
+  },
+  "jars": [
+   {
+    "file": "createnuclear-2.0.2-neoforge.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21,)",
+     "minecraft": "[1.21.1]",
+     "create": "[6.0.8,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "createnuclear.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   }
+  ],
+  "title": "Create Nuclear",
+  "what": "A Create addon that adds nuclear reactors to Create, along with all the dangers associated with radiation!",
+  "icon": "https://cdn.modrinth.com/data/z611fdf7/100fd84c2390fd4bde548e30b9624ee1fa32c018_96.webp",
+  "image": "https://cdn.modrinth.com/data/z611fdf7/images/3788aa3a3a6eba8373ae1e94c03240769f3b5914_350.webp",
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-22",
+  "followers": 411,
+  "downloads": 1175176,
+  "link": "https://modrinth.com/mod/createnuclear"
+ },
+ {
+  "slug": "true-ending",
+  "found_in": [
+   "https://modrinth.com/datapack/true-ending/gallery"
+  ],
+  "notes": "Cinematic Ender Dragon fight with dives, a laser, and an airborne finale. The 1.21.1 release has a datapack build; YUNG's Better End Island documents tower and pillar pathing conflicts.",
+  "builds": {
+   "neoforge 1.21.1": null,
+   "fabric 1.21.1": "1.1.2d"
+  },
+  "jars": [
+   {
+    "file": "true-ending-v1.1.2d.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabric-resource-loader-v0": "*"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "fabric 1.21.1"
+   },
+   {
+    "file": "true-ending-v1.1.2d.zip",
+    "loader_meta": null,
+    "depends": {},
+    "conflicts": {},
+    "mixins": [],
+    "target": "datapack 1.21.1"
+   }
+  ],
+  "title": "True Ending - Ender Dragon Overhaul",
+  "what": "An Ender Dragon overhaul with progressing difficulty, new attacks, and elegant particle animation.",
+  "icon": "https://cdn.modrinth.com/data/MCnBYP0b/7c5a3e36e2509d4de48eabd29824d53ef4fb3158_96.webp",
+  "image": "https://cdn.modrinth.com/data/MCnBYP0b/images/ea3a32fdb577f54a944e050302006098ec5b14a4_350.webp",
+  "loaders": [
+   "datapack",
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "26.1.2",
+  "updated": "2025-10-19",
+  "followers": 1945,
+  "downloads": 6652051,
+  "link": "https://modrinth.com/mod/true-ending"
+ },
+ {
+  "slug": "edf-remastered",
+  "found_in": [
+   "https://modrinth.com/datapack/edf-remastered"
+  ],
+  "notes": "Two-phase Ender Dragon fight. The author recommends YUNG's Better End Island and End Remastered. Magitech 0.1.14 uses its native 1.21.1 NeoForge release, 5.0.2.",
+  "builds": {
+   "neoforge 1.21.1": "5.0.2+mod",
+   "fabric 1.21.1": "5.0.2+mod"
+  },
+  "jars": [
+   {
+    "file": "edf-remastered-5.0.2.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabric-resource-loader-v0": "*"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "edf-remastered-5.0.2.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabric-resource-loader-v0": "*"
+    },
+    "conflicts": {},
+    "mixins": [],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "title": "Ender Dragon Fight Remastered",
+  "what": "A difficulty increase of Minecraft's final boss, with a focus on a somewhat Vanilla feel.",
+  "icon": "https://cdn.modrinth.com/data/HQsBdHGd/285b59efcf0b9cba252b31b6a800afe5cb5113cc_96.webp",
+  "image": "https://cdn.modrinth.com/data/HQsBdHGd/images/1c3949002d588509661d3a36803530fcc2f0fb32_350.webp",
+  "loaders": [
+   "datapack",
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "newest_mc": "26.2-snapshot-8",
+  "updated": "2026-07-16",
+  "followers": 1136,
+  "downloads": 3117639,
+  "link": "https://modrinth.com/mod/edf-remastered"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
+  "title": "MrCrayfish's Furniture Mod: Refurbished",
+  "what": "Functional furniture, appliances, cabinets, and storage.",
+  "found_in": [
+   "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture"
+  ],
+  "notes": "NeoForge 1.21.1 build 1.0.22 uses Framework 0.13.10 or later. Hands-On Furniture adds direct interactions.",
+  "builds": {},
+  "jars": [
+   {
+    "file": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1,)",
+     "minecraft": "[1.21.1,)",
+     "framework": "[0.13.10,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "refurbished_furniture.common.mixins.json"
+    ],
+    "target": "manual"
+   }
+  ],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture"
+ },
+ {
+  "slug": "handson-furniture",
+  "found_in": [
+   "https://www.curseforge.com/minecraft/mc-mods/hands-on-furniture"
+  ],
+  "notes": "Adds in-world interactions to Refurbished Furniture appliances and storage. Requires Diegesis and Refurbished Furniture.",
+  "builds": {
+   "neoforge 1.21.1": "1.2.1+1.21.1-neoforge",
+   "fabric 1.21.1": "1.2.1+1.21.1-fabric"
+  },
+  "jars": [
+   {
+    "file": "handson_furniture-neoforge-1.21.1-1.2.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.253,)",
+     "minecraft": "[1.21.1]",
+     "diegesis": "[1.0.0-beta.15,)",
+     "refurbished_furniture": "[1.0.22,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "handson_furniture.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "handson_furniture-fabric-1.21.1-1.2.1.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.1",
+     "fabric-api": ">=0.102.0",
+     "minecraft": "1.21.1",
+     "java": ">=21",
+     "diegesis": ">=1.0.0-beta.15",
+     "refurbished_furniture": ">=1.0.22"
+    },
+    "conflicts": {},
+    "mixins": [
+     "handson_furniture.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "title": "Hands-On Furniture",
+  "what": "Open MrCrayfish's furniture with your hands: put things on its shelves anywhere, turned and sized as you like.",
+  "icon": "https://cdn.modrinth.com/data/UiRHWODK/becee503f5ae3d318235588aee64519b22c4f9af_96.webp",
+  "image": null,
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "1.21.1",
+  "updated": "2026-11-21",
+  "followers": 1,
+  "downloads": 161,
+  "link": "https://modrinth.com/mod/handson-furniture"
+ },
+ {
+  "slug": "handson-vanilla",
+  "found_in": [
+   "https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla"
+  ],
+  "notes": "Adds direct interactions to vanilla workstations. NeoForge 1.21.1 build 1.2.5 needs Diegesis beta.19.1 or later.",
+  "builds": {
+   "neoforge 1.21.1": "1.2.5+1.21.1-neoforge",
+   "fabric 1.21.1": "1.2.5+1.21.1-fabric"
+  },
+  "jars": [
+   {
+    "file": "handson_vanilla-neoforge-1.21.1-1.2.5.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.253,)",
+     "minecraft": "[1.21.1]",
+     "diegesis": "[1.0.0-beta.19.1,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "handson_vanilla.mixins.json",
+     "handson_vanilla.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "handson_vanilla-fabric-1.21.1-1.2.5.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.1",
+     "fabric-api": ">=0.102.0",
+     "minecraft": "1.21.1",
+     "java": ">=21",
+     "diegesis": ">=1.0.0-beta.19.1"
+    },
+    "conflicts": {},
+    "mixins": [
+     "handson_vanilla.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "title": "Hands-On Vanilla",
+  "what": "Craft and smelt with your own hands, right on the crafting table and the furnace. Client-side: works on any server.",
+  "icon": "https://cdn.modrinth.com/data/vXV0SE04/9632e39b3ebcf8dafa8b6d88e18faab6da34a9b8_96.webp",
+  "image": null,
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-11-25",
+  "followers": 5,
+  "downloads": 289,
+  "link": "https://modrinth.com/mod/handson-vanilla"
+ },
+ {
+  "slug": "handson-delight",
+  "found_in": [
+   "https://www.curseforge.com/minecraft/mc-mods/hands-on-delight"
+  ],
+  "notes": "Adds in-world cooking to Farmer's Delight. Magitech already ships build 1.7.1 for NeoForge 1.21.1.",
+  "builds": {
+   "neoforge 1.21.1": "1.7.2+1.21.1-neoforge",
+   "fabric 1.21.1": "1.7.2+1.21.1-fabric"
+  },
+  "jars": [
+   {
+    "file": "handson_delight-neoforge-1.21.1-1.7.2.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.253,)",
+     "minecraft": "[1.21.1]",
+     "farmersdelight": "[1.3.4,)",
+     "diegesis": "[1.0.0-beta.16,)"
+    },
+    "conflicts": {},
+    "mixins": [
+     "handson_delight.mixins.json",
+     "handson_delight.neoforge.mixins.json"
+    ],
+    "target": "neoforge 1.21.1"
+   },
+   {
+    "file": "handson_delight-fabric-1.21.1-1.7.2.jar",
+    "loader_meta": "fabric",
+    "depends": {
+     "fabricloader": ">=0.16.1",
+     "fabric-api": ">=0.116.2",
+     "minecraft": "1.21.1",
+     "java": ">=21",
+     "farmersdelight": ">=1.21.1-3.3.6",
+     "diegesis": ">=1.0.0-beta.16"
+    },
+    "conflicts": {},
+    "mixins": [
+     "handson_delight.mixins.json"
+    ],
+    "target": "fabric 1.21.1"
+   }
+  ],
+  "title": "Hands-On Delight",
+  "what": "Cook in Farmer's Delight with your hands: its menus become interactive in-world stations.",
+  "icon": "https://cdn.modrinth.com/data/akw8BJFr/1cab907e2f90ea1f73c9202a6afdf7295d198bde_96.webp",
+  "image": null,
+  "loaders": [
+   "fabric",
+   "forge",
+   "neoforge"
+  ],
+  "newest_mc": "26.3",
+  "updated": "2026-11-25",
+  "followers": 118,
+  "downloads": 54597,
+  "link": "https://modrinth.com/mod/handson-delight"
+ },
+ {
+  "url": "https://www.curseforge.com/minecraft/mc-mods/neon-glowsticks",
+  "title": "Neon Glowsticks",
+  "what": "Throwable glowsticks that light up nearby terrain in color.",
+  "found_in": [
+   "https://www.curseforge.com/minecraft/mc-mods/neon-glowsticks"
+  ],
+  "notes": "NeoForge 1.21.1 build 1.2.1 supports Sodium's renderer.",
+  "builds": {},
+  "jars": [
+   {
+    "file": "neon_glowsticks-neoforge-1.21.1-1.2.1.jar",
+    "loader_meta": "neoforge",
+    "depends": {
+     "neoforge": "[21.1.253,)",
+     "minecraft": "[1.21.1]"
+    },
+    "conflicts": {},
+    "mixins": [
+     "neon_glowsticks.mixins.json",
+     "neon_glowsticks.sodium.mixins.json"
+    ],
+    "target": "manual"
+   }
+  ],
+  "link": "https://www.curseforge.com/minecraft/mc-mods/neon-glowsticks"
  }
 ]

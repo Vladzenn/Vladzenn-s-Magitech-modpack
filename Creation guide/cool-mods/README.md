@@ -1,6 +1,6 @@
 # Cool mods Vlad found
 
-Generated 2026-11-24 by `tools/coolmods.py` from `coolmods.toml` (edit that, then re-run). Jars are in `jars/`; CurseForge/Patreon downloads go in `manual/`.
+Generated 2026-11-25 by `tools/coolmods.py` from `coolmods.toml` (edit that, then re-run). Jars are in `jars/`; CurseForge/Patreon downloads go in `manual/`.
 
 | Mod | What it does | neoforge 1.21.1 | fabric 1.21.1 | Newest MC | Updated | Followers | Found in |
 |---|---|---|---|---|---|---|---|
@@ -181,6 +181,19 @@ Generated 2026-11-24 by `tools/coolmods.py` from `coolmods.toml` (edit that, the
 | [Macrorealms](https://www.curseforge.com/minecraft/mc-mods/macrorealms) |  | manual | manual |  |  |  | [1](https://www.youtube.com/watch?v=iJtsCn6H6FE) |
 | [Way Better Leaves](https://www.curseforge.com/minecraft/mc-mods/way-better-leaves) |  | manual | manual |  |  |  | [1](https://www.youtube.com/watch?v=iJtsCn6H6FE) |
 | [Survivors Arsenal](https://www.curseforge.com/minecraft/mc-mods/survivors-arsenal) |  | manual | manual |  |  |  | [1](https://www.youtube.com/watch?v=iJtsCn6H6FE) |
+| [Chunk Loaders](https://modrinth.com/mod/chunk-loaders) | Chunk Loaders allows you keep chunks loaded with different tiers of chunk loaders! | 1.2.9-neoforge-mc1.21 | 1.2.9-fabric-mc1.21.1 | 26.3 | 2026-09-15 | 722 | [1](https://modrinth.com/mod/chunk-loaders) |
+| [Pathfinding Edition for MineColonies](https://www.curseforge.com/minecraft/mc-mods/pathfinding-edition-for-minecolonies) | MineColonies add-on | manual | manual |  |  |  | [1](https://www.curseforge.com/minecraft/mc-mods/pathfinding-edition-for-minecolonies) |
+| [ColonyRank](https://www.curseforge.com/minecraft/mc-mods/colonyrank-minecolonies-addon) | MineColonies add-on | manual | manual |  |  |  | [1](https://www.curseforge.com/minecraft/mc-mods/colonyrank-minecolonies-addon) |
+| [3rd Life+](https://modrinth.com/mod/3rd-life-plus) | Extra lives until you dies... Minecraft with three lives, and a TWIST! Introducing the Jagged Dagger, Golden Lives, Temporary Lives, the Rev | — | — | 1.20.6 | 2024-07-19 | 27 | [1](https://modrinth.com/mod/3rd-life-plus) |
+| [Hardcore Revive+ Legacy](https://modrinth.com/mod/hardcore-revive-plus) | A highly configurable data pack that lets you revive your friends in Hardcore mode. | 1.8.6+mod | 1.8.6+mod | 26.1.2 | 2026-04-14 | 72 | [1](https://modrinth.com/datapack/hardcore-revive-plus) |
+| [Create Nuclear](https://modrinth.com/mod/createnuclear) | A Create addon that adds nuclear reactors to Create, along with all the dangers associated with radiation! | 2.0.2 | — | 1.21.1 | 2026-11-22 | 411 | [1](https://modrinth.com/mod/createnuclear/gallery) |
+| [True Ending - Ender Dragon Overhaul](https://modrinth.com/mod/true-ending) | An Ender Dragon overhaul with progressing difficulty, new attacks, and elegant particle animation. | — | 1.1.2d | 26.1.2 | 2025-10-19 | 1945 | [1](https://modrinth.com/datapack/true-ending/gallery) |
+| [Ender Dragon Fight Remastered](https://modrinth.com/mod/edf-remastered) | A difficulty increase of Minecraft's final boss, with a focus on a somewhat Vanilla feel. | 5.0.2+mod | 5.0.2+mod | 26.2-snapshot-8 | 2026-07-16 | 1136 | [1](https://modrinth.com/datapack/edf-remastered) |
+| [MrCrayfish's Furniture Mod: Refurbished](https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture) | Functional furniture, appliances, cabinets, and storage. | manual | manual |  |  |  | [1](https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture) |
+| [Hands-On Furniture](https://modrinth.com/mod/handson-furniture) | Open MrCrayfish's furniture with your hands: put things on its shelves anywhere, turned and sized as you like. | 1.2.1+1.21.1-neoforge | 1.2.1+1.21.1-fabric | 1.21.1 | 2026-11-21 | 1 | [1](https://www.curseforge.com/minecraft/mc-mods/hands-on-furniture) |
+| [Hands-On Vanilla](https://modrinth.com/mod/handson-vanilla) | Craft and smelt with your own hands, right on the crafting table and the furnace. Client-side: works on any server. | 1.2.5+1.21.1-neoforge | 1.2.5+1.21.1-fabric | 26.3 | 2026-11-25 | 5 | [1](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla) |
+| [Hands-On Delight](https://modrinth.com/mod/handson-delight) | Cook in Farmer's Delight with your hands: its menus become interactive in-world stations. | 1.7.2+1.21.1-neoforge | 1.7.2+1.21.1-fabric | 26.3 | 2026-11-25 | 118 | [1](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight) |
+| [Neon Glowsticks](https://www.curseforge.com/minecraft/mc-mods/neon-glowsticks) | Throwable glowsticks that light up nearby terrain in color. | manual | manual |  |  |  | [1](https://www.curseforge.com/minecraft/mc-mods/neon-glowsticks) |
 
 ## Details
 
@@ -1229,3 +1242,105 @@ Generated 2026-11-24 by `tools/coolmods.py` from `coolmods.toml` (edit that, the
 
 **Notes:** CurseForge: download into manual/ when needed
 
+
+### Chunk Loaders
+
+![Chunk Loaders](https://cdn.modrinth.com/data/t1VgucWo/images/d2f231bea82d9345679fb3f9b5f912be0401fdb0.png)
+
+**Notes:** Candidate for keeping fixed farms running during airship trips. Random ticks support crop growth in loaded chunks. Test MineColonies citizen work and moving Sable sub-levels separately.
+
+- `chunkloaders-1.2.9-neoforge-mc1.21.jar` (neoforge 1.21.1): needs supermartijn642corelib [1.1.17,1.2.0), supermartijn642configlib [1.1.6,); conflicts none; 1 mixin configs
+- `chunkloaders-1.2.9-fabric-mc1.21.1.jar` (fabric 1.21.1): needs fabric >=0.100.7, supermartijn642corelib [1.1.17,1.2.0), supermartijn642configlib [1.1.6,); conflicts none; 1 mixin configs
+
+### Pathfinding Edition for MineColonies
+
+**Notes:** Build 1.0.5-fix-7.2 calls an obsolete pickup-request constructor in MineColonies 1.1.1424 and overlaps with MCA integration mixins. Excluded from Magitech 0.1.10.
+
+- `colonypathingedition-1.21.1-1.0.5-fix-7.2.jar` (NeoForge 1.21.1 via Curse Maven): needs minecolonies [1.1.1285-1.21.1-snapshot,); conflicts none; 1 mixin configs
+
+### ColonyRank
+
+**Notes:** Colony progression scoreboard. NeoForge 1.21.1 build 2.0.1 passed static checks with Magitech's MineColonies and Fzzy Config versions and ships in 0.1.10.
+
+- `ColonyRank-1.21.1-2.0.1.jar` (NeoForge 1.21.1 via Curse Maven): needs minecolonies [1.0,), fzzy_config [0.7.6,); conflicts none; 0 mixin configs
+
+### 3rd Life+
+
+![3rd Life+](https://cdn.modrinth.com/data/R7306jaV/images/0d217c489822e3414d3352791bc31ea8400d28f5_350.webp)
+
+**Notes:** Limited lives reference. For 1.21.1, Hardcore Revive+ Legacy 1.8.6 supports a craftable Life Jam and spectator at zero lives.
+
+
+### Hardcore Revive+ Legacy
+
+![Hardcore Revive+ Legacy](https://cdn.modrinth.com/data/z1fPEL6n/images/8a35eab05eb6d3511d2355d980c573bac2e9ff67.png)
+
+**Notes:** Craftable Life Jams replenish lives. Magitech 0.1.11 uses the 1.21.1 Legacy 1.8.6 build and starts at its supported maximum of five lives.
+
+- `hardcore-revive-plus-1.8.6.jar` (neoforge 1.21.1): needs fabric-resource-loader-v0 *; conflicts none; 0 mixin configs
+- `hardcore-revive-plus-1.8.6.jar` (fabric 1.21.1): needs fabric-resource-loader-v0 *; conflicts none; 0 mixin configs
+
+### Create Nuclear
+
+![Create Nuclear](https://cdn.modrinth.com/data/z611fdf7/images/3788aa3a3a6eba8373ae1e94c03240769f3b5914_350.webp)
+
+**Notes:** Late-game Create power plants with fuel processing, cooling, radiation, and meltdowns.
+
+- `createnuclear-2.0.2-neoforge.jar` (neoforge 1.21.1): needs create [6.0.8,); conflicts none; 1 mixin configs
+
+### True Ending - Ender Dragon Overhaul
+
+![True Ending - Ender Dragon Overhaul](https://cdn.modrinth.com/data/MCnBYP0b/images/ea3a32fdb577f54a944e050302006098ec5b14a4_350.webp)
+
+**Notes:** Cinematic Ender Dragon fight with dives, a laser, and an airborne finale. The 1.21.1 release has a datapack build; YUNG's Better End Island documents tower and pillar pathing conflicts.
+
+- `true-ending-v1.1.2d.jar` (fabric 1.21.1): needs fabric-resource-loader-v0 *; conflicts none; 0 mixin configs
+- `true-ending-v1.1.2d.zip` (datapack 1.21.1): needs none; conflicts none; 0 mixin configs
+
+### Ender Dragon Fight Remastered
+
+![Ender Dragon Fight Remastered](https://cdn.modrinth.com/data/HQsBdHGd/images/1c3949002d588509661d3a36803530fcc2f0fb32_350.webp)
+
+**Notes:** Two-phase Ender Dragon fight. The author recommends YUNG's Better End Island and End Remastered. Magitech 0.1.14 uses its native 1.21.1 NeoForge release, 5.0.2.
+
+- `edf-remastered-5.0.2.jar` (neoforge 1.21.1): needs fabric-resource-loader-v0 *; conflicts none; 0 mixin configs
+- `edf-remastered-5.0.2.jar` (fabric 1.21.1): needs fabric-resource-loader-v0 *; conflicts none; 0 mixin configs
+
+### MrCrayfish's Furniture Mod: Refurbished
+
+**Notes:** NeoForge 1.21.1 build 1.0.22 uses Framework 0.13.10 or later. Hands-On Furniture adds direct interactions.
+
+- `refurbished_furniture-neoforge-1.21.1-1.0.22.jar` (manual): needs framework [0.13.10,); conflicts none; 1 mixin configs
+
+### Hands-On Furniture
+
+![Hands-On Furniture](https://cdn.modrinth.com/data/UiRHWODK/becee503f5ae3d318235588aee64519b22c4f9af_96.webp)
+
+**Notes:** Adds in-world interactions to Refurbished Furniture appliances and storage. Requires Diegesis and Refurbished Furniture.
+
+- `handson_furniture-neoforge-1.21.1-1.2.1.jar` (neoforge 1.21.1): needs diegesis [1.0.0-beta.15,), refurbished_furniture [1.0.22,); conflicts none; 1 mixin configs
+- `handson_furniture-fabric-1.21.1-1.2.1.jar` (fabric 1.21.1): needs fabric-api >=0.102.0, diegesis >=1.0.0-beta.15, refurbished_furniture >=1.0.22; conflicts none; 1 mixin configs
+
+### Hands-On Vanilla
+
+![Hands-On Vanilla](https://cdn.modrinth.com/data/vXV0SE04/9632e39b3ebcf8dafa8b6d88e18faab6da34a9b8_96.webp)
+
+**Notes:** Adds direct interactions to vanilla workstations. NeoForge 1.21.1 build 1.2.5 needs Diegesis beta.19.1 or later.
+
+- `handson_vanilla-neoforge-1.21.1-1.2.5.jar` (neoforge 1.21.1): needs diegesis [1.0.0-beta.19.1,); conflicts none; 2 mixin configs
+- `handson_vanilla-fabric-1.21.1-1.2.5.jar` (fabric 1.21.1): needs fabric-api >=0.102.0, diegesis >=1.0.0-beta.19.1; conflicts none; 1 mixin configs
+
+### Hands-On Delight
+
+![Hands-On Delight](https://cdn.modrinth.com/data/akw8BJFr/1cab907e2f90ea1f73c9202a6afdf7295d198bde_96.webp)
+
+**Notes:** Adds in-world cooking to Farmer's Delight. Magitech already ships build 1.7.1 for NeoForge 1.21.1.
+
+- `handson_delight-neoforge-1.21.1-1.7.2.jar` (neoforge 1.21.1): needs farmersdelight [1.3.4,), diegesis [1.0.0-beta.16,); conflicts none; 2 mixin configs
+- `handson_delight-fabric-1.21.1-1.7.2.jar` (fabric 1.21.1): needs fabric-api >=0.116.2, farmersdelight >=1.21.1-3.3.6, diegesis >=1.0.0-beta.16; conflicts none; 1 mixin configs
+
+### Neon Glowsticks
+
+**Notes:** NeoForge 1.21.1 build 1.2.1 supports Sodium's renderer.
+
+- `neon_glowsticks-neoforge-1.21.1-1.2.1.jar` (manual): needs none; conflicts none; 2 mixin configs

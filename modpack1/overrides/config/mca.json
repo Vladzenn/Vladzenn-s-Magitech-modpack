@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "launchIntoDestiny": false,
+  "allowDestinyCommandOnce": false,
+  "allowDestinyCommandMoreThanOnce": false,
+  "enableVillagerPlayerModel": false,
+  "forceVillagerPlayerModel": false,
+  "allowLimitedPlayerEditor": false,
+  "allowFullPlayerEditor": false
+}

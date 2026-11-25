@@ -1,5 +1,5 @@
 name = "Modpack 1"
-version = "0.1.9"
+version = "0.1.16"
 summary = "A colony builder with magitech and a lot of exploration"
 minecraft = "1.21.1"
 loader = "neoforge"              # Phase 1: Create, Aeronautics and Ars are NeoForge-only on 1.21.1; MineColonies is NeoForge/Forge (brief.md)
@@ -13,6 +13,14 @@ geckolib = "4.9.4"               # The Sift's listing points at 4.6.6 (its jar a
 malfu-combat-animation = "6kKftwaA"  # 3.0. The 3.1 jar's mod version "3.1-1.21.1+" isn't a valid Java module version, so
                                      # NeoForge dies before the main menu. 3.1 only added a Simply Swords halberd fix (boot test 2, 2026-11-25)
 flashback = "88TH0buq"          # 0.39.7 for 1.21.1, the version targeted by Flashback NeoForge Fixed
+hardcore-revive-plus = "21T9LJSx" # Legacy 1.8.6 backport for Minecraft 1.21.1
+createnuclear = "uTHdAs6t"       # 2.0.2 on NeoForge, requires Create 6.0.8+
+edf-remastered = "5OYoqItD"      # 5.0.2 + mod for NeoForge 1.21.1
+dark-coffe-gui = "HpbIP3hm"      # Dark Coffee GUI 2.2.3
+modded-coffee-gui = "U4oPqOuj"  # Modded Coffee GUI 1.16.0
+handson-furniture = "iK8C5VFU"  # Hands-On Furniture 1.2.1 for NeoForge 1.21.1
+handson-vanilla = "Jolqu5p6"    # Hands-On Vanilla 1.2.5 for NeoForge 1.21.1
+diegesis-api = "qdHilqgt"      # 1.0.0-beta.19.3 satisfies Hands-On Vanilla's beta.19.1 minimum
 
 [ignore_deps.neoforge]
 flashback = ["fabric-api"]      # Connector pulls in Forgified Fabric API, which supplies the same mod ID
@@ -21,6 +29,14 @@ flashback = ["fabric-api"]      # Connector pulls in Forgified Fabric API, which
 # CurseForge-only jars go in overrides/mods/ by hand (the builder can't fetch or check them):
 #   MineColonies, Structurize, BlockUI, Domum Ornamentum, MultiPiston, StyleColonies,
 #   MCA x MineColonies Integration (colonists get MCA's human models, genetics and dialogue; needs MCA 7.7.36+),
+#   ColonyRank 2.0.1 (colony progression scoreboard, requires MineColonies and Fzzy Config):
+#   https://www.curseforge.com/minecraft/mc-mods/colonyrank-minecolonies-addon/files/8880885
+#   Refurbished Furniture 1.0.22 (functional furniture for colony homes, required by Hands-On Furniture):
+#   https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture/files/7473565
+#   Framework 0.13.11 (library required by Refurbished Furniture):
+#   https://www.curseforge.com/minecraft/mc-mods/framework/files/7530361
+#   Neon Glowsticks 1.2.1 (throwable colored light for exploration and recording):
+#   https://www.curseforge.com/minecraft/mc-mods/neon-glowsticks/files/9158495
 #   Ars Elemental 0.7.9.2 (the main Ars addon: four elemental schools, elemental foci and armor; CurseForge only),
 #   (optional) MineColonies Tweaks, MineColonies Compatibility, Create: MineColonies Link,
 #   (last, experimental) Immersive Portals CE, (optional) Create: AeroPortals
@@ -102,6 +118,7 @@ yungs-better-nether-fortresses = "Redesigned Nether fortresses (Create Plus uses
 [end]                            # owner's pick 2026-11-24
 nullscape = "Vast, bleak End terrain up to 384 blocks tall: an airship frontier (Stardust Labs)"
 yungs-better-end-island = "Redesigned main End island and dragon arena"
+edf-remastered = "Two-phase Ender Dragon fight with a miniboss and music. The author recommends YUNG's arena and End Remastered."
 mes-moogs-end-structures = "Vanilla-style structures across the outer End"
 
 [structures]
@@ -127,6 +144,7 @@ better-combat = "Weapon swing animations and combos"
 emf-compat-better-combat = "Better Combat works with EMF player models (Fresh Moves in the starter)"
 combat-roll = "Dodge roll"
 malfu-combat-animation = "New default Better Combat animations"
+hardcore-revive-plus = "Five starting lives, craftable Life Jams, and Spectator at zero lives"
 
 [animations]
 # Fresh Food left out: it pulls in Sinytra Connector (2026-11-24 check)
@@ -168,11 +186,14 @@ connector = "Loads the Fabric build of Flashback on NeoForge"
 flashback-neoforge-fixed = "Preserves Create contraptions and Aeronautics airships in Flashback replays"
 
 [building]
+chunk-loaders = "Keep selected farm and Create machinery chunks ticking while you explore"
 supplementaries = "Vanilla+ blocks and items: jars, signposts, weather vanes (colony decor)"
 amendments = "Vanilla block tweaks by the Supplementaries author (Create Plus)"
 supplementaries-squared = "Extra Supplementaries content (owner's cool-mods list)"
 emf-compat-supplementaries = "Supplementaries poses with EMF player models"
 handcrafted = "Furniture for colony and MCA homes"
+handson-furniture = "Open and stock Refurbished Furniture appliances and storage directly in-world"
+handson-vanilla = "Use vanilla crafting tables, furnaces and other workstations directly in-world"
 forgematica = "Litematica's NeoForge port (owner's request): schematic previews, placement guides, area tools. createmod.com .nbt files also work with Create's own Schematicannon"
 
 [create_addons]
@@ -180,6 +201,7 @@ forgematica = "Litematica's NeoForge port (owner's request): schematic previews,
 bellsandwhistles = "Train decoration (pairs with Steam 'n' Rails)"
 create-bits-n-bobs = "Extra Create decoration and tech blocks (Create Plus)"
 create-enchantment-industry = "Liquid XP and automated enchanting (Create Plus); feeds Waystones costs and XP Tome"
+createnuclear = "Late-game rotational power plants that can process uranium from Alex's Caves"
 copycats = "Copycat blocks for detailed Create builds"
 copycats-plus-aeronautics-weight = "Sensible airship mass for copycat blocks"
 create-pattern-schematics = "Repeat-pattern schematics: helps big colony builds (Create Plus)"
@@ -217,7 +239,13 @@ kubejs = "Recipe and progression tweaks in Phase 6"
 [options_txt]                    # first-launch defaults on top of the starter's
 darkMojangStudiosBackground = true   # black instead of red Mojang loading screen, to match the branded loading art
 simulationDistance = 10            # Create: Hostile Skies requires 10 chunks
+maxFps = 60
+guiScale = 3
 renderClouds = '"true"'             # Fancy clouds, used by Better Clouds
+"key_iris.keybind.reload" = "key.keyboard.unknown"
+"key_zume.zoom" = "key.keyboard.c"
+"key_chunkloaders.keys.open_screen" = "key.keyboard.z"
+"key_gui.xaero_enlarge_map" = "key.keyboard.unknown"
 
 [branding]                       # owner asked for a proper menu, 2026-11-25. Art: branding/CODEX_PROMPT.md -> branding/art/
 fancymenu = "Custom title screen, window title and icon for Vladzenn's Magitech (Cobbleverse uses it)"
@@ -291,6 +319,8 @@ item-borders = "Rarity-coloured item borders"
 
 [resourcepacks]                  # appended after the starter's totem + Fresh Moves, highest priority first
 # visual-effects-plus left out: it redoes fog, sky, clouds and weather particles (Atmospherics, Better Clouds, Particle Rain already do)
+modded-coffee-gui = "Dark Coffee styling for Create, EMI, JEI, and other modded screens"
+dark-coffe-gui = "Warm brown inventories, menus, and HUD. The title screen uses the pack's FancyMenu branding."
 fresh-animations-details = "Fresh Animations add-on: extra details (Fresh & Smooth)"
 fresh-animations-objects = "Fresh Animations add-on: animated objects (Fresh & Smooth, Create Plus)"
 fresh-animations-emissive = "Fresh Animations add-on: glowing eyes and parts"
