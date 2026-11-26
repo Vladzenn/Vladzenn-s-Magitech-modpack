@@ -247,7 +247,7 @@ Bump `version` in pack.toml and rebuild. The `.mrpack` lands in `<pack>/exports/
 9. **Vanilla Backport major versions** ("Age of Mayhem" rework) can break VB addons. Pin VB in packs that use them.
 
 **Low: not supported yet**
-10. No server-pack export (friends server), no datapack entries (would need a global-datapack mod), and no automatic loader version or pack_format for 26.x (set `loader_version` by hand).
+10. No server-pack export (friends server), and no automatic loader version or pack_format for 26.x (set `loader_version` by hand). ✅ Datapacks are supported since 2026-11-26: a `[datapacks]` section takes Modrinth's datapack file (and its datapack dependencies) and installs it in `moonlight-global-datapacks/`, which Moonlight Lib loads into every world. Use it when a mod's "NeoForge" build is really a Fabric jar but a datapack version exists (Spawn Animations).
 11. Fresh Moves "With Animated Eyes" shows black eyes on skins without eye pixels. Pin the No-Eyes build if that happens.
 12. Ctrl = sneak: mods that use the sneak *keybind* follow the swap, but mods that hard-code Shift (some tooltips, shift-click) don't. That's expected.
 
@@ -283,6 +283,9 @@ sophisticated-backpacks = "Backpacks"
 
 [resourcepacks]                  # highest priority first; "file:" = a local pack from Creation guide/assets/resourcepacks
 "file:Some-Local-Pack.zip" = "why"
+
+[datapacks]                      # Modrinth datapack files -> moonlight-global-datapacks/ (needs Moonlight Lib)
+# spawn-animations = "why"
 
 [pins]                           # freeze a mod at a version number or version id
 # cobblemon = "1.8.4NF"

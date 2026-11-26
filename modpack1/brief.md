@@ -95,7 +95,8 @@ One entry per decision point: the job, the options compared, the owner's pick an
 
 | Date | Job | Options | Pick | Reason |
 |---|---|---|---|---|
-| 2026-11-24 | Terrain + biomes | Larion + WWOO · Tectonic + Terralith · Lithosphere + Nature's Spirit (see `research-worldgen.md`) | pending | |
+| 2026-11-24 | Terrain + biomes | Larion + WWOO · Tectonic + Terralith · Lithosphere + Nature's Spirit (see `research-worldgen.md`) | Lithosphere + Nature's Spirit (built from 0.1.0) | |
+| 2026-11-26 | Terrain + biomes (re-decision) | Current + Better Trees · current + NS larger-oaks toggle · WWOO replacing NS's 12 vanilla-biome packs · **Lithosphere + WWOO, Nature's Spirit removed** · replacing Lithosphere | **Lithosphere + WWOO 2.6.7** (owner), new world | Owner wanted taller, more realistic forests with room to walk and found NS "too much clutter". WWOO rewrites the 53 vanilla biomes (75 tree types, undergrowth, transitions; vanilla blocks only) and ships Lithosphere compatibility; Lithosphere's terrain and 512 build height stay. Lost with NS: its 67 biomes, ~17 woods and plants, and the NS-only add-ons Farmer's Cutting: NS, VB Compat and VB Mob Variants Compat. Better Trees not added (WWOO uses its own trees). Needs Cristel Lib |
 | 2026-11-24 | Seasons | Serene Seasons · Ecliptic Seasons (NeoForge only) · Fabric Seasons (Fabric only, stale) | leaning Ecliptic | Handles NS biomes and DH by itself; revisit only if the pack goes Fabric |
 | 2026-11-24 | Paraglider | Paragliders · Reliable Gliders · Create: Ornithopter Glider · Gliders (see `research-core.md`) | **Paragliders + Create: Ornithopter Glider** | Different mechanics: BotW paraglider for early game, Create-built ornithopter for later |
 | 2026-11-24 | Weather/storms | Particle Rain base + clouds/fog/sound layers; storm overhaul: none · ProtoManly's Weather · Weather Storms & Tornadoes | **Approved stack, no storm overhaul** | ProtoManly's Weather also declares Immersive Portals incompatible |

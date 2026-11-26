@@ -15,7 +15,8 @@ from datetime import datetime
 from pathlib import Path
 
 UA = "modpack-planner/0.1 (personal use)"
-SYNCED = ("mods/", "resourcepacks/", "shaderpacks/")
+SYNCED = ("mods/", "resourcepacks/", "shaderpacks/", "moonlight-global-datapacks/")
+DATAPACKS = "moonlight-global-datapacks"  # buildpack.py's [datapacks] land here (Moonlight loads them into every world)
 
 
 def sha512(p):
@@ -73,6 +74,10 @@ def main():
     for p in sorted((inst / "mods").glob("*.jar")):
         if f"mods/{p.name}" not in want:
             plan.append(("remove", f"mods/{p.name}", "not in this build"))
+    if (inst / DATAPACKS).is_dir():
+        for p in sorted((inst / DATAPACKS).glob("*.zip")):
+            if f"{DATAPACKS}/{p.name}" not in want:
+                plan.append(("remove", f"{DATAPACKS}/{p.name}", "not in this build"))
     prefixes = [o.strip("/\\").replace("\\", "/") + "/" for o in a.overrides]
     for n in z.namelist():
         if n.startswith("overrides/") and not n.endswith("/"):

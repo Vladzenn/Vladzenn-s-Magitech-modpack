@@ -1,5 +1,5 @@
 name = "Modpack 1"
-version = "0.1.24"
+version = "0.1.25"
 summary = "A colony builder with magitech and a lot of exploration"
 minecraft = "1.21.1"
 loader = "neoforge"              # Phase 1: Create, Aeronautics and Ars are NeoForge-only on 1.21.1; MineColonies is NeoForge/Forge (brief.md)
@@ -61,13 +61,13 @@ ars-nouveau = "Spell crafting and magical automation (the magic half of magitech
 
 [worldgen]
 lithosphere = "Terrain shaper: continents, cinematic mountains, karst, river valleys, rain shadow"
-natures-spirit = "Biome layer: real-world-inspired biomes, new woods and plants"
-vb-compat = "Puts Vanilla Backport's leaf litter, wildflowers and fallen trees into Nature's Spirit biomes"
+wwoo = "Overhauls the 53 vanilla biomes: realistic forests with 75 tree types (taller trees, room to walk), undergrowth, smoother transitions; vanilla blocks only. Ships Lithosphere and Vanilla Backport compatibility (owner's pick 2026-11-26, replacing Nature's Spirit)"
+# natures-spirit, vb-compat removed 2026-11-26 (owner): NS too cluttered; WWOO + Lithosphere instead. New world.
 improved-village-placement = "Villages only on flat ground (Lithosphere's mountains); villages matter for MCA"
 genesis-world-previewer-pregenerator = "Biome/structure map on Create New World, pick spawn, pre-generate chunks before entering the world"
 
 [seasons_time]
-ecliptic-seasons = "Seasons: 24 solar terms, gradual snow, seasonal weather; handles NS biomes and DH by itself. Turn off DynamicDaylightDuration"
+ecliptic-seasons = "Seasons: 24 solar terms, gradual snow, seasonal weather; handles DH by itself. Turn off DynamicDaylightDuration"
 betterdays = "Day 20 min, night 10 min (config: speedMethod MINUTES, daySpeedMinutes 20, nightSpeedMinutes 10)"
 straw-bed-backport = "Straw bed from the released 26.3 drop: one-use bed for camping on expeditions (vanilla-accurate recipe)"
 
@@ -221,7 +221,7 @@ create-big-cannons-equally-opposite = "Cannon recoil and impacts move airships (
 farmers-delight = "Cooking and new crops"
 arsdelight = "Ars Nouveau x Farmer's Delight food"
 slice-and-dice = "Create automates Farmer's Delight cooking (Create Plus)"
-farmers-cutting-natures-spirit = "Cutting-board recipes for Nature's Spirit woods"
+# farmers-cutting-natures-spirit removed with Nature's Spirit (2026-11-26)
 alexs-mobs-continued-delight = "Alex's Mobs food works with Farmer's Delight"
 
 [magic_addons]
@@ -266,7 +266,7 @@ drippy-loading-screen = "Custom loading screens, including NeoForge's early load
 
 [compat_round2]
 jade-addons-forge = "Jade shows more for Create, Farmer's Delight and other mods"
-vb-mob-variants-compat = "Vanilla Backport's mob variants spawn in Nature's Spirit biomes"
+# vb-mob-variants-compat removed with Nature's Spirit (2026-11-26)
 xaeros-minimap-and-waystones-compatibility = "Activated waystones become Xaero's waypoints"
 polymorph = "Choose between conflicting recipes (many mods share inputs)"
 ars-polymorphia = "Polymorph support for Ars Nouveau's storage lecterns"
@@ -297,8 +297,8 @@ create-hostile-skies = "Beta: piloted pillager airships give Aeronautics expedit
 [mob_overhauls]                  # owner's picks 2026-11-24 (Creeper Overhaul is in [danger])
 enderman-overhaul = "20+ biome-specific enderman variants with their own models and sounds"
 golem-overhaul = "9 new golem types with their own mechanics: colony helpers and defenders"
-critters-and-companions = "Small ambient animals (otters, ferrets, dragonflies, red pandas ...) to liven up Nature's Spirit biomes"
-ribbits = "Frog villages in swamps (YUNG's); spawns in any swamp biome, Nature's Spirit's included"
+critters-and-companions = "Small ambient animals (otters, ferrets, dragonflies, red pandas ...) to liven up the forests and rivers"
+ribbits = "Frog villages in swamps (YUNG's); spawns in any swamp biome"
 ribbits-croaks = "Evil Ribbit variants that raid Ribbit villages, plus Ribbot defenders: more danger"
 
 [space]                          # owner chose Northstar Redux for the new world, 2026-11-26
@@ -317,7 +317,11 @@ pulse-trims = "Armor trims glow and pulse"
 handson-delight = "Farmer's Delight cooking happens in-world with your hands"
 endrem = "End Remastered: 16 custom eyes found across the world open the End portal"
 tree-physics = "Cut trees fall with Sable physics (we already run Sable for Aeronautics). Fallen trees despawn after 10 min (overrides/config/treephysics-common.toml)"
-simple-hats = "Cosmetic hats (pairs with VanitySlots)"
+# simple-hats removed 2026-11-26 (owner): Hat Grab-Bags dropped from 1 in 5 mob kills and 1 in 4 chests; no cosmetic replacement for now
+
+[datapacks]                      # Modrinth datapack files, loaded into every world by Moonlight's global datapacks folder
+spawn-animations = "Hostile ground mobs dig out of the ground or poof in when they spawn (owner's pick). Datapack, because the NeoForge listing needs Fabric API. Skips pillagers, flying mobs, and mobs with no solid ground under them (airship decks)"
+spawn-animations-compats = "Spawn Animations for modded mobs: Alex's Mobs and Caves, Aether, Aquamirae, Cataclysm, Creeper and Enderman Overhaul, Variants&Ventures"
 
 [qol_round3]
 x-plus-autofish = "Auto-reel and recast while fishing"
@@ -325,6 +329,13 @@ elytra-swapper = "Swap elytra and chestplate with a key"
 crafting-tweaks = "Rotate, balance and clear the crafting grid"
 enchantment-descriptions = "Explains enchantments: Ars, Vanilla Backport, Alex's Caves and others add many"
 item-borders = "Rarity-coloured item borders"
+
+[shaders]                        # owner: Mellow on by default (2026-11-26); the starter's Complementary stays installed as an alternative
+mellow = "Default shader: painterly and light on the GPU, with Distant Horizons support. Cloud Style is set to Vanilla (overrides/shaderpacks/Mellow v3.5.zip.txt) so Better Clouds render with it and airships fly through them"
+
+[iris]
+enableShaders = true
+shader = "mellow"                # which shader pack iris.properties selects
 
 [resourcepacks]                  # appended after the starter's totem + Fresh Moves, highest priority first
 # visual-effects-plus left out: it redoes fog, sky, clouds and weather particles (Atmospherics, Better Clouds, Particle Rain already do)

@@ -5135,38 +5135,6 @@
    "size": 77326,
    "deps": []
   },
-  "iSkQCp6b": {
-   "slug": "simple-hats",
-   "title": "Simple Hats",
-   "type": "mod",
-   "group": "owner_picks",
-   "version_id": "t7zbSooi",
-   "version_number": "1.21.1-Neo-0.4.1",
-   "version_type": "release",
-   "date": "2026-10-17",
-   "file": "simplehats-neoforge-1.21.1-0.4.1.jar",
-   "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/t7zbSooi/simplehats-neoforge-1.21.1-0.4.1.jar",
-   "sha1": "db9a2a5e72b0eae36b90962a7f19035f38bb5669",
-   "sha512": "db4f65911bdfaf21d68dc2d930ef0053069d6c518177b19095c051e0ba77754862c334215c7e613dda90351a86880995e043038ceb40987f5bfcfde72eda6cb3",
-   "size": 1407624,
-   "deps": [
-    {
-     "project_id": "jtmvUHXj",
-     "version_id": null,
-     "type": "optional"
-    },
-    {
-     "project_id": "ccKDOlHs",
-     "version_id": null,
-     "type": "required"
-    },
-    {
-     "project_id": "vvuO3ImH",
-     "version_id": null,
-     "type": "optional"
-    }
-   ]
-  },
   "GmjmRQ0A": {
    "slug": "slice-and-dice",
    "title": "Create Slice & Dice",
@@ -5517,6 +5485,57 @@
      "project_id": "9s6osm5g",
      "version_id": null,
      "type": "optional"
+    }
+   ]
+  },
+  "zrzYrlm0": {
+   "slug": "spawn-animations",
+   "title": "Spawn Animations",
+   "type": "mod",
+   "group": "datapacks",
+   "datapack": true,
+   "version_id": "2Y1IwF8Y",
+   "version_number": "1.11.6",
+   "version_type": "release",
+   "date": "2026-09-29",
+   "file": "spawnanimations-v1.11.6-mc1.17-26.3.9-datapack.zip",
+   "url": "https://cdn.modrinth.com/data/zrzYrlm0/versions/2Y1IwF8Y/spawnanimations-v1.11.6-mc1.17-26.3.9-datapack.zip",
+   "sha1": "b513ed740b09e70aa9976a8832a04b0e383d31c0",
+   "sha512": "1934263cbd19a6b5f536e38ac8687e00fa8c2ae545cc61e938d651de1aaa79be28f42ba706293c93b9d560dd72199f33d042c2ca67a12659e07e613e44c445ef",
+   "size": 206518,
+   "deps": [
+    {
+     "project_id": "ofDka6PS",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "t5W7Jfwy",
+     "version_id": null,
+     "type": "optional"
+    }
+   ]
+  },
+  "ofDka6PS": {
+   "slug": "spawn-animations-compats",
+   "title": "Spawn Animations Compats",
+   "type": "mod",
+   "group": "datapacks",
+   "datapack": true,
+   "version_id": "Jl87tFtK",
+   "version_number": "18.0",
+   "version_type": "release",
+   "date": "2026-10-03",
+   "file": "Spawn Animations Compats.zip",
+   "url": "https://cdn.modrinth.com/data/ofDka6PS/versions/Jl87tFtK/Spawn%20Animations%20Compats.zip",
+   "sha1": "13619a69d19531e42d3bb406e71ad342fcf8dc26",
+   "sha512": "b8de1ae2ae947a12b1fda3cac33b4d1a3a910931c42472e5b2ae83a047a71c5cdc1e99934f6032c4906a5835163fb6580ca34e614fce9d48fcc171f42d7a6770",
+   "size": 16028,
+   "deps": [
+    {
+     "project_id": "zrzYrlm0",
+     "version_id": null,
+     "type": "required"
     }
    ]
   },

@@ -45,6 +45,10 @@ LOADERS = {"fabric", "neoforge", "forge", "quilt"}
 LOADER_KEY = {"fabric": "fabric-loader", "neoforge": "neoforge", "forge": "forge", "quilt": "quilt-loader"}
 BUILTIN_PACK = {"fabric": "fabric", "quilt": "fabric", "neoforge": "mod_resources", "forge": "mod_resources"}
 FOLDER = {"mod": "mods", "resourcepack": "resourcepacks", "shader": "shaderpacks"}
+# [datapacks] entries: Modrinth's datapack file, installed where a global-datapack mod loads it into every world
+# (Moonlight Lib, which Supplementaries already brings, reads this folder). Their datapack dependencies follow.
+DATAPACK_FOLDER = "moonlight-global-datapacks"
+DATAPACK_GROUPS = {"datapacks"}
 SKIP_OVERRIDE = re.compile(r"(\.bak|\.part|Thumbs\.db|desktop\.ini)$", re.I)
 # Files that are never the runnable mod, even when an author marks one "primary" on Modrinth
 # (Forgematica 0.4.3's primary file is its -sources.jar: .java files, no classes -> mixin crash).
@@ -112,7 +116,7 @@ def add_sections(doc, loader, out, source):
             raise SystemExit(f"[{source}] '{group}' should be a [section] of slug = \"why\" lines")
         for key, val in table.items():
             if isinstance(val, str):
-                out[key] = dict(why=val, group=group, source=source)
+                out[key] = dict(why=val, group=group, source=source, datapack=group in DATAPACK_GROUPS)
             elif isinstance(val, dict) and key in LOADERS:
                 if key == loader:
                     for slug, why in val.items():
@@ -182,6 +186,7 @@ class Resolver:
         self.projects = {}
         self.chosen = {}
         self.soft_pins = {}  # project id -> version id a dependent asked for (used if it exists for our target)
+        self.datapacks = set()  # project ids resolved as datapacks ([datapacks] entries and their dependencies)
         self.errors, self.warnings = [], []
 
     def prefetch(self, refs):
@@ -206,15 +211,17 @@ class Resolver:
         return self.projects[ref]
 
     def pick(self, proj):
-        via_connector = proj["type"] == "mod" and proj["slug"] in self.fabric_via_connector
+        as_datapack = proj["id"] in self.datapacks
+        via_connector = proj["type"] == "mod" and proj["slug"] in self.fabric_via_connector and not as_datapack
         mod_loader = "fabric" if via_connector else self.loader
-        ltype = {"mod": [mod_loader], "resourcepack": ["minecraft"], "shader": ["iris"]}.get(proj["type"])
+        ltype = ["datapack"] if as_datapack else \
+            {"mod": [mod_loader], "resourcepack": ["minecraft"], "shader": ["iris"]}.get(proj["type"])
         if ltype is None:
             self.errors.append(f"{proj['title']}: project type '{proj['type']}' isn't supported by the builder")
             return None
         pin = self.pins.get(proj["slug"])
         lk = self.locked.get(proj["id"])
-        if (lk and lk.get("via_connector", False) == via_connector
+        if (lk and lk.get("via_connector", False) == via_connector and lk.get("datapack", False) == as_datapack
                 and (not pin or pin in (lk["version_number"], lk["version_id"]))
                 and not NOT_RUNTIME.search(lk["file"])):
             return {k: lk[k] for k in ("version_id", "version_number", "version_type", "date", "file", "url",
@@ -261,9 +268,11 @@ class Resolver:
         if v["version_type"] != "release":
             self.warnings.append(f"{proj['title']}: newest {self.loader} {self.mc} build is {v['version_type']} "
                                  f"({v['version_number']})")
-        via_connector = proj["type"] == "mod" and proj["slug"] in self.fabric_via_connector
+        as_datapack = proj["id"] in self.datapacks
+        via_connector = proj["type"] == "mod" and proj["slug"] in self.fabric_via_connector and not as_datapack
         self.chosen[proj["id"]] = dict(proj=proj, why=why, group=group, source=source, required_by=
-                                       [required_by] if required_by else [], via_connector=via_connector, **v)
+                                       [required_by] if required_by else [], via_connector=via_connector,
+                                       datapack=as_datapack, **v)
 
     def resolve(self, wanted, allow_blocked=()):
         wanted = {s: w for s, w in wanted.items() if not s.startswith("file:")}  # local packs handled in main()
@@ -276,6 +285,8 @@ class Resolver:
             if proj is None:
                 self.errors.append(f"'{slug}' ({w['group']}): not found on Modrinth")
                 continue
+            if w.get("datapack"):
+                self.datapacks.add(proj["id"])
             self.add(proj, w["why"], w["group"], w["source"])
         # required libraries, breadth-first
         done = set()
@@ -303,7 +314,10 @@ class Resolver:
                         continue
                     if d["version_id"]:
                         self.soft_pins.setdefault(dep["id"], d["version_id"])
-                    self.add(dep, "Library", "libraries (auto)", "auto", required_by=e["proj"]["title"])
+                    if e.get("datapack"):
+                        self.datapacks.add(dep["id"])  # a datapack's dependency is the other datapack, not its mod build
+                    self.add(dep, "Library", "datapacks (auto)" if e.get("datapack") else "libraries (auto)", "auto",
+                             required_by=e["proj"]["title"])
         # incompatibilities
         for e in self.chosen.values():
             for d in e["deps"]:
@@ -360,6 +374,8 @@ def latest_loader(loader, mc):
 # ------------------------------------------------------------------ outputs
 def env_of(e):
     p = e["proj"]
+    if e.get("datapack"):
+        return {"client": "required", "server": "required"}  # singleplayer runs the world on the client
     if p["type"] != "mod":
         return {"client": "required", "server": "unsupported"}
     return {"client": "unsupported" if p["client"] == "unsupported" else "required",
@@ -527,6 +543,7 @@ def main():
         minecraft=mc, loader=loader, loader_version=lv, generated=date.today().isoformat(),
         entries={pid: dict(slug=e["proj"]["slug"], title=e["proj"]["title"], type=e["proj"]["type"],
                            group=e["group"], **({"via_connector": True} if e["via_connector"] else {}),
+                           **({"datapack": True} if e.get("datapack") else {}),
                            **{k: e[k] for k in ("version_id", "version_number", "version_type",
                                                                   "date", "file", "url", "sha1", "sha512", "size",
                                                                   "deps")})
@@ -548,9 +565,12 @@ def main():
     files = {rel: src for rel, src in merge_overrides(override_dirs).items()
              if rel not in {f"resourcepacks/{n}" for n in local_names}}
 
+    if any(e.get("datapack") for e in entries) and "moonlight" not in slugs:
+        print(f"  ERROR [datapacks] need Moonlight Lib, which loads {DATAPACK_FOLDER}/ into every world")
+        return 1
     index = dict(formatVersion=1, game="minecraft", versionId=str(pack["version"]), name=pack["name"],
                  summary=pack.get("summary", ""),
-                 files=[dict(path=f"{FOLDER[e['proj']['type']]}/{e['file']}",
+                 files=[dict(path=f"{DATAPACK_FOLDER if e.get('datapack') else FOLDER[e['proj']['type']]}/{e['file']}",
                              hashes=dict(sha1=e["sha1"], sha512=e["sha512"]), env=env_of(e),
                              downloads=[e["url"]], fileSize=e["size"])
                         for e in sorted(entries, key=lambda e: (e["proj"]["type"], e["file"].lower()))],
@@ -589,8 +609,14 @@ def main():
             z.writestr("overrides/options.txt",
                        build_options(files.get("options.txt"), options, rpacks, loader, "continuity" in slugs))
         if "iris" in slugs:
+            # [iris] shader = "<slug>" picks the default pack; otherwise the first shader listed
+            want_shader = iris.pop("shader", None)
+            shader_file = next((e["file"] for e in entries if e["proj"]["type"] == "shader"
+                                and e["proj"]["slug"] == want_shader), shaders[0] if shaders else None)
+            if want_shader and not any(e["proj"]["slug"] == want_shader for e in entries):
+                print(f"  WARN  [iris] shader '{want_shader}' isn't in the pack; using {shader_file}")
             z.writestr("overrides/config/iris.properties",
-                       build_iris(files.get("config/iris.properties"), iris, shaders[0] if shaders else None))
+                       build_iris(files.get("config/iris.properties"), iris, shader_file))
     print(f"wrote {out} ({len(index['files'])} downloads, {len(files)} override files), mods.md, pack.lock.json")
     return 0
 
