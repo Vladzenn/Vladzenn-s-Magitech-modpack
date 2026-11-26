@@ -6,5 +6,9 @@
   "enableVillagerPlayerModel": false,
   "forceVillagerPlayerModel": false,
   "allowLimitedPlayerEditor": false,
-  "allowFullPlayerEditor": false
+  "allowFullPlayerEditor": false,
+  "allowDestinyTeleportation": false,
+  "allowBodyCustomizationInDestiny": false,
+  "allowTraitCustomizationInDestiny": false,
+  "enablePlayerShaders": false
 }

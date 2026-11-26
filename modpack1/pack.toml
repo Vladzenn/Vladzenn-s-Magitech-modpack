@@ -1,5 +1,5 @@
 name = "Modpack 1"
-version = "0.1.16"
+version = "0.1.24"
 summary = "A colony builder with magitech and a lot of exploration"
 minecraft = "1.21.1"
 loader = "neoforge"              # Phase 1: Create, Aeronautics and Ars are NeoForge-only on 1.21.1; MineColonies is NeoForge/Forge (brief.md)
@@ -9,6 +9,9 @@ fabric_via_connector = ["flashback"]  # owner opted into Connector for this pack
 # (TooManyRecipeViewers -> JEI, and Sodium Dynamic Lights -> LambDynamicLights with RSO back, are fixed in the starter, 2026-11-25)
 
 [pins]                           # boot test 2026-11-25
+sable = "fg9dTRz9"                # Sable 2.0.6+mc1.21.1: Immersive Portals Revamped 2.10.2 straddles ships across portals only on 2.0.6
+northstar-redux = "2xMVbJcV"       # Northstar Redux 0.6.6, tested on NeoForge 1.21.1
+create-northstar-structures = "HmklkahQ" # Northstar Structures, NeoForge 1.21.1
 geckolib = "4.9.4"               # The Sift's listing points at 4.6.6 (its jar accepts [4.5.8,5)); 12 mods need 4.7-4.9.1
 malfu-combat-animation = "6kKftwaA"  # 3.0. The 3.1 jar's mod version "3.1-1.21.1+" isn't a valid Java module version, so
                                      # NeoForge dies before the main menu. 3.1 only added a Simply Swords halberd fix (boot test 2, 2026-11-25)
@@ -39,7 +42,13 @@ flashback = ["fabric-api"]      # Connector pulls in Forgified Fabric API, which
 #   https://www.curseforge.com/minecraft/mc-mods/neon-glowsticks/files/9158495
 #   Ars Elemental 0.7.9.2 (the main Ars addon: four elemental schools, elemental foci and armor; CurseForge only),
 #   (optional) MineColonies Tweaks, MineColonies Compatibility, Create: MineColonies Link,
-#   (last, experimental) Immersive Portals CE, (optional) Create: AeroPortals
+#   Immersive Portals Revamped 2.10.2 (owner's pick 2026-11-26 over Immersive Portals CE 6.1.3.1, which lost ship blocks
+#   crossing into the Nether in our tests): see-through portals and seamless dimension travel; assembled Aeronautics/Sable
+#   ships fly through with rider, cargo and running Create machinery. Bundles Immersive Portals 6.0.7 + fixes; tested by its
+#   author with our exact Sable 2.0.6, Create 6.0.10, Aeronautics 1.3.3, DH 3.3.3, Sodium 0.8.13, Iris 1.8.14. GitHub release,
+#   SHA-256 c9c3d92f...b5f7: https://github.com/Alex-Guha/immersive-portals-revamped/releases/tag/v2.10.2
+#   (CF: immersive-portals-aeronautics). Config: overrides/config/immersive_portals.json (medium preset, 60 FPS target).
+#   Not added: Create: AeroPortals (Revamped already carries ships through portals).
 
 [boot_fixes]                     # first boot test 2026-11-25 (JEI now comes from the starter)
 fdlib = "Library Qliphoth Awakening needs but doesn't declare on Modrinth"
@@ -239,6 +248,8 @@ kubejs = "Recipe and progression tweaks in Phase 6"
 [options_txt]                    # first-launch defaults on top of the starter's
 darkMojangStudiosBackground = true   # black instead of red Mojang loading screen, to match the branded loading art
 simulationDistance = 10            # Create: Hostile Skies requires 10 chunks
+renderDistance = 10
+fov = 0.75
 maxFps = 60
 guiScale = 3
 renderClouds = '"true"'             # Fancy clouds, used by Better Clouds
@@ -290,11 +301,9 @@ critters-and-companions = "Small ambient animals (otters, ferrets, dragonflies, 
 ribbits = "Frog villages in swamps (YUNG's); spawns in any swamp biome, Nature's Spirit's included"
 ribbits-croaks = "Evil Ribbit variants that raid Ribbit villages, plus Ribbot defenders: more danger"
 
-[space]                          # owner's pick 2026-11-24: Cosmonautics over Ad Astra / Northstar. Post-End chapter
-create-cosmonatics = "Space with Aeronautics ships: rocket engines, space dimension, the Moon, asteroids, orbits (beta). Custom overworld sky can be turned off in its config if it fights Atmospherics"
-create-cosmonautics-expansion = "More planets, oxygen system, space stations, shader support"
-cosmonautics-warp-drive = "Warp Sable ships and stations to recorded locations in any dimension"
-cosmonautics-deep-air = "Cosmonautics breathing works with Create Deep Seas' submarines"
+[space]                          # owner chose Northstar Redux for the new world, 2026-11-26
+northstar-redux = "Build and launch Create rockets to explore the Moon, Mars, Mercury and Venus"
+create-northstar-structures = "Adds exploration structures on Northstar planets and moons"
 
 [difficulty]                     # owner approved the recommended combo 2026-11-24: Hard (set at world creation) + these + Ars power tuning (config)
 improved-mobs = "Smarter mobs: break and place blocks, use items, get stronger over time"
@@ -307,7 +316,7 @@ icys-better-horses = "Horses as long-term companions: better traversal and progr
 pulse-trims = "Armor trims glow and pulse"
 handson-delight = "Farmer's Delight cooking happens in-world with your hands"
 endrem = "End Remastered: 16 custom eyes found across the world open the End portal"
-tree-physics = "Cut trees fall with Sable physics (we already run Sable for Aeronautics)"
+tree-physics = "Cut trees fall with Sable physics (we already run Sable for Aeronautics). Fallen trees despawn after 10 min (overrides/config/treephysics-common.toml)"
 simple-hats = "Cosmetic hats (pairs with VanitySlots)"
 
 [qol_round3]

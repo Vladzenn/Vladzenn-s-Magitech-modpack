@@ -296,7 +296,7 @@ element {
 
 element {
   interactable = false
-  source = %#C9A227%**Vladzenn’s Magitech**%#% %#D3D3D3%v0.1.16 dev beta%#%%n%%#A0A0A0%Minecraft {"placeholder":"mcversion"} · {"placeholder":"loadername"} {"placeholder":"loaderver"} · {"placeholder":"loadedmods"} mods%#%
+  source = %#C9A227%**Vladzenn’s Magitech**%#% %#D3D3D3%v0.1.24 dev beta%#%%n%%#A0A0A0%Minecraft {"placeholder":"mcversion"} · {"placeholder":"loadername"} {"placeholder":"loaderver"} · {"placeholder":"loadedmods"} mods%#%
   source_mode = direct
   shadow = true
   enable_scrolling = false

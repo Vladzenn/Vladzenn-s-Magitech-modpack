@@ -2,7 +2,7 @@
  "minecraft": "1.21.1",
  "loader": "neoforge",
  "loader_version": "21.1.267",
- "generated": "2026-11-25",
+ "generated": "2026-11-26",
  "entries": {
   "zV5r3pPn": {
    "slug": "3dskinlayers",
@@ -1374,65 +1374,6 @@
     }
    ]
   },
-  "rzqxJXfo": {
-   "slug": "cosmonautics-deep-air",
-   "title": "Cosmonautics: Deep Air",
-   "type": "mod",
-   "group": "space",
-   "version_id": "IxjdMVIp",
-   "version_number": "1.0.2",
-   "version_type": "release",
-   "date": "2026-06-24",
-   "file": "cosmonauticsdeepair-1.0.2.jar",
-   "url": "https://cdn.modrinth.com/data/rzqxJXfo/versions/IxjdMVIp/cosmonauticsdeepair-1.0.2.jar",
-   "sha1": "d4001324d84b798677e3200115172216fb3b5abe",
-   "sha512": "0beb60a778fcf4af323a06c5967a7ffb4fd316ce353d0a397f6c1a17e430a78aef7689913a57ce08a7b6c87106b783a42635e777e7c7e04acd2b2d230788bb4a",
-   "size": 31730,
-   "deps": [
-    {
-     "project_id": "mva5q4qZ",
-     "version_id": null,
-     "type": "required"
-    }
-   ]
-  },
-  "hS575ieU": {
-   "slug": "cosmonautics-warp-drive",
-   "title": "Cosmonautics: Warp Drive",
-   "type": "mod",
-   "group": "space",
-   "version_id": "Kp77Auro",
-   "version_number": "1.1.0",
-   "version_type": "release",
-   "date": "2026-08-26",
-   "file": "cosmowarp-1.1.0.jar",
-   "url": "https://cdn.modrinth.com/data/hS575ieU/versions/Kp77Auro/cosmowarp-1.1.0.jar",
-   "sha1": "30e5660250f1315bacd48781c05faffedc296c3d",
-   "sha512": "01d33b73b668a9e57f171468fb4cd0d14bf73e3d206cc8ee86ab8c67fd9b897b9b933869c94b430ce9134423fe9256f16aa13e4762a461b84386265582ced2e4",
-   "size": 295375,
-   "deps": [
-    {
-     "project_id": "LNytGWDc",
-     "version_id": "UjX6dr61",
-     "type": "required"
-    },
-    {
-     "project_id": "micg1iTH",
-     "version_id": null,
-     "type": "required"
-    },
-    {
-     "project_id": "gu7yAYhd",
-     "version_id": "1U0YeDMe",
-     "type": "optional"
-    },
-    {
-     "project_id": "T9PomCSv",
-     "version_id": "hyQUls27",
-     "type": "required"
-    }
-   ]
-  },
   "DMu0oBKf": {
    "slug": "crafting-tweaks",
    "title": "Crafting Tweaks",
@@ -1826,70 +1767,6 @@
     }
    ]
   },
-  "micg1iTH": {
-   "slug": "create-cosmonatics",
-   "title": "Create Cosmonautics",
-   "type": "mod",
-   "group": "space",
-   "version_id": "HuCMavv8",
-   "version_number": "26.08.307",
-   "version_type": "beta",
-   "date": "2026-08-09",
-   "file": "cosmonautics-26.08.307.jar",
-   "url": "https://cdn.modrinth.com/data/micg1iTH/versions/HuCMavv8/cosmonautics-26.08.307.jar",
-   "sha1": "9b70ebf3ff2beaee0ab0ba6c8f46643da3e4f4fc",
-   "sha512": "72ff1be7f31767eb64635a5fd827428410b0899fe5431f951bb4ab2a006ed105bf1cae24b803d51a5b18b067f5f956c493bb827573b22567e204b6b2d84a0de8",
-   "size": 22566115,
-   "deps": [
-    {
-     "project_id": "T9PomCSv",
-     "version_id": null,
-     "type": "required"
-    },
-    {
-     "project_id": "LNytGWDc",
-     "version_id": null,
-     "type": "required"
-    },
-    {
-     "project_id": "oWaK0Q19",
-     "version_id": null,
-     "type": "required"
-    }
-   ]
-  },
-  "gD7M0IgY": {
-   "slug": "create-cosmonautics-expansion",
-   "title": "Create Cosmonautics Expansion",
-   "type": "mod",
-   "group": "space",
-   "version_id": "48ItKoZ3",
-   "version_number": "1.0.0",
-   "version_type": "release",
-   "date": "2026-08-05",
-   "file": "rocketnautics_addon-1.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/gD7M0IgY/versions/48ItKoZ3/rocketnautics_addon-1.0.0.jar",
-   "sha1": "b9a95f48bdd4928f448ed0125edca80534bc66f9",
-   "sha512": "bc45672327218fcc365ff5fbb7d16a1a56818e655212e90c54ab8b960c6c6f3736b0a8953eb117bc99df9f259f7e3394ae55ab44d580c902b4109827d2ba9de7",
-   "size": 308063,
-   "deps": [
-    {
-     "project_id": "micg1iTH",
-     "version_id": null,
-     "type": "required"
-    },
-    {
-     "project_id": "LNytGWDc",
-     "version_id": null,
-     "type": "required"
-    },
-    {
-     "project_id": "oWaK0Q19",
-     "version_id": null,
-     "type": "required"
-    }
-   ]
-  },
   "mva5q4qZ": {
    "slug": "create-deep-seas",
    "title": "Create Deep Seas [BETA]",
@@ -2113,6 +1990,28 @@
     {
      "project_id": "oWaK0Q19",
      "version_id": "44pLdPGg",
+     "type": "required"
+    }
+   ]
+  },
+  "eqWqcloq": {
+   "slug": "create-northstar-structures",
+   "title": "Create: Northstar - Structures",
+   "type": "mod",
+   "group": "space",
+   "version_id": "HmklkahQ",
+   "version_number": "1.1.0",
+   "version_type": "release",
+   "date": "2026-11-07",
+   "file": "northstar_structures-1.1.0.jar",
+   "url": "https://cdn.modrinth.com/data/eqWqcloq/versions/HmklkahQ/northstar_structures-1.1.0.jar",
+   "sha1": "7b637fccb965a96e412938b24623fc1e5ed35346",
+   "sha512": "9500932eb1aa699c3c839443b51349eeba00960fcf7320c293c9652864a881d23980a445d4867e78b971d958155df451338d52a74587c41bbe3ea05be83bc83d",
+   "size": 4744534,
+   "deps": [
+    {
+     "project_id": "UZiq3QVW",
+     "version_id": null,
      "type": "required"
     }
    ]
@@ -4674,6 +4573,22 @@
      "type": "optional"
     }
    ]
+  },
+  "UZiq3QVW": {
+   "slug": "northstar-redux",
+   "title": "Create: Northstar - Redux",
+   "type": "mod",
+   "group": "space",
+   "version_id": "2xMVbJcV",
+   "version_number": "0.6.6+1.21.1",
+   "version_type": "beta",
+   "date": "2026-09-23",
+   "file": "Northstar-0.6.6+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/UZiq3QVW/versions/2xMVbJcV/Northstar-0.6.6%2B1.21.1.jar",
+   "sha1": "21290951e26b8ca0c73955a13de4aa014f473a11",
+   "sha512": "8babca6fdd67308cc5cc8f67d12b1ff1ba42a95c263ccca8c757292686b9d390cb696d016ccd4e93b584f7c193f0a04b712924e2294849be880664fae4075206",
+   "size": 11558948,
+   "deps": []
   },
   "MPCX6s5C": {
    "slug": "not-enough-animations",

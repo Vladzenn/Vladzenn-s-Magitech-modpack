@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["  X", " S ", "S  "],
+  "key": {
+    "X": { "item": "minecraft:iron_block" },
+    "S": { "tag": "c:rods/wooden" }
+  },
+  "result": { "id": "structurize:sceptersteel", "count": 1 }
+}

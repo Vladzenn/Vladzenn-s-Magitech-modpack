@@ -1,0 +1,6 @@
+{
+  "fullscreenMode": "WINDOWED",
+  "preferredFullscreenMode": "WINDOWED",
+  "useDelayedFullscreen": true,
+  "useScaledFramebuffer": true
+}
