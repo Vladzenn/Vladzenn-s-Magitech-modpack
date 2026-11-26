@@ -1,0 +1,15 @@
+{
+  "item": {},
+  "armMesh": {},
+  "chestProxy": {},
+  "fluidProxy": {},
+  "enchantParticleProxy": {},
+  "paddleProxy": {},
+  "fishingLineProxy": {},
+  "itemSpecific": {
+    "minecraft:golden_spear": {
+      "kind": "SPEAR",
+      "armKind": "SPEAR"
+    }
+  }
+}

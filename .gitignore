@@ -1,9 +1,14 @@
-/Creation guide/reference-packs/*
-!/Creation guide/reference-packs/catalog.json
-!/Creation guide/reference-packs/overview.md
-!/Creation guide/reference-packs/packs.txt
-/Creation guide/cool-mods/jars/
-/Creation guide/cool-mods/manual/
+# GitHub gets only the modpack itself. Creation and build files stay on this PC.
+/Creation guide/
+**/research-*.md
+**/audit.md
+**/branding/
+**/tuning/
+**/docs/**/*.py
+
+**/compat/*/build/
+**/magitech_compat_dumps/
+
 **/exports/
 **/curseforge/
 **/overrides/mods/*.jar
@@ -13,3 +18,17 @@
 *.log
 *.pyc
 __pycache__/
+
+# AI working files: kept on this PC, never pushed to GitHub
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.claude/
+.codex/
+.cursor/
+.mcp.json
+**/handoff*.md
+**/HANDOFF*.md
+**/*prompt*.md
+**/*PROMPT*.md

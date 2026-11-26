@@ -1,5 +1,5 @@
 name = "Modpack 1"
-version = "0.1.25"
+version = "0.1.26"
 summary = "A colony builder with magitech and a lot of exploration"
 minecraft = "1.21.1"
 loader = "neoforge"              # Phase 1: Create, Aeronautics and Ars are NeoForge-only on 1.21.1; MineColonies is NeoForge/Forge (brief.md)
@@ -49,6 +49,18 @@ flashback = ["fabric-api"]      # Connector pulls in Forgified Fabric API, which
 #   SHA-256 c9c3d92f...b5f7: https://github.com/Alex-Guha/immersive-portals-revamped/releases/tag/v2.10.2
 #   (CF: immersive-portals-aeronautics). Config: overrides/config/immersive_portals.json (medium preset, 60 FPS target).
 #   Not added: Create: AeroPortals (Revamped already carries ships through portals).
+#   Create: Sky 0.1.2 (owner's pick 2026-11-26, CurseForge only, ARR, SHA-256 35f266da...dbbc,
+#   https://www.curseforge.com/minecraft/mc-mods/create-sky): big 3D block clouds you can fly through, cloud shadows, light
+#   shafts and local storms (server-side too), clouds out to the Distant Horizons range. Replaces Better Clouds. QA: renders
+#   with shaders off and under Mellow; FPS in the cloud scene 92/86 off and 59/46 Mellow (Better Clouds: 124/154, 98/143).
+#   Owner tunes heights and looks in game.
+#   Magitech Compat 1.0.1 (our own, MIT, client-side; source and build script in modpack1/compat/magitech-compat):
+#   Contraption Lights Fixes (inside Contraption Lights 1.6.0) adds `#define iris_Color clfixes_shade(iris_Color)` near the
+#   top of Iris terrain shaders but, with Mellow, defines clfixes_shade ~15,000 characters after its first use, so Mellow
+#   failed to compile ("undefined variable clfixes_shade") and Iris switched shaders off. The mod adds a forward declaration
+#   copied from that definition right after the define (or a pass-through definition if there is none), so Mellow loads
+#   and Sable airships keep Contraption Lights' shading under it (QA 2026-11-26: 6 programs fixed, Mellow on at 77 FPS vs
+#   94 off and 48 Complementary; owner's choice over Complementary or dropping Contraption Lights).
 
 [boot_fixes]                     # first boot test 2026-11-25 (JEI now comes from the starter)
 fdlib = "Library Qliphoth Awakening needs but doesn't declare on Modrinth"
@@ -142,7 +154,8 @@ yungs-extras = "Small extra structures and features"
 yungs-bridges = "Bridges over rivers (Lithosphere has river valleys)"
 
 [weather]                        # owner approved: Particle Rain (starter) + these; no storm overhaul
-better-clouds = "Better-looking clouds"
+# better-clouds removed 2026-11-26 (owner picked Create: Sky; Better Clouds drew nothing under Mellow). Create: Sky is a
+# CurseForge jar, bundled in overrides/mods (see the CurseForge list at the top).
 atmospherics = "Per-biome fog, sky, haze and stars"
 sound-physics-remastered = "Reverb and occlusion (3 reference packs)"
 ambientsounds = "Biome ambience (2 reference packs)"
@@ -153,6 +166,8 @@ better-combat = "Weapon swing animations and combos"
 emf-compat-better-combat = "Better Combat works with EMF player models (Fresh Moves in the starter)"
 combat-roll = "Dodge roll"
 malfu-combat-animation = "New default Better Combat animations"
+# bettercombatpunchyfix left out (2026-11-26): Punchy 3.2b's own Better Combat compat already stops doubled weapons under
+# shaders (one sword per frame with Complementary in QA), and with this fix on the weapon vanished mid-swing whenever Iris was on.
 hardcore-revive-plus = "Five starting lives, craftable Life Jams, and Spectator at zero lives"
 
 [animations]
@@ -167,6 +182,9 @@ swinging-lanterns = "Lanterns swing (Fresh & Smooth)"
 golem-spawn-animation = "Golem build animation (Fresh & Smooth)"
 elytra-physics = "Elytra physics (Chocolate)"
 smooth-swapping = "Items slide between slots instead of jumping (the mod Fresh & Smooth's BIA repackages; BIA's NeoForge jar crashes, 2026-11-25)"
+punchy-fpa = "Punchy!: first-person animations, visible arms and swinging held items (owner's pick, 2026-11-26; Fresh & Smooth). First person only, so it sits beside Not Enough Animations, which does third person"
+enchanted-fishing-line = "Physics fishing line that sags, bends and rests on blocks; client-side, by Punchy's studio, and starts at the tip of Punchy's rod (owner OK, 2026-11-26)"
+dont-punch-my-tacz ="Punchy fixes: Create's potato cannon, extendo grip and worldshaper, fishing rods and the brush keep their own first-person look instead of glitching (beta)"
 
 # ---------------------------------------------------------------- round 1 additions (owner: "kitchen sink", 2026-11-24)
 
@@ -341,6 +359,12 @@ shader = "mellow"                # which shader pack iris.properties selects
 # visual-effects-plus left out: it redoes fog, sky, clouds and weather particles (Atmospherics, Better Clouds, Particle Rain already do)
 modded-coffee-gui = "Dark Coffee styling for Create, EMI, JEI, and other modded screens"
 dark-coffe-gui = "Warm brown inventories, menus, and HUD. The title screen uses the pack's FancyMenu branding."
+punched-backpacks = "Punchy add-on: Sophisticated Backpacks sit right in the hand"
+artifacts-3d = "3D Artifacts items, made for Punchy"
+paragliders-3d = "3D paragliders, made for Punchy"
+just-3d-potions = "3D potions that work with Punchy (Fresh & Smooth)"
+punchy-compatibility = "Modded Swords x Punchy: hand poses for the pack's modded items: Create blocks, toolboxes, wrench, hand crank and sandpaper; Aquamirae weapons; Farmer's Delight knives and skillet; Supplementaries flute, slingshot and wrench (beta). Punchy's own page recommends it alongside Better Combat"
+hyper-punchy = "The first-person animation set for Punchy: combat, tools and hand moves (Fresh & Smooth). Sits under the item packs above"
 fresh-animations-details = "Fresh Animations add-on: extra details (Fresh & Smooth)"
 fresh-animations-objects = "Fresh Animations add-on: animated objects (Fresh & Smooth, Create Plus)"
 fresh-animations-emissive = "Fresh Animations add-on: glowing eyes and parts"

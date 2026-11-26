@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "magitech_compat"
+version = "1.0.1"
+displayName = "Magitech Compat"
+authors = "Vladzenn"
+description = '''Small client-side fixes between mods in the Magitech modpack. Lets Mellow compile alongside Contraption Lights Fixes by completing its clfixes_shade shader patch when a shader pack leaves it undefined.'''
+
+[[mixins]]
+config = "magitech_compat.mixins.json"
+
+[[dependencies.magitech_compat]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.magitech_compat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "CLIENT"

@@ -614,6 +614,22 @@
     }
    ]
   },
+  "x70SGc9M": {
+   "slug": "artifacts-3d",
+   "title": "Artifacts 3D",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "kYgAZhY6",
+   "version_number": "1.1",
+   "version_type": "release",
+   "date": "2026-09-07",
+   "file": "Artifacts 3D.zip",
+   "url": "https://cdn.modrinth.com/data/x70SGc9M/versions/kYgAZhY6/Artifacts%203D.zip",
+   "sha1": "cfb29ddff5f7c6175a2aaaf04975b29502c00e15",
+   "sha512": "770f21176d6057d93703a9406e7170e8193f70a8c4ca695787a7a3ee028513c5ef241526765a75c33b0ca4af64fc5a1dc4d022cb495c5801d862cc5581faa08b",
+   "size": 190550,
+   "deps": []
+  },
   "ft2cYBpB": {
    "slug": "atmospherics",
    "title": "ATMOSPHERICS",
@@ -741,38 +757,6 @@
      "project_id": "AANobbMI",
      "version_id": null,
      "type": "required"
-    }
-   ]
-  },
-  "5srFLIaK": {
-   "slug": "better-clouds",
-   "title": "Better Clouds",
-   "type": "mod",
-   "group": "weather",
-   "version_id": "UvRCtZxT",
-   "version_number": "1.13.11+1.21.1-neoforge-release",
-   "version_type": "release",
-   "date": "2026-09-29",
-   "file": "better-clouds-1.13.11+1.21.1-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/5srFLIaK/versions/UvRCtZxT/better-clouds-1.13.11%2B1.21.1-neoforge.jar",
-   "sha1": "949fa76046ac2303c05f9fdcda782eb22e4d3683",
-   "sha512": "b8d6946e99965a4037fd5c83a8aa8dc53b6b3360aa73be0e9a579088a8dd923d06ffadcda61e737ca63d6db5afe64a5b5ca7f2bbe399216da65ac46ae2e8cf7b",
-   "size": 817079,
-   "deps": [
-    {
-     "project_id": "AANobbMI",
-     "version_id": null,
-     "type": "optional"
-    },
-    {
-     "project_id": "1eAoo2KR",
-     "version_id": null,
-     "type": "required"
-    },
-    {
-     "project_id": "YL57xq9U",
-     "version_id": null,
-     "type": "optional"
     }
    ]
   },
@@ -2210,6 +2194,28 @@
     }
    ]
   },
+  "cl223EMc": {
+   "slug": "cristel-lib",
+   "title": "Cristel Lib",
+   "type": "mod",
+   "group": "libraries (auto)",
+   "version_id": "Sduz0AWP",
+   "version_number": "neoforge-1.21.1-3.1.7",
+   "version_type": "release",
+   "date": "2026-06-13",
+   "file": "cristellib-neoforge-1.21.1-3.1.7.jar",
+   "url": "https://cdn.modrinth.com/data/cl223EMc/versions/Sduz0AWP/cristellib-neoforge-1.21.1-3.1.7.jar",
+   "sha1": "d250804b7ecea365bc736ec36ec6fc3f933917f1",
+   "sha512": "6d21ceb6cd91e63a248251ded3812208ed5ea4f36abb11e8c6e16aa119a95b0e714f59ec7689ae1b1248c9831e5e3e63aa681aa7dfa9b220d93741118466cbd6",
+   "size": 583525,
+   "deps": [
+    {
+     "project_id": "9s6osm5g",
+     "version_id": null,
+     "type": "required"
+    }
+   ]
+  },
   "Yd4wb5wZ": {
    "slug": "critters-and-companions",
    "title": "Critters and Companions",
@@ -2401,6 +2407,78 @@
    "sha512": "d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed",
    "size": 28289212,
    "deps": []
+  },
+  "BdT7bXL2": {
+   "slug": "dont-punch-my-tacz",
+   "title": "Don't Punch My TACZ",
+   "type": "mod",
+   "group": "animations",
+   "version_id": "WRIDtX99",
+   "version_number": "v0.5.2-1.21.1-neo",
+   "version_type": "release",
+   "date": "2026-09-20",
+   "file": "dont-punch-my-tacz-v0.5.2-1.21.1-neo.jar",
+   "url": "https://cdn.modrinth.com/data/BdT7bXL2/versions/WRIDtX99/dont-punch-my-tacz-v0.5.2-1.21.1-neo.jar",
+   "sha1": "f36a0b9a087a0ec3df7142fd2a364420789f2680",
+   "sha512": "230943823ecc47d2043639dcc159a5bcff093ceffa9ae38760635cea8726c5bd29f97278bfd9f603bcfa6fdc61efb74eb70bbedb2d27ec3c4068bb33ce5df7ad",
+   "size": 24696,
+   "deps": [
+    {
+     "project_id": "8aoMKplv",
+     "version_id": null,
+     "type": "required"
+    },
+    {
+     "project_id": "hB899VmG",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "ZM3tt6p1",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "h2jXvxNR",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "eWiBLJ9R",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "oWaK0Q19",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "OypNE65K",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "Cd3DYqzn",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "LNytGWDc",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "zSKr1DYY",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "joEfVgkn",
+     "version_id": null,
+     "type": "optional"
+    }
+   ]
   },
   "v3CYg2V9": {
    "slug": "drippy-loading-screen",
@@ -2620,6 +2698,22 @@
    "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
    "sha512": "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd",
    "size": 1111538,
+   "deps": []
+  },
+  "FtXZNeim": {
+   "slug": "enchanted-fishing-line",
+   "title": "Enchanted Fishing Line",
+   "type": "mod",
+   "group": "animations",
+   "version_id": "HNRIgUFH",
+   "version_number": "1.1.1",
+   "version_type": "release",
+   "date": "2026-11-14",
+   "file": "enchanted_fishing_line-1.1.1-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/FtXZNeim/versions/HNRIgUFH/enchanted_fishing_line-1.1.1-neoforge-1.21.1.jar",
+   "sha1": "c7d43734872f57da42198b4091ca2d541c3cab17",
+   "sha512": "7da03ad5f821caa38e75cbd3020befa3791ce9c8504b56b5757d3a08744ea175c632dc329c4767e22791167d7ba5ea4f435c77951d8082ba10f1291abe2995ca",
+   "size": 75592,
    "deps": []
   },
   "UVtY3ZAC": {
@@ -2873,33 +2967,6 @@
    "sha512": "a9a3dff3b886cf4e3b780c50d40b674381dbb36499d59472b45f9beafae5f0b945b3b57f58a4a549e0f53d8a3a3b98cb5f534d9694aaa0e0aa3e31afbd4e5965",
    "size": 3396990,
    "deps": []
-  },
-  "sUhDIDyA": {
-   "slug": "farmers-cutting-natures-spirit",
-   "title": "Farmer's Cutting: Nature's Spirit",
-   "type": "mod",
-   "group": "food",
-   "version_id": "5ir7iNDA",
-   "version_number": "1.21.1-1.0-neoforge+mod",
-   "version_type": "release",
-   "date": "2025-09-08",
-   "file": "farmers-cutting-natures-spirit-1.21.1-1.0-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/sUhDIDyA/versions/5ir7iNDA/farmers-cutting-natures-spirit-1.21.1-1.0-neoforge.jar",
-   "sha1": "d8a369594f332196883ff0efa26e3048bb5ab7aa",
-   "sha512": "2dcacfd92b2bbae556aafe512605283cc3b833fd63f2d1c91252e814f8e22a17c5f107d2757cbc3edd262d00a7a13db6c3ce6ff677b4ae623f764cfa86652d38",
-   "size": 64547,
-   "deps": [
-    {
-     "project_id": "WBvnqHfV",
-     "version_id": null,
-     "type": "required"
-    },
-    {
-     "project_id": "R2OftAxM",
-     "version_id": null,
-     "type": "required"
-    }
-   ]
   },
   "R2OftAxM": {
    "slug": "farmers-delight",
@@ -3589,6 +3656,28 @@
     }
    ]
   },
+  "NVBMhec4": {
+   "slug": "hyper-punchy",
+   "title": "Hyper Punchy",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "kZtBCHN5",
+   "version_number": "2.8",
+   "version_type": "release",
+   "date": "2026-10-29",
+   "file": "HyperPunchy-v2.8.zip",
+   "url": "https://cdn.modrinth.com/data/NVBMhec4/versions/kZtBCHN5/HyperPunchy-v2.8.zip",
+   "sha1": "13086519e82092678ef150513ac55f3e72a19a68",
+   "sha512": "b7e20bd6a046b8db7b564315c33015825c990920b75640daddfe981fceeea0a2d8ee53c8ce96a3676bf50bf657a99b22da86f1b634c91ba51db31186619ee972",
+   "size": 1171220,
+   "deps": [
+    {
+     "project_id": "8aoMKplv",
+     "version_id": null,
+     "type": "required"
+    }
+   ]
+  },
   "5faXoLqX": {
    "slug": "iceberg",
    "title": "Iceberg",
@@ -3864,6 +3953,22 @@
      "type": "optional"
     }
    ]
+  },
+  "elBxAvkW": {
+   "slug": "just-3d-potions",
+   "title": "Just 3D Potions (Punchy!)",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "OsbdpM9c",
+   "version_number": "1.2",
+   "version_type": "release",
+   "date": "2026-10-29",
+   "file": "Just 3D Potions 1.2.zip",
+   "url": "https://cdn.modrinth.com/data/elBxAvkW/versions/OsbdpM9c/Just%203D%20Potions%201.2.zip",
+   "sha1": "d88bddc0fab86bf3832a69bed243095029ad3a79",
+   "sha512": "e41e99de4f623d10ff6faacd8cb51280b18eb67691cf679b081e3bca8506043bcb40e901e27986191a5951aefa266abb9252b7e4f07e29356da63ca74dd35375",
+   "size": 475068,
+   "deps": []
   },
   "J81TRJWm": {
    "slug": "konkrete",
@@ -4175,6 +4280,22 @@
      "type": "required"
     }
    ]
+  },
+  "BUxf36AP": {
+   "slug": "mellow",
+   "title": "Mellow",
+   "type": "shader",
+   "group": "shaders",
+   "version_id": "DmXr7SxM",
+   "version_number": "3.5",
+   "version_type": "release",
+   "date": "2026-10-31",
+   "file": "Mellow v3.5.zip",
+   "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/DmXr7SxM/Mellow%20v3.5.zip",
+   "sha1": "9c309a5170ae555990cf2adfde71c7ac755f560c",
+   "sha512": "5828a84bec5c307a574e08e72e4aace4c59d2b0ad34a55e95c0922de3b67a29a27b834407e3aa5fb8c501a72e57ab37067e481f7c5da9ae25652624d4e776d3d",
+   "size": 1955122,
+   "deps": []
   },
   "CVT4pFB2": {
    "slug": "melody",
@@ -4488,28 +4609,6 @@
    "size": 224657,
    "deps": []
   },
-  "WBvnqHfV": {
-   "slug": "natures-spirit",
-   "title": "Nature's Spirit",
-   "type": "mod",
-   "group": "worldgen",
-   "version_id": "EQReaqUo",
-   "version_number": "2.3.2-1.21.1",
-   "version_type": "release",
-   "date": "2026-10-25",
-   "file": "natures_spirit-2.3.2-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/WBvnqHfV/versions/EQReaqUo/natures_spirit-2.3.2-1.21.1.jar",
-   "sha1": "df178fbd03d204a69f355f9b613dd4f18639ec78",
-   "sha512": "31227b3bb608a2805c625e7bb0f6b1780c66530424c05f389cffa48c32fa2df090c794feb3fa0dc571a00e335843f5545a3ae1e0e0316e51c2f655a74c66a9bf",
-   "size": 18677548,
-   "deps": [
-    {
-     "project_id": "XaDC71GB",
-     "version_id": null,
-     "type": "required"
-    }
-   ]
-  },
   "1s5x833P": {
    "slug": "neruina",
    "title": "Neruina - Ticking Entity Fixer",
@@ -4740,6 +4839,22 @@
    "size": 658184,
    "deps": []
   },
+  "nIowuzkp": {
+   "slug": "paragliders-3d",
+   "title": "Paragliders 3D",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "BspxvyOe",
+   "version_number": "1.1",
+   "version_type": "release",
+   "date": "2026-09-07",
+   "file": "Paragliders 3D.zip",
+   "url": "https://cdn.modrinth.com/data/nIowuzkp/versions/BspxvyOe/Paragliders%203D.zip",
+   "sha1": "7a0c262139e3e978459cefe72a3587768b57c6bd",
+   "sha512": "d249a12cf8924eb832348cdfc5cdb20e7fc9f566713d053868b8e27a7a451a74f8f591fe1896e66952a4ce36b029db479fe1573c83411b55064f7bad1898ef35",
+   "size": 50407,
+   "deps": []
+  },
   "nrikgvxm": {
    "slug": "particle-rain",
    "title": "Particle Rain",
@@ -4914,6 +5029,70 @@
    "sha1": "3c2efee3be41bdcdca9cee50d76b98e52f608397",
    "sha512": "1a536a2ca8b270f1ecb6d8f5fad464818c2046356dcb4dd74fcb635b59a835cdacf79bb71facf444a76ff45a6d3c080f004b1abd86dabd542bb792ce5d7b8c97",
    "size": 95578,
+   "deps": []
+  },
+  "iiYyIJ4U": {
+   "slug": "punched-backpacks",
+   "title": "Punched Backpacks!",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "prexQWb0",
+   "version_number": "2.1",
+   "version_type": "release",
+   "date": "2026-10-23",
+   "file": "Punched Backpacks.zip",
+   "url": "https://cdn.modrinth.com/data/iiYyIJ4U/versions/prexQWb0/Punched%20Backpacks.zip",
+   "sha1": "2e4c5831842e91d6f5d6bc64e91f88a1ca2b4be9",
+   "sha512": "df0281222bb931ae3f7fb52c7be62f36c0a280b8450daef2f694daba2aaafa0b2dda1625f6815d9ebd07551a1ea8953f022623539b30ade1f76718f5e8749418",
+   "size": 45117,
+   "deps": [
+    {
+     "project_id": "rlloIFEV",
+     "version_id": null,
+     "type": "optional"
+    },
+    {
+     "project_id": "8aoMKplv",
+     "version_id": null,
+     "type": "required"
+    },
+    {
+     "project_id": "TyCTlI4b",
+     "version_id": null,
+     "type": "optional"
+    }
+   ]
+  },
+  "dJ0eaUH6": {
+   "slug": "punchy-compatibility",
+   "title": "Modded Swords x Punchy! Compatibility",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "uAIEPgpB",
+   "version_number": "1.5.2",
+   "version_type": "beta",
+   "date": "2026-10-28",
+   "file": "Modded Swords x Punchy! 1.20.1 - 1.21.1 v1.5.2.zip",
+   "url": "https://cdn.modrinth.com/data/dJ0eaUH6/versions/uAIEPgpB/Modded%20Swords%20x%20Punchy%21%201.20.1%20-%201.21.1%20v1.5.2.zip",
+   "sha1": "7d6c5c9ecce26b466c6bc5bf97b564aff31d65b1",
+   "sha512": "ece01f7929dbe397d9e7e8d4f49704eb8e7c6204de75965eeda436d907c2ea34e6f23150890dd083f385d934b2e2af66801d0c8a9b790fa11d15bb2c739ca0e7",
+   "size": 243654,
+   "deps": []
+  },
+  "8aoMKplv": {
+   "slug": "punchy-fpa",
+   "title": "Punchy!",
+   "type": "mod",
+   "group": "animations",
+   "version_id": "aVZEe0j8",
+   "version_number": "3.2b",
+   "version_type": "release",
+   "date": "2026-11-12",
+   "file": "punchy-3.2b-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/aVZEe0j8/punchy-3.2b-neoforge-1.21.1.jar",
+   "sha1": "a334fcb563a4a6a283305669ba5c9e8fbc7f6764",
+   "sha512": "6f8426512d5ba99e356a151f4c73f85e6d287e6e2c19756b88037f7cf443e758cf2cbfb7964ba8e00ccd3ecb5826b572302e20bf1236e7a6d1e9676d541feb3d",
+   "size": 4523878,
    "deps": []
   },
   "7fqQYwaC": {
@@ -6053,80 +6232,6 @@
     }
    ]
   },
-  "jcYHXHwz": {
-   "slug": "vb-compat",
-   "title": "Vanilla Backport Compat",
-   "type": "mod",
-   "group": "worldgen",
-   "version_id": "cIu6DvNo",
-   "version_number": "2.3",
-   "version_type": "release",
-   "date": "2026-10-19",
-   "file": "vb-compat-2.3-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/jcYHXHwz/versions/cIu6DvNo/vb-compat-2.3-1.21.1.jar",
-   "sha1": "a3a9b377ba4f8ae9cc2b46a74542258d7a328ac1",
-   "sha512": "59e9a7a0cac41855738eb166024539428a11c41ed9cf4d2256bb11d1fd609cb019bd099e95065f142f77421c2ed88f4820ec6810e454d57e46362878e24973e6",
-   "size": 63564,
-   "deps": [
-    {
-     "project_id": "6xwxDTgf",
-     "version_id": null,
-     "type": "required"
-    }
-   ]
-  },
-  "uvYkeUqm": {
-   "slug": "vb-mob-variants-compat",
-   "title": "VanillaBackport: Mob Variants Compat",
-   "type": "mod",
-   "group": "compat_round2",
-   "version_id": "FScUiEv6",
-   "version_number": "1.4.1+mod",
-   "version_type": "release",
-   "date": "2025-12-13",
-   "file": "vb-mob-variants-compat-1.4.1.jar",
-   "url": "https://cdn.modrinth.com/data/uvYkeUqm/versions/FScUiEv6/vb-mob-variants-compat-1.4.1.jar",
-   "sha1": "cbd0f20fbefcee311dccc66947722d94124db5ee",
-   "sha512": "8ed9e5e715eff553876ec6063d1f2b0f2dcff3771ed08d5ca767e3af57d529b8a5c1fd03e161a90f520ed9919baf95c1a216b17b5a97284badfdf054cb81bf93",
-   "size": 273914,
-   "deps": [
-    {
-     "project_id": "jcYHXHwz",
-     "version_id": null,
-     "type": "optional"
-    },
-    {
-     "project_id": "WBvnqHfV",
-     "version_id": null,
-     "type": "optional"
-    },
-    {
-     "project_id": "HXF82T3G",
-     "version_id": null,
-     "type": "optional"
-    },
-    {
-     "project_id": "y4VzLoNa",
-     "version_id": null,
-     "type": "optional"
-    },
-    {
-     "project_id": "NTi7d3Xc",
-     "version_id": null,
-     "type": "optional"
-    },
-    {
-     "project_id": "8oi3bsk5",
-     "version_id": null,
-     "type": "optional"
-    },
-    {
-     "project_id": "6xwxDTgf",
-     "version_id": null,
-     "type": "required"
-    }
-   ]
-  },
   "kYuIpRLv": {
    "slug": "wavey-capes",
    "title": "Wavey Capes",
@@ -6202,6 +6307,28 @@
    "sha512": "20b677c77baf5fd33cccf1ac2bf80220d7162d30ca33dc04516285690f8fac9392a4789b57545b5fd20014213a1f55812ad6e2efd3518a2ba77a9a54bc6ab51a",
    "size": 113903,
    "deps": []
+  },
+  "II7t6llZ": {
+   "slug": "wwoo",
+   "title": "William Wythers' Overhauled Overworld",
+   "type": "mod",
+   "group": "worldgen",
+   "version_id": "sU7oaRZv",
+   "version_number": "2.6.7",
+   "version_type": "release",
+   "date": "2026-05-28",
+   "file": "wwoo-neoforge-2.6.7.jar",
+   "url": "https://cdn.modrinth.com/data/II7t6llZ/versions/sU7oaRZv/wwoo-neoforge-2.6.7.jar",
+   "sha1": "bfc20e94b4a8ad630654993d5799bcca36fe238d",
+   "sha512": "25fbb4ba43b4031bf6b17788b95ad1374b5bd512a450c2391b4adcaba726804c43e6f91b1a2139ff2af9ae473d3ae990c4b386c52280e0a2330034f5f1b08572",
+   "size": 5764879,
+   "deps": [
+    {
+     "project_id": "cl223EMc",
+     "version_id": null,
+     "type": "required"
+    }
+   ]
   },
   "2H1rLgy4": {
    "slug": "x-plus-autofish",

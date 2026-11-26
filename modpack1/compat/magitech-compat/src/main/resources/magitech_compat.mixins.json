@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "magitech.compat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ProgramMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
