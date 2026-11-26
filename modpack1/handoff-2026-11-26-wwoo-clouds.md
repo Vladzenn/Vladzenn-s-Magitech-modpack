@@ -37,7 +37,19 @@ above the pack's 60 FPS cap. Use the interleaved numbers for the record.
 
 ## What the owner asked for next: assess cloud mods FIRST, then calculate cloud heights
 
-The owner paused here: "We'll need assessments on what cloud mods to use first." Give them an options table
+**Owner's pick (added after this handoff was first written): [Create: Sky](https://www.curseforge.com/minecraft/mc-mods/create-sky).**
+The owner: "This looks the best. We can modify it for our own purposes but even the base one is my pick too."
+It has **not been vetted yet**: CurseForge pages can't be fetched automatically here, and a web search found nothing at
+that slug. The nearest results were **Create: Sky Realm** (`create-sky-realm`: a floating-island dimension with a portal,
+resources and a thruster for Aeronautics/Sable aircraft; NeoForge 1.21.1; needs Sable and Create), **Create: Sky Village**,
+and an unrelated Modrinth Fabric 1.20.1 skyblock modpack also called "Create Sky". So first **ask the owner to confirm what
+the linked mod is** (paste its description, or drop its NeoForge 1.21.1 jar into `modpack1/curseforge/`), then vet it like
+any CurseForge mod: loader and version, dependencies from its `neoforge.mods.toml`, last update, and compatibility with Mellow/Iris,
+Distant Horizons, Sable/Aeronautics, Immersive Portals Revamped, Better Clouds (one mod per job: does it replace Better
+Clouds?), Particle Rain, Atmospherics and Ecliptic Seasons. "Modify it for our own purposes" means configs, KubeJS or a
+small compat patch if needed. The comparison below is the fallback and context if it can't be used.
+
+The owner had paused here: "We'll need assessments on what cloud mods to use first." Give them an options table
 (decision point, owner picks), then build.
 
 **Why it came up:** with Mellow on, **Better Clouds is invisible**. Mellow's `shaders.properties` has
