@@ -1,0 +1,20 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "magitech.compat.mixin.othermods",
+  "plugin": "magitech.compat.mixin.othermods.OtherModsMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ArsSkyTextureMixin",
+    "ArsSkyBlockMixin",
+    "PunchyBlacklistMixin",
+    "AmbientPassMixin",
+    "AmbientCameraFluidMixin",
+    "SubtleBiomeEffectsMixin",
+    "KubeJSHighlightIdleMixin",
+    "PolytonePostSkipMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

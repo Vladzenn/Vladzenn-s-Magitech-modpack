@@ -1,0 +1,24 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "magitech.compat.mixin.createsky",
+  "plugin": "magitech.compat.mixin.createsky.CreateSkyMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CreateSkyGlProgramMixin",
+    "CreateSkyProgramUseMixin",
+    "CreateSkyDepthProbeMixin",
+    "CreateSkyRawBindMixin",
+    "CreateSkyDepthSourceMixin",
+    "CreateSkyDhIrisMixin",
+    "CreateSkySurfaceThrottleMixin",
+    "CreateSkyFrameStartMixin",
+    "CreateSkyDepthFormatMixin",
+    "CreateSkyHalfResMixin",
+    "CreateSkyArsPassMixin",
+    "CreateSkyAsyncProbeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

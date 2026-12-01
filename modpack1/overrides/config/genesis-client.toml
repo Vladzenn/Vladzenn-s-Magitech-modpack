@@ -1,0 +1,86 @@
+#Genesis Biome Preview Settings
+[preview]
+	#Size of Genesis screens. 0 = Auto (in proportion to the window); 1 to 3 enlarge them.
+	# Default: 0
+	# Range: 0 ~ 3
+	ui_size = 0
+	#Enable the biome map preview in the Genesis screen.
+	preview_enabled = true
+	#Threads for biome preview sampling. 0 = auto, up to 4. Never more than leaves half the CPU free.
+	# Default: 0
+	# Range: 0 ~ 16
+	preview_threads = 0
+	#Radius in chunks around the view's center that the first passes always cover.
+	# Default: 64
+	# Range: 16 ~ 512
+	preview_initial_radius = 64
+	#Chunks added to the sampling radius on each expansion step.
+	# Default: 16
+	# Range: 4 ~ 128
+	preview_expand_radius = 16
+	#Farthest the preview samples from the origin on its own, in chunks. Growth still takes one step past the initial radius.
+	# Default: 192
+	# Range: 32 ~ 2048
+	preview_max_radius = 192
+	#Right-click the preview map to choose where the new world's spawn point goes.
+	spawn_from_map = true
+	#Mark on the maps where structures can start, worked out from the seed.
+	show_structures = true
+
+#Genesis World Pre-Generation Settings
+[pregen]
+	#Default pre-generation radius in chunks shown in the Genesis screen overlay.
+	# Default: 128
+	# Range: 1 ~ 2048
+	#Magitech 2026-12-01: 32 (65x65 = 4,225 chunks, about 14 min on the owner's PC at ~5 chunks/s; 128 took ~3.5 h).
+	#Sable Chunk Guard keeps a world that isn't pre-generated playable, so this is a head start, not a requirement.
+	pregen_default_radius = 32
+	#Default concurrency window (chunk futures in flight) for pre-generation.
+	# Default: 4
+	# Range: 1 ~ 16
+	pregen_default_threads = 4
+
+#Genesis Map, Marker, HUD and Export Settings
+[display]
+	#Map pixels per chunk a map opens at (clamped into the zoom limits). Default 4.
+	# Default: 4
+	# Range: 1 ~ 32
+	map_default_zoom = 4
+	#Chunks across the map's shorter side at the closest zoom. Smaller zooms in closer. Default 25.
+	# Default: 25
+	# Range: 5 ~ 100
+	map_zoom_in_limit = 25
+	#Map pixels per chunk at the farthest zoom of a map Genesis samples itself. Smaller zooms out farther. Default 0.2.
+	# Default: 0.2
+	# Range: 0.1 ~ 1.0
+	map_zoom_out_limit = 0.2
+	#The most chunks one sample may stand for on each axis at far zooms: 1, 2, 4, 8 or 16. Default 8.
+	# Default: 8
+	# Range: 1 ~ 16
+	map_coarsest_step = 8
+	#Side of a structure marker, in virtual pixels. Default 11.
+	# Default: 11
+	# Range: 7 ~ 21
+	marker_icon_size = 11
+	#Most of the map, in percent, that structure markers may cover before the rest are held back. Default 25.
+	# Default: 25
+	# Range: 5 ~ 60
+	marker_coverage_cap = 25
+	#Where the pre-generation progress bar sits on the screen: top or bottom. Default top.
+	hud_position = "top"
+	#Width of the pre-generation progress bar as a percent of the screen. Every step from 20 to 100 changes that width. Default 60.
+	# Default: 60
+	# Range: 20 ~ 100
+	hud_width_percent = 60
+	#Corner of the map holding the coordinates and biome readout. Default top_left.
+	overlay_readout_corner = "top_left"
+	#Corner of the map holding the scale bar. Default bottom_left.
+	overlay_scale_bar_corner = "bottom_left"
+	#Pixels per chunk of an exported map image (a very wide map is still drawn smaller to fit). Default 4.
+	# Default: 4
+	# Range: 1 ~ 16
+	export_pixels_per_chunk = 4
+	#Blocks between the grid lines of an exported map image: 128, 256, 512, 1024 or 2048. Default 512.
+	# Default: 512
+	# Range: 128 ~ 2048
+	export_grid_blocks = 512

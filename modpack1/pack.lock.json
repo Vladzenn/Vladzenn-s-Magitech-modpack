@@ -2,7 +2,7 @@
  "minecraft": "1.21.1",
  "loader": "neoforge",
  "loader_version": "21.1.267",
- "generated": "2026-11-26",
+ "generated": "2026-12-01",
  "entries": {
   "zV5r3pPn": {
    "slug": "3dskinlayers",
@@ -819,28 +819,6 @@
    "size": 51529,
    "deps": []
   },
-  "uvpymuxq": {
-   "slug": "better-leaves",
-   "title": "Motschen's Better Leaves",
-   "type": "resourcepack",
-   "group": "resourcepacks",
-   "version_id": "w4ReEpuG",
-   "version_number": "9.6",
-   "version_type": "release",
-   "date": "2026-09-14",
-   "file": "Better-Leaves-9.6.zip",
-   "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
-   "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073",
-   "sha512": "793dacaca4c200656e8875195e42975ecb628af114e13aad2059368b51cf45f00280f86075368e9adf492e847718a9d593bdf481664e10cf1aa9628d2a51a8d6",
-   "size": 1977146,
-   "deps": [
-    {
-     "project_id": "GNxdLCoP",
-     "version_id": null,
-     "type": "optional"
-    }
-   ]
-  },
   "tPLE214j": {
    "slug": "betterdays",
    "title": "Better Days",
@@ -969,6 +947,22 @@
    "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
    "sha512": "78d4577a8e8fbb241216968475dd73f5b9e5efeb7da802b18a4e6c290e49af6cb4a5676e9855d0d8ff3613f967812e4bd363bbb9196c17c954d19454f84b2214",
    "size": 328813,
+   "deps": []
+  },
+  "hIu9KJTT": {
+   "slug": "brewin-and-chewin",
+   "title": "Brewin' And Chewin'",
+   "type": "mod",
+   "group": "food",
+   "version_id": "MbcR48Ou",
+   "version_number": "4.5.0+1.21.1-neoforge",
+   "version_type": "release",
+   "date": "2026-06-24",
+   "file": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
+   "sha1": "bc86c776779b16dec386f4b667ff46d9e2ecb88d",
+   "sha512": "2d4d264564d12784f5425177fb1b88b5ec0d1672c0957d6a78eb1e12ffa5e0e31a7f85f8beb9c02df0489043f5d2ae5889fc3f589e8e5f8ee7971a458ba0f34d",
+   "size": 1575450,
    "deps": []
   },
   "XkisZUfp": {
@@ -1219,6 +1213,33 @@
     },
     {
      "project_id": "Aqlf1Shp",
+     "version_id": null,
+     "type": "required"
+    }
+   ]
+  },
+  "1IjD5062": {
+   "slug": "continuity",
+   "title": "Continuity",
+   "type": "mod",
+   "group": "visuals_extra",
+   "version_id": "eXGUs5sy",
+   "version_number": "3.0.0+1.21.neoforge",
+   "version_type": "release",
+   "date": "2024-12-10",
+   "file": "continuity-3.0.0+1.21.neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/1IjD5062/versions/eXGUs5sy/continuity-3.0.0%2B1.21.neoforge.jar",
+   "sha1": "0aecd2d043ac25299254623fafdd9129ab2ba9c2",
+   "sha512": "320b6def6073ce0ffc0ce2bd7cdb66324467ea3e7cec05508f32d78f65c60ff3e155394b94c60f62e059404ec0ca3fc6112987a5764a8f85241d3026a2ee4935",
+   "size": 1014626,
+   "deps": [
+    {
+     "project_id": "Aqlf1Shp",
+     "version_id": null,
+     "type": "required"
+    },
+    {
+     "project_id": "u58R1TMW",
      "version_id": null,
      "type": "required"
     }
@@ -2408,6 +2429,28 @@
    "size": 28289212,
    "deps": []
   },
+  "RnDXpaMX": {
+   "slug": "do-another-barrel-roll",
+   "title": "Do Another Barrel Roll",
+   "type": "mod",
+   "group": "owner_picks",
+   "version_id": "feCwbDyu",
+   "version_number": "3.8.2+1.21.1",
+   "version_type": "release",
+   "date": "2026-11-20",
+   "file": "DoAnotherBarrelRoll-3.8.2+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/RnDXpaMX/versions/feCwbDyu/DoAnotherBarrelRoll-3.8.2%2B1.21.1.jar",
+   "sha1": "1d8b11f7dcd34efd7fb69b68fe0174154decf96c",
+   "sha512": "4e0393020f6c80b7ada5db636d97e4bfb9e6d8a24a416b7321aa2914e659f8a20820c533da069d4fbd0105cbc680b23f95fbdc833c80f521034ce00ffb621dfd",
+   "size": 436446,
+   "deps": [
+    {
+     "project_id": "1eAoo2KR",
+     "version_id": null,
+     "type": "optional"
+    }
+   ]
+  },
   "BdT7bXL2": {
    "slug": "dont-punch-my-tacz",
    "title": "Don't Punch My TACZ",
@@ -2843,22 +2886,6 @@
    "sha1": "5fd97ee3a0a3bb8c223f26f196bdb5c9e9841923",
    "sha512": "eca787ad7c15819f9cb14e29a3748b49d0d2a6af01e3a18295293ccacac636090bf71d6756ac640b81f5079f21814e306493f6b94be35e6b8cef198363ecb337",
    "size": 811876,
-   "deps": []
-  },
-  "4H6sumDB": {
-   "slug": "euphoria-patches",
-   "title": "Euphoria Patches",
-   "type": "mod",
-   "group": "visuals_extra",
-   "version_id": "fqKNZqvM",
-   "version_number": "1.11.2-r5.10-neoforge",
-   "version_type": "release",
-   "date": "2026-11-20",
-   "file": "EuphoriaPatcher-1.11.2-r5.10-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/fqKNZqvM/EuphoriaPatcher-1.11.2-r5.10-neoforge.jar",
-   "sha1": "7503e6443074a72438d7d1b049dae3838ae3f202",
-   "sha512": "19adaa62567117fa239e19b80b04485ee7b9cbae158425dc788918e3d4e7cde4a8f4d9b181a4887b7174954de345b84d776b5b6e9803fc3b3a96699d705c90ca",
-   "size": 5331451,
    "deps": []
   },
   "RV1qfVQ8": {
@@ -3317,6 +3344,22 @@
    "sha1": "5bea89a1a038d24e5be1d14983e9c4ec08a6f52d",
    "sha512": "fc547b451e05d25271eb214fd10bf7a06975d41ee84ca107d3964012b91186b0716e3e6d9294730d7cb64301550ae46a94c2e637a1e728b5be1a722a391f5721",
    "size": 11953253,
+   "deps": []
+  },
+  "8yXsqoAM": {
+   "slug": "glowtone",
+   "title": "Glowtone: Shaderless Shaders",
+   "type": "mod",
+   "group": "visuals_extra",
+   "version_id": "hNl3GZQg",
+   "version_number": "1.0.3-beta1-mc1.21.1-NeoForge",
+   "version_type": "beta",
+   "date": "2026-07-16",
+   "file": "glowtone-neoforge-1.21.1-1.0.3-beta1.jar",
+   "url": "https://cdn.modrinth.com/data/8yXsqoAM/versions/hNl3GZQg/glowtone-neoforge-1.21.1-1.0.3-beta1.jar",
+   "sha1": "0537dc64b77f34f7d60b0da786c47eacda628588",
+   "sha512": "69fd8c8582232fb5d73f6a548e7576d612ddfb3f5be6f0d9852b9b9c6eacd9da33feecd0fd74223e82f0379c59385a956a2337e613ef9e3bb3a36ed12371f40a",
+   "size": 300768,
    "deps": []
   },
   "qEYs2G9A": {
@@ -4281,22 +4324,6 @@
     }
    ]
   },
-  "BUxf36AP": {
-   "slug": "mellow",
-   "title": "Mellow",
-   "type": "shader",
-   "group": "shaders",
-   "version_id": "DmXr7SxM",
-   "version_number": "3.5",
-   "version_type": "release",
-   "date": "2026-10-31",
-   "file": "Mellow v3.5.zip",
-   "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/DmXr7SxM/Mellow%20v3.5.zip",
-   "sha1": "9c309a5170ae555990cf2adfde71c7ac755f560c",
-   "sha512": "5828a84bec5c307a574e08e72e4aace4c59d2b0ad34a55e95c0922de3b67a29a27b834407e3aa5fb8c501a72e57ab37067e481f7c5da9ae25652624d4e776d3d",
-   "size": 1955122,
-   "deps": []
-  },
   "CVT4pFB2": {
    "slug": "melody",
    "title": "Melody",
@@ -4372,22 +4399,6 @@
      "type": "required"
     }
    ]
-  },
-  "1W98a849": {
-   "slug": "minecraft-comes-alive-reborn",
-   "title": "MCA Reborn",
-   "type": "mod",
-   "group": "core",
-   "version_id": "S2Ln2tIn",
-   "version_number": "7.7.36+1.21.1",
-   "version_type": "release",
-   "date": "2026-08-16",
-   "file": "mca-neoforge-7.7.36-beta.3+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/1W98a849/versions/S2Ln2tIn/mca-neoforge-7.7.36-beta.3%2B1.21.1.jar",
-   "sha1": "837241e4da732733c307b7385e14d9ec8e93182f",
-   "sha512": "d001d10a3c0481cfe25fb22b89b11608bf3cf1290139edd119f3f9bf8d544c369a5a0ea57293eeac3e1390b97f8ece6d2c85f84b753f54db33c4218545356a01",
-   "size": 12141510,
-   "deps": []
   },
   "k5mtpS2g": {
    "slug": "modded-coffee-gui",
@@ -4983,6 +4994,22 @@
    "size": 174972,
    "deps": []
   },
+  "3qAYkBMB": {
+   "slug": "polytone",
+   "title": "Polytone",
+   "type": "mod",
+   "group": "visuals_extra",
+   "version_id": "Ty5Aowoi",
+   "version_number": "1.21-5.3.8",
+   "version_type": "release",
+   "date": "2026-11-09",
+   "file": "polytone-1.21-5.3.8-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/3qAYkBMB/versions/Ty5Aowoi/polytone-1.21-5.3.8-neoforge.jar",
+   "sha1": "e9814fe5f81b66e1017a74ba5f8df1669b9ac2b4",
+   "sha512": "35a74af530df7819c0cb6877b51e094bd1738732a36f5c32f5e515172753acc2c10d9107d67d712fd6b946960c931d727029e8a9c1dfa84c31930e026d96b4e2",
+   "size": 1806379,
+   "deps": []
+  },
   "aaRl8GiW": {
    "slug": "prickle",
    "title": "Prickle",
@@ -5282,6 +5309,22 @@
     }
    ]
   },
+  "1Fxnt8na": {
+   "slug": "sable-chunk-guard",
+   "title": "Sable Chunk Guard",
+   "type": "mod",
+   "group": "stability",
+   "version_id": "aftA84Bf",
+   "version_number": "1.0.0",
+   "version_type": "release",
+   "date": "2026-05-27",
+   "file": "sable-chunk-guard-1.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/1Fxnt8na/versions/aftA84Bf/sable-chunk-guard-1.0.0.jar",
+   "sha1": "5920e2c484821d65c68739508bff01b9a2b471a3",
+   "sha512": "4ab1c49dbeabd35c4aeef0d6228b9e1a3ee4881c17fee9e6251a76238fe4d196cb5371a2558a9f799ee098f269316f3a1194a69196b27b93ee138ab600d1b7c1",
+   "size": 34048,
+   "deps": []
+  },
   "sZbcIrJb": {
    "slug": "sablecompat",
    "title": "Sable: Physics Compat",
@@ -5296,6 +5339,22 @@
    "sha1": "ca5753e923c501acf43ff0d2fcf09f32240504c3",
    "sha512": "8da8791d255aeae21ecc201318b2c670e594984fa0ce726bfce8a4f27e8983c50c7152e93cf68a389b7d06711e85bcfef925eea0a00a39dd6718db89326ec494",
    "size": 25334,
+   "deps": []
+  },
+  "AHWuQm7l": {
+   "slug": "sea-level-sand",
+   "title": "Wet Sand",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "1OiSoBX2",
+   "version_number": "1",
+   "version_type": "release",
+   "date": "2025-09-17",
+   "file": "Wet Sand.zip",
+   "url": "https://cdn.modrinth.com/data/AHWuQm7l/versions/1OiSoBX2/Wet%20Sand.zip",
+   "sha1": "02b6792e7cb3b62a72520b1f14ef652e9ca2e238",
+   "sha512": "11d6f8e177b44ccbfbf622f13b67cf7164c1f4e8255915eab30c2bd828325c19ee660172d2eabb10a75b083135bbad16959357132e61bc79488469b651af02ce",
+   "size": 715661,
    "deps": []
   },
   "fuuu3xnx": {
@@ -5383,6 +5442,22 @@
    "size": 62900,
    "deps": []
   },
+  "3iFwlaWN": {
+   "slug": "smooth-third-person-camera",
+   "title": "Smooth Third Person Camera (STPC)",
+   "type": "mod",
+   "group": "recording",
+   "version_id": "cEYJ3Yym",
+   "version_number": "2.0.0+mc1.21.1-neoforge",
+   "version_type": "release",
+   "date": "2026-10-08",
+   "file": "smooththirdpersoncamera-mc1.21.1-neoforge-2.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/3iFwlaWN/versions/cEYJ3Yym/smooththirdpersoncamera-mc1.21.1-neoforge-2.0.0.jar",
+   "sha1": "2edef5b9e808d541c7511aa1cd6c823ee39c5da2",
+   "sha512": "e26a3037ece0b44d25d5d3daecc50d8be79fd449dc5abc3808c796ab887716db3e424daef384629c04595bab353fcd6e953ba4d8021220863f3816fda61fc08e",
+   "size": 861579,
+   "deps": []
+  },
   "AANobbMI": {
    "slug": "sodium",
    "title": "Sodium",
@@ -5429,6 +5504,28 @@
      "version_id": null,
      "type": "optional"
     },
+    {
+     "project_id": "AANobbMI",
+     "version_id": null,
+     "type": "required"
+    }
+   ]
+  },
+  "EIa1eiMm": {
+   "slug": "sodium-shadowy-path-blocks",
+   "title": "Sodium Shadowy Path Blocks (SSPB)",
+   "type": "mod",
+   "group": "visuals_extra",
+   "version_id": "FpMmigWq",
+   "version_number": "4.1.0-neoforge",
+   "version_type": "release",
+   "date": "2026-05-25",
+   "file": "sodium-shadowy-path-blocks-neoforge-4.1.0.jar",
+   "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/FpMmigWq/sodium-shadowy-path-blocks-neoforge-4.1.0.jar",
+   "sha1": "315891dcf8459a53fe263d985073bef619c360d0",
+   "sha512": "65c8cd1372201384b978bbec3a844e0fd706f9bda851bc5faf8e280a89951ae3b99b7dee2ce2434ec401e97a7cb968b829de264d2603d722faf1e6161e38841a",
+   "size": 79200,
+   "deps": [
     {
      "project_id": "AANobbMI",
      "version_id": null,
@@ -5667,6 +5764,22 @@
     }
    ]
   },
+  "qwvI41y9": {
+   "slug": "sparsestructures",
+   "title": "Sparse Structures",
+   "type": "mod",
+   "group": "worldgen",
+   "version_id": "MoJZpi20",
+   "version_number": "3.0",
+   "version_type": "release",
+   "date": "2025-04-23",
+   "file": "sparsestructures-neoforge-1.21.1-3.0.jar",
+   "url": "https://cdn.modrinth.com/data/qwvI41y9/versions/MoJZpi20/sparsestructures-neoforge-1.21.1-3.0.jar",
+   "sha1": "daa7235c52c822524e9a4edd8b382a68ec78b1f8",
+   "sha512": "adef915104fe7a010b7e3305f3bb85c3336cc764fb2b8c6dfec3b749e08d0d0b7d36b6ca470699ec85ba2474d6c726d96a2bb9c1952668202d9dfe0382fbdae9",
+   "size": 117743,
+   "deps": []
+  },
   "zrzYrlm0": {
    "slug": "spawn-animations",
    "title": "Spawn Animations",
@@ -5858,6 +5971,22 @@
      "type": "required"
     }
    ]
+  },
+  "YSIJ1xkc": {
+   "slug": "sunbathing-godrays",
+   "title": "Sunbathing Godrays",
+   "type": "resourcepack",
+   "group": "resourcepacks",
+   "version_id": "BCBPz0lY",
+   "version_number": "1.11",
+   "version_type": "release",
+   "date": "2026-09-16",
+   "file": "sunbathing-v1.11.zip",
+   "url": "https://cdn.modrinth.com/data/YSIJ1xkc/versions/BCBPz0lY/sunbathing-v1.11.zip",
+   "sha1": "f4710fd00269ab017282edcbe8872f22d565765e",
+   "sha512": "1594b507f130b570aec6340bf19f5f5e09d510ec2439dbaab868d56d71893ae9541edc5cbf31ef379c43bf98c71938df51465d38ba733246c3c2a2ea5fe4b5f0",
+   "size": 347493,
+   "deps": []
   },
   "LN9BxssP": {
    "slug": "supermartijn642s-config-lib",
@@ -6248,28 +6377,6 @@
    "size": 1773645,
    "deps": []
   },
-  "yTjEgNSm": {
-   "slug": "wavify",
-   "title": "Wavify",
-   "type": "mod",
-   "group": "visuals_extra",
-   "version_id": "K2vDjnTn",
-   "version_number": "1.5.0",
-   "version_type": "release",
-   "date": "2026-11-15",
-   "file": "wavify-1.5.0-1.21.1-neo.jar",
-   "url": "https://cdn.modrinth.com/data/yTjEgNSm/versions/K2vDjnTn/wavify-1.5.0-1.21.1-neo.jar",
-   "sha1": "4478fd36d7b2c3833981265df01a6ed2fbf9cf60",
-   "sha512": "ac5fc588f1d64466baf1a3e1abba010a16c74e2bfb08c76e4784744a551591329791f0978a5cb37300c2b850fd8a34549ce2d044ffcaffbfc8104b029f191d50",
-   "size": 1771957,
-   "deps": [
-    {
-     "project_id": "9s6osm5g",
-     "version_id": null,
-     "type": "optional"
-    }
-   ]
-  },
   "LOpKHB2A": {
    "slug": "waystones",
    "title": "Waystones",
@@ -6387,33 +6494,6 @@
      "project_id": "gF3BGWvG",
      "version_id": null,
      "type": "optional"
-    }
-   ]
-  },
-  "31zVNrFa": {
-   "slug": "xaeros-minimap-and-waystones-compatibility",
-   "title": "Xaero's Minimap and Waystones Compatibility",
-   "type": "mod",
-   "group": "compat_round2",
-   "version_id": "a9Bd2vYa",
-   "version_number": "1.0.1",
-   "version_type": "release",
-   "date": "2025-12-27",
-   "file": "xaerowaystonescompatibility-neoforge-1.21-[1-10]-1.0.1.jar",
-   "url": "https://cdn.modrinth.com/data/31zVNrFa/versions/a9Bd2vYa/xaerowaystonescompatibility-neoforge-1.21-%5B1-10%5D-1.0.1.jar",
-   "sha1": "03c6e11cff63c70dc7135f199a09b8ccdfb347bb",
-   "sha512": "1c2f265fa46cc43d3c3966c52ad8183a6a576ea9656851f3edeba1ec13caa015b01aefb5affad329cc223195ea149a2069705abb45c2eeba7ca58ed79cb60a9f",
-   "size": 13168,
-   "deps": [
-    {
-     "project_id": "1bokaNcj",
-     "version_id": null,
-     "type": "required"
-    },
-    {
-     "project_id": "LOpKHB2A",
-     "version_id": null,
-     "type": "required"
     }
    ]
   },

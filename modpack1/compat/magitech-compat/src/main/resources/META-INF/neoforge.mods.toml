@@ -4,13 +4,19 @@ license = "MIT"
 
 [[mods]]
 modId = "magitech_compat"
-version = "1.0.1"
+version = "1.0.6"
 displayName = "Magitech Compat"
 authors = "Vladzenn"
-description = '''Small client-side fixes between mods in the Magitech modpack. Lets Mellow compile alongside Contraption Lights Fixes by completing its clfixes_shade shader patch when a shader pack leaves it undefined.'''
+description = '''Small client-side fixes between mods in the Magitech modpack. Lets Mellow compile alongside Contraption Lights Fixes; fixes and speeds up Create: Sky's clouds (correct depth under shaders and with Distant Horizons, half-resolution near clouds, no GPU stalls, no double pass with Ars Nouveau); paints Ars Nouveau's Sky Weave texture only while one is on screen; caches Punchy's item-blacklist lookups; trims per-frame and per-tick work in Atmospherics, Subtle Effects and KubeJS without changing what you see; with a shader pack on, skips Polytone's post chains (Sunbathing's godrays) for speed.'''
 
 [[mixins]]
 config = "magitech_compat.mixins.json"
+
+[[mixins]]
+config = "magitech_compat.createsky.mixins.json"
+
+[[mixins]]
+config = "magitech_compat.othermods.mixins.json"
 
 [[dependencies.magitech_compat]]
 modId = "neoforge"

@@ -1,0 +1,65 @@
+// ### THE MOD REQUIRES A RESTART OF THE GAME TO APPLY CHANGES ###
+// Magitech (owner, 2026-11-30): about half as many of the common overworld surface structures ("just half the structure
+// density"; airships, Nature's Compass and Explorer's Compass make them easy to find, and Distant Horizons shows them from far
+// away). Only sets placed every 48 chunks or closer are listed; rare ones (woodland mansions, boss lairs, spacing over 48),
+// villages, ocean monuments, Alex's Caves, other dimensions and Aquamirae's ice terrain stay at 1. Sparse Structures truncates the new spacing
+// to whole chunks, so 1.4 keeps 51-56% of each set. Measured before: median 37 surface structures per 1000x1000 blocks per
+// overworld biome (exports/perf-0.1.31/density136). Applies to new chunks only.
+{
+  "spreadFactor": 1,
+  // off: keep every mod's own salt, so structures that already generated keep their positions in existing worlds
+  "idBasedSalt": false,
+  "customSpreadFactors": [
+    { "structure": "aquamirae:pirate_outpost", "factor": 1.4 },
+    { "structure": "aquamirae:pirate_shelter", "factor": 1.4 },
+    { "structure": "aquamirae:pirate_ship", "factor": 1.4 },
+    { "structure": "aquamirae:shipwreck", "factor": 1.4 },
+    { "structure": "ars_additions:ruined_portal", "factor": 1.4 },
+    { "structure": "ars_nouveau:wilden_den_set", "factor": 1.4 },
+    { "structure": "betterdeserttemples:desert_temples", "factor": 1.4 },
+    { "structure": "betterjungletemples:jungle_temples", "factor": 1.4 },
+    { "structure": "betterwitchhuts:witch_circle", "factor": 1.4 },
+    { "structure": "betterwitchhuts:witch_hut", "factor": 1.4 },
+    { "structure": "cataclysm:abandoned_structures", "factor": 1.4 },
+    { "structure": "cataclysm:desert_structures", "factor": 1.4 },
+    { "structure": "croaks:outpost", "factor": 1.4 },
+    { "structure": "croaks:purple_mushroom", "factor": 1.4 },
+    { "structure": "explorify:badlands_pyramids", "factor": 1.4 },
+    { "structure": "explorify:black_spirals", "factor": 1.4 },
+    { "structure": "explorify:campsites", "factor": 1.4 },
+    { "structure": "explorify:dark_forest_settlements", "factor": 1.4 },
+    { "structure": "explorify:desert_shrines", "factor": 1.4 },
+    { "structure": "explorify:farmsteads", "factor": 1.4 },
+    { "structure": "explorify:guide_posts", "factor": 1.4 },
+    { "structure": "explorify:mangrove_huts", "factor": 1.4 },
+    { "structure": "explorify:mausoleums", "factor": 1.4 },
+    { "structure": "explorify:ruins", "factor": 1.4 },
+    { "structure": "explorify:supply_caches", "factor": 1.4 },
+    { "structure": "explorify:taverns", "factor": 1.4 },
+    { "structure": "explorify:watchtowers", "factor": 1.4 },
+    { "structure": "hedges_bestiary:dawn_dove_nest", "factor": 1.4 },
+    { "structure": "hedges_bestiary:plombo_territory", "factor": 1.4 },
+    { "structure": "hedges_bestiary:zappet_roost", "factor": 1.4 },
+    { "structure": "hybrid_aquatic:whale_falls", "factor": 1.4 },
+    { "structure": "igcah:hangar", "factor": 1.4 },
+    { "structure": "legendary_monsters:frostbitten_temple", "factor": 1.4 },
+    { "structure": "legendary_monsters:mossy_temple", "factor": 1.4 },
+    { "structure": "legendary_monsters:ruined_pyramid", "factor": 1.4 },
+    { "structure": "legendary_monsters:skeletosaurus_nest", "factor": 1.4 },
+    { "structure": "minecraft:desert_pyramids", "factor": 1.4 },
+    { "structure": "minecraft:igloos", "factor": 1.4 },
+    { "structure": "minecraft:jungle_temples", "factor": 1.4 },
+    { "structure": "minecraft:ocean_ruins", "factor": 1.4 },
+    { "structure": "minecraft:pillager_outposts", "factor": 1.4 },
+    { "structure": "minecraft:ruined_portals", "factor": 1.4 },
+    { "structure": "minecraft:shipwrecks", "factor": 1.4 },
+    { "structure": "minecraft:swamp_huts", "factor": 1.4 },
+    { "structure": "mowziesmobs:frostmaw_spawns", "factor": 1.4 },
+    { "structure": "mowziesmobs:umvuthana_groves", "factor": 1.4 },
+    { "structure": "mythsandlegends:scorched_nest", "factor": 1.4 },
+    { "structure": "ribbits:ribbit_village", "factor": 1.4 },
+    { "structure": "spider_overhaul:birch_spidernest", "factor": 1.4 },
+    { "structure": "supplementaries:galleons", "factor": 1.4 },
+    { "structure": "the_day_of_the_beast:demon_invocation_structure", "factor": 1.4 }
+  ]
+}

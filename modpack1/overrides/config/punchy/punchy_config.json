@@ -174,7 +174,8 @@
     "createdieselgenerators:chemical_sprayer_lighter",
     "exposure:camera",
     "minecraft:brush",
-    "artifacts:umbrella"
+    "artifacts:umbrella",
+    "have_a_smoke_mod"
   ],
   "blacklistApplyDualHanded": {
     "tacz:modern_kinetic_gun": false,
@@ -313,7 +314,8 @@
     "createdieselgenerators:chemical_sprayer_lighter": false,
     "exposure:camera": false,
     "minecraft:brush": false,
-    "artifacts:umbrella": false
+    "artifacts:umbrella": false,
+    "have_a_smoke_mod": false
   },
   "animationPackSelections": {},
   "animationPackTypeSelections": {},

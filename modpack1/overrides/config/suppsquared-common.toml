@@ -1,0 +1,6 @@
+[features]
+	#Enable plaques
+	plaques = true
+	#Enable lanterns
+	# Magitech: off (owner, 2026-11-30): the brass, copper and crimson lanterns have no 3D model in Better Lanterns
+	lanterns = false

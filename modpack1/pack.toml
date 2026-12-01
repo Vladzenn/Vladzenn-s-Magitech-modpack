@@ -1,11 +1,12 @@
 name = "Modpack 1"
-version = "0.1.26"
+version = "0.1.37"
 summary = "A colony builder with magitech and a lot of exploration"
 minecraft = "1.21.1"
 loader = "neoforge"              # Phase 1: Create, Aeronautics and Ars are NeoForge-only on 1.21.1; MineColonies is NeoForge/Forge (brief.md)
 starter = "1.21.1"               # pulls in Creation guide/starter/1.21.1 (perf, visual, QoL mods, resource packs, configs, options)
 exclude = ["fresh-animations"]   # re-added in [resourcepacks] below so its add-on packs can sit above it
-fabric_via_connector = ["flashback"]  # owner opted into Connector for this pack's recording tools
+fabric_via_connector = ["flashback"]  # owner opted into Connector for this pack's recording tools. Continuity (2026-11-27) uses its
+# NeoForge listing, which is the Fabric mod with Connector as a declared dependency (the file QA tested)
 # (TooManyRecipeViewers -> JEI, and Sodium Dynamic Lights -> LambDynamicLights with RSO back, are fixed in the starter, 2026-11-25)
 
 [pins]                           # boot test 2026-11-25
@@ -24,14 +25,15 @@ modded-coffee-gui = "U4oPqOuj"  # Modded Coffee GUI 1.16.0
 handson-furniture = "iK8C5VFU"  # Hands-On Furniture 1.2.1 for NeoForge 1.21.1
 handson-vanilla = "Jolqu5p6"    # Hands-On Vanilla 1.2.5 for NeoForge 1.21.1
 diegesis-api = "qdHilqgt"      # 1.0.0-beta.19.3 satisfies Hands-On Vanilla's beta.19.1 minimum
+sea-level-sand = "1OiSoBX2"    # Wet Sand v1: v2 and v3 are tagged 1.21.1 but use the 1.21.9+ pack.mcmeta (min_format 75), which 1.21.1 drops
 
 [ignore_deps.neoforge]
 flashback = ["fabric-api"]      # Connector pulls in Forgified Fabric API, which supplies the same mod ID
+continuity = ["fabric-api"]     # same: Forgified Fabric API (already in for Flashback) supplies it
 
 # DRAFT for Checkpoint B (2026-11-24). Research: research-worldgen.md, research-core.md.
 # CurseForge-only jars go in overrides/mods/ by hand (the builder can't fetch or check them):
 #   MineColonies, Structurize, BlockUI, Domum Ornamentum, MultiPiston, StyleColonies,
-#   MCA x MineColonies Integration (colonists get MCA's human models, genetics and dialogue; needs MCA 7.7.36+),
 #   ColonyRank 2.0.1 (colony progression scoreboard, requires MineColonies and Fzzy Config):
 #   https://www.curseforge.com/minecraft/mc-mods/colonyrank-minecolonies-addon/files/8880885
 #   Refurbished Furniture 1.0.22 (functional furniture for colony homes, required by Hands-On Furniture):
@@ -53,8 +55,45 @@ flashback = ["fabric-api"]      # Connector pulls in Forgified Fabric API, which
 #   https://www.curseforge.com/minecraft/mc-mods/create-sky): big 3D block clouds you can fly through, cloud shadows, light
 #   shafts and local storms (server-side too), clouds out to the Distant Horizons range. Replaces Better Clouds. QA: renders
 #   with shaders off and under Mellow; FPS in the cloud scene 92/86 off and 59/46 Mellow (Better Clouds: 124/154, 98/143).
-#   Owner tunes heights and looks in game.
-#   Magitech Compat 1.0.1 (our own, MIT, client-side; source and build script in modpack1/compat/magitech-compat):
+#   0.1.27: patched by Magitech Compat 1.0.2 (soft contact with terrain, Mellow colour grade) and tuned from real cloud
+#   data in overrides/config/createsky-client.toml and createsky-server.toml (see changes.md). Config screen: Mods ->
+#   Create: Sky -> Config.
+#   Whitecap 2.4.2 (owner's pick 2026-11-26, "Realistic Waves"; CurseForge only, MIT, SHA-256 788f6c88...a87e):
+#   real ocean swell and breaking surf drawn in its own render pass (works under Sodium; Iris, Distant Horizons and
+#   Wakes compat built in). Server side it floats boats and Sable ships on the swell. Settings in Sodium's video menu.
+#   Wakes 1.4.1 for NeoForge (owner's pick 2026-11-26; Leclowndu93150's port, CurseForge only, MIT, SHA-256
+#   120b9547...3dcd, source https://github.com/Leclowndu93150/Wakes): wakes and splashes behind boats, swimmers and
+#   Sable ships. Whitecap detects it and lays the trails on its swell.
+#   Have A Smoke 1.0.1 (owner's pick 2026-11-28; CurseForge only, ARR, SHA-256 7f10995c...f115,
+#   https://www.curseforge.com/minecraft/mc-mods/have-a-smoke/files/9157647): cigarettes, cigars, lighters and ashtrays
+#   with smoke particles and small buffs. Needs YACL (already in the pack). Boot-tested clean with Punchy.
+#   FrameGen 2.0 removed 2026-11-30 (owner): flickered with shaders off, and the owner suspects it of stopping Distant
+#   Horizons' LODs from coming back after shaders were switched off. Interframe, GGTU and Purescale were tested earlier
+#   and left out (see changes.md).
+#   Magitech Compat 1.0.6 (our own, MIT, client-side; source and build script in modpack1/compat/magitech-compat).
+#   Render-thread trims (1.0.5, 2026-11-29; QA in exports/perf-0.1.31): during the ambient-block pass the camera-underwater
+#   answer Atmospherics asks for ~1,300 times a tick is worked out once (4.9% of the render thread -> 0); Subtle Effects'
+#   biome effects roll their spawn chance before the shape, fluid and biome lookups (same odds, 2.2% -> 0.35%); KubeJS
+#   skips its highlight buffers while nothing is highlighted (0.8% -> 0). About +6% FPS under Mellow on average over
+#   three in-game on/off passes, fewer slow frames, nothing visible changes.
+#   Sunbathing under shaders (1.0.6, owner's choice 2026-11-29: "trade it for FPS"): with a shader pack on, Polytone's
+#   post chains and depth copy are skipped, so Sunbathing's godrays, lens flare, shadows and depth of field are off under
+#   Mellow (its warm glow on clouds near the sun cost ~7% FPS there); with shaders off Sunbathing works as before.
+#   Create: Sky fixes and speed-ups (1.0.4, 2026-11-28): clouds no longer show behind land seen from above (Distant
+#   Horizons distances under Iris rebuilt with Iris's DH projection; Create: Sky kept out of Ars Nouveau's Sky Weave pass,
+#   which made it draw every cloud twice and cut its own clouds with shaders off); nearby clouds traced at half
+#   resolution and upsampled with a full-resolution depth test; its sky-colour readback pipelined with GPU fences (no
+#   CPU stall); its terrain height map rescanned every 4th frame with shaders off and not at all with a shader pack
+#   (only shaders-off shadows use it).
+#   Other mods (1.0.4): Ars Nouveau's Sky Weave sky texture is only painted while a Sky Weave block is on screen (it
+#   re-rendered sky, clouds and rain every frame); Punchy's item-blacklist answer is cached per item (it lower-cased and
+#   pattern-matched every entry several times a frame).
+#   Create: Sky shader patches (since 1.0.2): text patches to its cloud GLSL as Create: Sky reads it (GlProgram.read), only our own
+#   snippets, each skipped if its anchor line is gone: clouds fade out over the last ~24 blocks before the terrain behind
+#   them instead of ending in hard slabs (fixes clouds shredded by leaves and cut flat by hills, in both shader modes),
+#   and with a shader pack on, a colour grade (40% saturation, 0.86 exposure, soft shoulder, stronger distance haze),
+#   because Create: Sky draws after the pack's own grading and came out cyan and blown out under Mellow.
+#   Mellow fix (1.0.1):
 #   Contraption Lights Fixes (inside Contraption Lights 1.6.0) adds `#define iris_Color clfixes_shade(iris_Color)` near the
 #   top of Iris terrain shaders but, with Mellow, defines clfixes_shade ~15,000 characters after its first use, so Mellow
 #   failed to compile ("undefined variable clfixes_shade") and Iris switched shaders off. The mod adds a forward declaration
@@ -66,7 +105,8 @@ flashback = ["fabric-api"]      # Connector pulls in Forgified Fabric API, which
 fdlib = "Library Qliphoth Awakening needs but doesn't declare on Modrinth"
 
 [core]                           # key = Modrinth slug, value = why it's here
-minecraft-comes-alive-reborn = "Villagers with personalities, relationships and families: the social side of the colony fantasy"
+# minecraft-comes-alive-reborn removed 2026-11-28 (owner): it kept the player on a default skin instead of the SKlauncher
+# skin; villagers and colonists should look human through resource packs instead. MCA x MineColonies went with it.
 create = "The tech half of magitech: machines, automation, logistics"
 create-aeronautics = "Airships for exploring the big world and linking colonies"
 ars-nouveau = "Spell crafting and magical automation (the magic half of magitech)"
@@ -75,8 +115,9 @@ ars-nouveau = "Spell crafting and magical automation (the magic half of magitech
 lithosphere = "Terrain shaper: continents, cinematic mountains, karst, river valleys, rain shadow"
 wwoo = "Overhauls the 53 vanilla biomes: realistic forests with 75 tree types (taller trees, room to walk), undergrowth, smoother transitions; vanilla blocks only. Ships Lithosphere and Vanilla Backport compatibility (owner's pick 2026-11-26, replacing Nature's Spirit)"
 # natures-spirit, vb-compat removed 2026-11-26 (owner): NS too cluttered; WWOO + Lithosphere instead. New world.
-improved-village-placement = "Villages only on flat ground (Lithosphere's mountains); villages matter for MCA"
-genesis-world-previewer-pregenerator = "Biome/structure map on Create New World, pick spawn, pre-generate chunks before entering the world"
+improved-village-placement = "Villages only on flat ground (Lithosphere's mountains)"
+genesis-world-previewer-pregenerator = "Biome/structure map on Create New World, pick spawn, pre-generate chunks before entering the world. Default radius 32 chunks (~14 min on the owner's PC; overrides/config/genesis-client.toml), 4 chunks in flight (8 was slower in QA 2026-12-01)"
+sparsestructures = "About half as many common overworld surface structures (owner 2026-11-30; first planned 2026-11-26 and never applied): 51 sets placed every 48 chunks or closer get factor 1.4 in overrides/config/sparsestructures.json5; rare ones, villages, ocean monuments, Alex's Caves and other dimensions unchanged; idBasedSalt off so existing structures keep their places. Server-side"
 
 [seasons_time]
 ecliptic-seasons = "Seasons: 24 solar terms, gradual snow, seasonal weather; handles DH by itself. Turn off DynamicDaylightDuration"
@@ -204,6 +245,12 @@ neruina = "Stops a ticking-entity crash from killing the world (Create Plus)"
 packet-fixer = "Raises packet limits for big modpacks (Create Plus)"
 crash-assistant = "Readable crash screen (Fresh & Smooth, Fabulously Optimized)"
 create-smart-bounds = "Tighter Create block hitboxes (Create Plus)"
+sable-chunk-guard = "Stops Sable from making the server load or generate a chunk on the spot: its physics reads a chunk that isn't loaded yet as air and waits, instead of freezing the server (owner's pick 2026-12-01). Ely's World's first minutes froze the server for 15-70 s at a time (blocks wouldn't break): a block change at the edge of the loaded area made Sable read the next chunk, which got generated on the server thread, whose own block changes did the same to the next one. 1.0.0 (2026-05-27, ARR, server and client) declares Sable 1.2.2+; its three patch targets checked present in our Sable 2.0.6"
+# c2me-neoforge (0.4.0-alpha.0.124, default 5 threads) tested again 2026-12-01 with Sable Chunk Guard and left out
+#   (exports/gen-0.1.37): new land ~1.6-2x faster, but 1-5 server freezes of up to 8.6 s in the first minute at spawn,
+#   FPS ~40 there and -28% while flying into new land, and the same seed gave different terrain from run to run
+# async-locator-refined tried and left out 2026-11-29 (QA A/B in exports/fix-0.1.31): /locate still froze the server
+#   66 s (61 s without it), and a shipwreck treasure map came out as an empty map where vanilla found the treasure
 
 [recording]                      # the owner records gameplay
 freecam = "Detached camera for shots (Fresh & Smooth, Vanilla Perfected)"
@@ -211,6 +258,7 @@ better-f1-reborn = "Cleaner F1 hidden-HUD mode for screenshots and recording"
 flashback = "Record gameplay and reframe it afterwards for B-roll and cinematic shots"
 connector = "Loads the Fabric build of Flashback on NeoForge"
 flashback-neoforge-fixed = "Preserves Create contraptions and Aeronautics airships in Flashback replays"
+smooth-third-person-camera = "Smooths the third-person camera's follow (owner's pick 2026-11-28, for recording). Ships its own compat layer for other camera mods; boot-tested with Camera Overhaul, Do Another Barrel Roll and Freecam"
 
 [building]
 chunk-loaders = "Keep selected farm and Create machinery chunks ticking while you explore"
@@ -218,7 +266,7 @@ supplementaries = "Vanilla+ blocks and items: jars, signposts, weather vanes (co
 amendments = "Vanilla block tweaks by the Supplementaries author (Create Plus)"
 supplementaries-squared = "Extra Supplementaries content (owner's cool-mods list)"
 emf-compat-supplementaries = "Supplementaries poses with EMF player models"
-handcrafted = "Furniture for colony and MCA homes"
+handcrafted = "Furniture for colony homes"
 handson-furniture = "Open and stock Refurbished Furniture appliances and storage directly in-world"
 handson-vanilla = "Use vanilla crafting tables, furnaces and other workstations directly in-world"
 forgematica = "Litematica's NeoForge port (owner's request): schematic previews, placement guides, area tools. createmod.com .nbt files also work with Create's own Schematicannon"
@@ -241,6 +289,7 @@ arsdelight = "Ars Nouveau x Farmer's Delight food"
 slice-and-dice = "Create automates Farmer's Delight cooking (Create Plus)"
 # farmers-cutting-natures-spirit removed with Nature's Spirit (2026-11-26)
 alexs-mobs-continued-delight = "Alex's Mobs food works with Farmer's Delight"
+brewin-and-chewin = "Fermenting addon for Farmer's Delight: a keg for beers, wines, ciders and cheeses (owner's pick 2026-11-28). Carries its own Greenhouse Config library; boot-tested clean"
 
 [magic_addons]
 ars-additions = "Ars Nouveau quality-of-life additions"
@@ -256,9 +305,15 @@ unusual-fish = "Fictional fish and sea creatures (owner's request); different st
 vanity = "VanitySlots: vanity armor slots (owner's request). Needs Accessories (beta) beside Curios; 1.21.1 build is from 2024: boot-test"
 
 [visuals_extra]
-euphoria-patches = "Complementary shader add-on: better rain, wet surfaces, more effects (Fresh & Smooth)"
-wavify = "Ambient waves on beaches, oceans and rivers (owner's cool-mods list)"
+# euphoria-patches removed 2026-11-30: Complementary now runs as a shadows-only profile, so its extra rain, wet-surface
+# and sky effects would all be switched off anyway (and it made a second copy of the shader to pick from)
+# wavify removed 2026-11-27 (owner): Whitecap does the shoreline job on the water itself; Wavify's wave objects clipped
+# against Whitecap's moving surface and put waves on rivers, which the owner wants calm
 thunderhead = "Cinematic lightning and thunder (owner's cool-mods list; brand new, 1 build)"
+polytone = "Resource-pack driven post shaders; needed by Sunbathing Godrays (owner's pick 2026-11-27)"
+continuity = "Connected textures in the OptiFine CTM format, needed by Wet Sand (owner, 2026-11-27). Fabric mod through Connector (6 reference packs use it); also connects glass by default"
+sodium-shadowy-path-blocks = "Brings back vanilla-like soft shading on paths, slabs, stairs and farmland next to full blocks, which Sodium drops (owner's pick 2026-11-30 for better lighting without shaders; Fabulously Optimized, Vanilla Perfected)"
+glowtone = "Shaderless glow: lava, glowstone, torches, redstone and similar blocks and items glow in the dark, with Create contraption and Sable support (owner's pick 2026-11-30; the 1.21.1 build is an experimental beta)"
 
 [tuning]
 kubejs = "Recipe and progression tweaks in Phase 6"
@@ -267,14 +322,13 @@ kubejs = "Recipe and progression tweaks in Phase 6"
 darkMojangStudiosBackground = true   # black instead of red Mojang loading screen, to match the branded loading art
 simulationDistance = 10            # Create: Hostile Skies requires 10 chunks
 renderDistance = 10
-fov = 0.75
+fov = 0.475                        # owner's live FOV (2026-11-30), about 89 degrees
 maxFps = 60
 guiScale = 3
-renderClouds = '"true"'             # Fancy clouds, used by Better Clouds
-"key_iris.keybind.reload" = "key.keyboard.unknown"
-"key_zume.zoom" = "key.keyboard.c"
-"key_chunkloaders.keys.open_screen" = "key.keyboard.z"
-"key_gui.xaero_enlarge_map" = "key.keyboard.unknown"
+renderClouds = '"true"'             # Fancy clouds (Create: Sky ignores this option; its own config turns it on or off)
+# Keybinds: the owner's whole setup (324 keys, harvested from the live instance 2026-11-30) is in
+# overrides/config/defaultoptions/keybindings.txt, which the builder ships as Default Options' key defaults.
+# Edit binds there; key_ lines here only fill in keys that file doesn't list.
 
 [branding]                       # owner asked for a proper menu, 2026-11-25. Art: branding/CODEX_PROMPT.md -> branding/art/
 fancymenu = "Custom title screen, window title and icon for Vladzenn's Magitech (Cobbleverse uses it)"
@@ -285,7 +339,8 @@ drippy-loading-screen = "Custom loading screens, including NeoForge's early load
 [compat_round2]
 jade-addons-forge = "Jade shows more for Create, Farmer's Delight and other mods"
 # vb-mob-variants-compat removed with Nature's Spirit (2026-11-26)
-xaeros-minimap-and-waystones-compatibility = "Activated waystones become Xaero's waypoints"
+# xaeros-minimap-and-waystones-compatibility removed 2026-11-29: 1.0.1 crashes on activating a waystone with Xaero's
+#   Minimap 26.6.0 (NoSuchFieldError ENCHANT_COLORS); Xaero's Minimap shows waystones as waypoints on its own
 polymorph = "Choose between conflicting recipes (many mods share inputs)"
 ars-polymorphia = "Polymorph support for Ars Nouveau's storage lecterns"
 clumps = "Merges XP orbs (Enchantment Industry, mob farms)"
@@ -335,6 +390,7 @@ pulse-trims = "Armor trims glow and pulse"
 handson-delight = "Farmer's Delight cooking happens in-world with your hands"
 endrem = "End Remastered: 16 custom eyes found across the world open the End portal"
 tree-physics = "Cut trees fall with Sable physics (we already run Sable for Aeronautics). Fallen trees despawn after 10 min (overrides/config/treephysics-common.toml)"
+do-another-barrel-roll = "Plane-style elytra flight with pitch, yaw and roll (owner's pick 2026-11-26). Native NeoForge port of Do a Barrel Roll: no Fabric API or Connector. Its toggle key is unbound (I already has five binds); Camera Overhaul's flying roll and pitch are zeroed so the two cameras don't stack"
 # simple-hats removed 2026-11-26 (owner): Hat Grab-Bags dropped from 1 in 5 mob kills and 1 in 4 chests; no cosmetic replacement for now
 
 [datapacks]                      # Modrinth datapack files, loaded into every world by Moonlight's global datapacks folder
@@ -348,17 +404,24 @@ crafting-tweaks = "Rotate, balance and clear the crafting grid"
 enchantment-descriptions = "Explains enchantments: Ars, Vanilla Backport, Alex's Caves and others add many"
 item-borders = "Rarity-coloured item borders"
 
-[shaders]                        # owner: Mellow on by default (2026-11-26); the starter's Complementary stays installed as an alternative
-mellow = "Default shader: painterly and light on the GPU, with Distant Horizons support. Cloud Style is set to Vanilla (overrides/shaderpacks/Mellow v3.5.zip.txt) so Better Clouds render with it and airships fly through them"
+# mellow removed 2026-11-30 (owner pivot). Shaders are off by default: QA (exports/perf-0.1.31/pivot135) measured the
+# shadows-only Complementary profile at 35 FPS walking / 50 flying vs 65 / 65 with shaders off, and the owner chose
+# "just disable shaders". Complementary stays installed with that profile for anyone who turns it on (K).
+[shaders]
+complementary-reimagined = "Installed, off by default (0.1.35). Set up as a shadows-only 'potato' profile: pixelated sun shadows and block light, no SSAO, bloom, light shafts, reflections, own clouds, blur or depth of field (overrides/shaderpacks/ComplementaryReimagined_r5.10.zip.txt). Create: Sky draws the clouds. Costs about 45% FPS on the ground in QA, so turn it on with K only if you want shadows"
 
 [iris]
-enableShaders = true
-shader = "mellow"                # which shader pack iris.properties selects
+enableShaders = false                 # owner 2026-11-30: no shaders by default
+shader = "complementary-reimagined"   # which shader pack iris.properties selects
 
 [resourcepacks]                  # appended after the starter's totem + Fresh Moves, highest priority first
-# visual-effects-plus left out: it redoes fog, sky, clouds and weather particles (Atmospherics, Better Clouds, Particle Rain already do)
+# visual-effects-plus left out: it redoes fog, sky, clouds and weather particles (Atmospherics, Create: Sky, Particle Rain already do)
 modded-coffee-gui = "Dark Coffee styling for Create, EMI, JEI, and other modded screens"
 dark-coffe-gui = "Warm brown inventories, menus, and HUD. The title screen uses the pack's FancyMenu branding."
+sea-level-sand = "Wet Sand: sand and sandstone darken toward sea level, like a wet beach (owner, 2026-11-27). Needs Continuity"
+sunbathing-godrays = "Sun and moon godrays as a vanilla post shader through Polytone (owner's pick 2026-11-27). Iris turns vanilla post shaders off, so this shows with shaders off; with a shader pack on, Magitech Compat skips it for speed"
+"file:Magitech-Smaller-Sun.zip" = "The sun at half size (owner, 2026-11-27): Atmospherics' sun texture centred on a 64px canvas. Must sit above Atmospherics' built-in pack, which also ships a sun"
+"builtin:mod/atmospherics:resourcepacks/atmospherics_pack" = "Atmospherics' built-in pack (sun and clouds textures), placed here so the smaller sun wins"
 punched-backpacks = "Punchy add-on: Sophisticated Backpacks sit right in the hand"
 artifacts-3d = "3D Artifacts items, made for Punchy"
 paragliders-3d = "3D paragliders, made for Punchy"
@@ -374,7 +437,7 @@ fresh-flower-pots = "Nicer flower pots (2 reference packs)"
 trabens-3d-armor-models = "3D armor via EMF (Fresh & Smooth, Chocolate)"
 better-lanterns = "3D lanterns (Fresh & Smooth, Chocolate)"
 fancy-crops = "Nicer crops: colony farms (Fresh & Smooth, Vanilla Perfected)"
-better-leaves = "Bushier leaves (Create Plus)"
+# better-leaves removed 2026-11-30 (owner: no fancy leaves pack)
 low-fire-pack = "Lower fire overlay (Create Plus)"
 sweety-items-alex-mobs = "Nicer Alex's Mobs item textures (supports Alex's Mobs Continued)"
 fresh-animations = "Mob animations (starter's pack, moved here so the add-ons above can override it)"

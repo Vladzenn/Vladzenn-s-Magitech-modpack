@@ -12,13 +12,17 @@ despawn_behavior = "DESPAWN_ALL"
 #treephysics.config.drop_items_on_despawn.tooltip
 drop_items_on_despawn = false
 #treephysics.config.rooted_dirt_generation.tooltip
-rooted_dirt_generation = true
+#Magitech 2026-12-01 (experimental, owner): off. Tree Physics put rooted dirt under tree trunks during world generation, and
+#on Lithosphere's snowy mountains it showed as patches of rooted dirt under spruces. Trees are found by rootless detection below.
+rooted_dirt_generation = false
 #treephysics.config.remove_rooted_dirt.tooltip
 remove_rooted_dirt = true
 #treephysics.config.drop_hanging_roots.tooltip
 drop_hanging_roots = false
 #treephysics.config.rootless_tree_detection.tooltip
-rootless_tree_detection = false
+#Magitech 2026-12-01 (experimental): on, so trees without generated roots still fall (needs one dirt block and one natural leaf;
+#vanilla tree generation already puts dirt under the trunk). Revert both lines if trees stop falling.
+rootless_tree_detection = true
 #treephysics.config.requires_axe.tooltip
 requires_axe = false
 #treephysics.config.prevent_interacting_with_trees.tooltip
